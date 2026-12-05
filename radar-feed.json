@@ -1,1 +1,88 @@
-{"generated_at":"2026-12-05 14:30:00","items":[{"card_required":false,"found_at":"2026-12-05 02:00","free":"6 个月 Claude Ultra","key":"x:2128866579442266190","links":["https://claude.com/contact-sales/claude-for-oss","https://x.com/jackluos3lpo/status/2128866579442266190"],"posted_at":"12-04 22:58","source":"X @jackluos3lpo 时间线","title":"Claude Ultra 6 个月免费（开源开发者）","what":"Claude for Open Source：开源开发者申请，6 个月 Claude Ultra 免费。门槛较高：500+ 依赖仓库的维护者、核心贡献者、12 个月内 100+ 合并 PR 等，条件不完全符合也可以申请。"},{"card_required":false,"found_at":"2026-12-05 02:00","free":"5 天，每天 800 万 tokens","key":"seed:zcode-glm54","links":["https://zcode.z.ai"],"posted_at":"12-05","source":"X @jackluos3lpo 时间线","title":"ZCode GLM-5.4 新用户试用","what":"绑定 BigModel 账号，Start Plan 5 天试用，每天 800 万 tokens（GLM-5.4 300 万 + GLM-5.3-Flash 500 万）。"},{"card_required":false,"found_at":"2026-12-04","free":"免费层（见仓库 README）","key":"seed:fasthook","links":["https://github.com/ripienaar/free-for-dev"],"posted_at":"12-04","source":"free-for.dev 上游提交","title":"free-for.dev 新增：FastHook","what":"BaaS 免费层新上架 free-for.dev。"}],"last_run":"2026-12-05 02:00"}
+{
+ "generated_at": "2026-12-05 14:45:30",
+ "last_run": "2026-12-05 14:45",
+ "items": [
+  {
+   "key": "x:2129020657929474281",
+   "title": "X @jackluos3lpo 的帖子：Grok 官方给开发者白送 Ultra 了 200 刀一个月，有项目的速冲 计划",
+   "what": "Grok 官方给开发者白送 Ultra 了 200 刀一个月，有项目的速冲 计划叫 Grok for Builders 开发者、开源维护者都能申 过审就送顶配订阅 Grok Build、API、Grok Bot、Chat、Imagine、Voice 全家桶共用一个额度池 新功能还能提前摸 最香的是没写死门槛 没卡粉量，没卡 Star 数 登录就能填表 一年 2400 刀的东西 填个表的事，过了就是白捡 https://grok.com/builders",
+   "free": "Grok 官方给开发者白送 Ultra 了",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129020657929474281",
+    "https://grok.com/builders"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-05 09:10",
+   "card_required": false,
+   "found_at": "2026-12-05 14:45"
+  },
+  {
+   "key": "x:2129083418881515625",
+   "title": "X @jackluos3lpo 的帖子：离谱！新出的个人 Agent「Today」直接疯了，下载注册白送 3 亿 Tok",
+   "what": "离谱！新出的个人 Agent「Today」直接疯了，下载注册白送 3 亿 Token 外加 3 个月 Pro。 就是个带长期记忆的个人 AI 助理，新号都能领，基础版还永久免费。 3 亿 Token 放外面买少说两三千块人民币，现在一分钱不用花，随便造。 https://todayai.cn",
+   "free": "新出的个人 Agent「Today」直接疯了，下载注册白送 3 亿 Token 外加 3 个月 Pro",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129083418881515625",
+    "https://todayai.cn"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-05 13:20",
+   "card_required": false,
+   "found_at": "2026-12-05 14:45"
+  },
+  {
+   "key": "x:2129100862400364954",
+   "title": "X @jackluos3lpo 的帖子：大羊毛又来一个！！！Manus 官方直接白送 10 万积分 就是那个一夜爆火、邀",
+   "what": "大羊毛又来一个！！！Manus 官方直接白送 10 万积分 就是那个一夜爆火、邀请码被炒到上万的 Manus，你给个需求它自己把活从头干到尾，强得离谱，这 10 万积分就是让它干活的额度 免费账号就能领，新老用户都行 10 万积分，官方说价值 500 美元 就一个门槛，墨西哥地区限定，领的时候挂个墨西哥 IP 就行，用的时候不用 截止 12 月 7 号晚上 11 点，积分有有效期，领了抓紧用 领取入口: https://manus.im/zh-cn/events/mexico-app-of-the-day-202612 今天咋回事感觉各家都有动静",
+   "free": "Manus 官方直接白送 10 万积分",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129100862400364954",
+    "https://manus.im/zh-cn/events/mexico-app-of-the-day-202612"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-05 14:29",
+   "card_required": false,
+   "found_at": "2026-12-05 14:45"
+  },
+  {
+   "card_required": false,
+   "found_at": "2026-12-05 02:00",
+   "free": "6 个月 Claude Ultra",
+   "key": "x:2128866579442266190",
+   "links": [
+    "https://claude.com/contact-sales/claude-for-oss",
+    "https://x.com/jackluos3lpo/status/2128866579442266190"
+   ],
+   "posted_at": "12-04 22:58",
+   "source": "X @jackluos3lpo 时间线",
+   "title": "Claude Ultra 6 个月免费（开源开发者）",
+   "what": "Claude for Open Source：开源开发者申请，6 个月 Claude Ultra 免费。门槛较高：500+ 依赖仓库的维护者、核心贡献者、12 个月内 100+ 合并 PR 等，条件不完全符合也可以申请。"
+  },
+  {
+   "card_required": false,
+   "found_at": "2026-12-05 02:00",
+   "free": "5 天，每天 800 万 tokens",
+   "key": "seed:zcode-glm54",
+   "links": [
+    "https://zcode.z.ai"
+   ],
+   "posted_at": "12-05",
+   "source": "X @jackluos3lpo 时间线",
+   "title": "ZCode GLM-5.4 新用户试用",
+   "what": "绑定 BigModel 账号，Start Plan 5 天试用，每天 800 万 tokens（GLM-5.4 300 万 + GLM-5.3-Flash 500 万）。"
+  },
+  {
+   "card_required": false,
+   "found_at": "2026-12-04",
+   "free": "免费层（见仓库 README）",
+   "key": "seed:fasthook",
+   "links": [
+    "https://github.com/ripienaar/free-for-dev"
+   ],
+   "posted_at": "12-04",
+   "source": "free-for.dev 上游提交",
+   "title": "free-for.dev 新增：FastHook",
+   "what": "BaaS 免费层新上架 free-for.dev。"
+  }
+ ]
+}

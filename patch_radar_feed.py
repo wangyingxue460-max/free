@@ -136,7 +136,11 @@ def main():
         anchor = "# ---------------- 主流程 ----------------"
         assert anchor in src, "anchor2 missing"
         src = src.replace(anchor, FUNCTIONS + anchor, 1)
-    if "write_radar_feed(new_findings)" not in src:
+    # 注意：不能用 "write_radar_feed(new_findings)" 当判断条件——函数定义行
+    # "def write_radar_feed(new_findings):" 本身就含有这个子串，会让补丁误以为
+    # 调用已加好而跳过（2026-12-05 实测踩坑：函数进了文件，main() 里却没调用）。
+    # 必须用带缩进的调用行来判断。
+    if "\n    write_radar_feed(new_findings)" not in src:
         anchor = "    save_seen(seen)"
         assert anchor in src, "anchor3 missing"
         src = src.replace(anchor,

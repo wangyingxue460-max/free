@@ -1,7 +1,22 @@
 {
- "generated_at": "2026-12-06 22:00:01",
- "last_run": "2026-12-06 22:00",
+ "generated_at": "2026-12-06 23:34:55",
+ "last_run": "2026-12-06 23:34",
  "items": [
+  {
+   "key": "x:2129579087085601028",
+   "title": "X @hodu382759 的帖子：卧槽，美区 Verizon 直接白送半年 Google AI Pro 🔥 有 V",
+   "what": "卧槽，美区 Verizon 直接白送半年 Google AI Pro 🔥 有 Verizon 手机套餐或者家庭宽带的兄弟 直接去后台领 前 6 个月 0 刀 到期后续费只要 10 刀一个月 原价 20 刀，长期打五折 给的是满血版 不是缩水体验卡 Gemini 使用权限直接翻 4 倍 5TB 云盘空间 NotebookLM 进阶功能全开 家庭组还能拉 5 个人一起分 领之前先看清两条 必须是符合条件的 Verizon 套餐或宽带用户 普通谷歌号直接冲领不到 手里本来挂着低价区老订阅的兄弟 兑换前先核对清楚 领之前还得先取消现有的 Google One 订阅 别为了这半年把原来的神车顶没了 本身",
+   "free": "卧槽，美区 Verizon 直接白送半年 Google AI Pro 🔥",
+   "links": [
+    "https://x.com/hodu382759/status/2129579087085601028",
+    "https://www.verizon.com/products-perks",
+    "https://www.verizon.com/support/google"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-06 22:09",
+   "card_required": false,
+   "found_at": "2026-12-06 23:34"
+  },
   {
    "key": "x:2129214522238066794",
    "title": "X @yedabinbinah 的帖子：Muse玩腻了，试试Dia，白嫖Opus 5.5 自带 AI 搜索引擎，用起来有",
@@ -263,19 +278,6 @@
    "source": "X @jackluos3lpo 时间线",
    "title": "ZCode GLM-5.4 新用户试用",
    "what": "绑定 BigModel 账号，Start Plan 5 天试用，每天 800 万 tokens（GLM-5.4 300 万 + GLM-5.3-Flash 500 万）。"
-  },
-  {
-   "card_required": false,
-   "found_at": "2026-12-04",
-   "free": "免费层（见仓库 README）",
-   "key": "seed:fasthook",
-   "links": [
-    "https://github.com/ripienaar/free-for-dev"
-   ],
-   "posted_at": "12-04",
-   "source": "free-for.dev 上游提交",
-   "title": "free-for.dev 新增：FastHook",
-   "what": "BaaS 免费层新上架 free-for.dev。"
   }
  ]
 }

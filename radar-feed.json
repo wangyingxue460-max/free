@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-06 18:00:01",
- "last_run": "2026-12-06 18:00",
+ "generated_at": "2026-12-06 20:00:02",
+ "last_run": "2026-12-06 20:00",
  "items": [
+  {
+   "key": "ffd:3b7c3461d5",
+   "title": "free-for.dev 新增：Add textbee.dev to Messaging and Streaming",
+   "what": "Add textbee.dev to Messaging and Streaming",
+   "free": "free-for.dev 收录（免费层）",
+   "links": [
+    "https://github.com/ripienaar/free-for-dev/commit/3b7c3461d54e457fb0a1343ae84edbf7ba270120"
+   ],
+   "source": "free-for.dev 上游提交",
+   "posted_at": "12-06 16:26",
+   "card_required": false,
+   "found_at": "2026-12-06 20:00"
+  },
+  {
+   "key": "ffd:b1b1d3600d",
+   "title": "free-for.dev 新增：Merge pull request #5310 from vernu/patch-1",
+   "what": "Merge pull request #5310 from vernu/patch-1 Add textbee.dev to Messaging and Streaming",
+   "free": "free-for.dev 收录（免费层）",
+   "links": [
+    "https://github.com/ripienaar/free-for-dev/commit/b1b1d3600df75d2cfc3759fec8801901646abec1"
+   ],
+   "source": "free-for.dev 上游提交",
+   "posted_at": "12-06 19:42",
+   "card_required": false,
+   "found_at": "2026-12-06 20:00"
+  },
   {
    "key": "x:2129514559794979150",
    "title": "X @jackluos3lpo 的帖子：🤯 还在给 Cursor、Claude Code 交高额月费？现在连 API 都",

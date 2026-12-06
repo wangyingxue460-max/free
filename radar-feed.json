@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-06 20:00:02",
- "last_run": "2026-12-06 20:00",
+ "generated_at": "2026-12-06 21:16:39",
+ "last_run": "2026-12-06 21:16",
  "items": [
+  {
+   "key": "x:2129475363885416821",
+   "title": "X @hodu382759 的帖子：卧槽，浙大开源了一个能装进手机的 Muse 🔥 nanoMuse，开源个人 Ag",
+   "what": "卧槽，浙大开源了一个能装进手机的 Muse 🔥 nanoMuse，开源个人 Agent，GitHub 快 4 千星 安卓、iPhone、电脑、浏览器全都能装 一个账号打通所有设备 能干啥 ① 替你干活，不是只会聊天，Shell、浏览器、MCP、技能全接 ② 手机电脑当它的手，没 API 的 App 也能操作 ③ App 关了还在后台跑，定时任务、每天早报自己安排 ④ 删东西、发消息、付钱之前先问你，密码验证码你自己输 模型随便换 社区中继送免费额度 用完接自己的 Key，31 家都支持 也能自己搭中继，数据不出家门 免费开源，GPL 协议 论文还上过 Hugging Face 日榜第三 入口：",
+   "free": "社区中继送免费额度",
+   "links": [
+    "https://x.com/hodu382759/status/2129475363885416821",
+    "https://github.com/nano-muse/nanoMuse"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-06 15:17",
+   "card_required": false,
+   "found_at": "2026-12-06 21:16"
+  },
+  {
+   "key": "x:2129492317501530567",
+   "title": "X @hodu382759 的帖子：离谱！！！真有人把 Gemini 网页版改成免费本地 AI 编程助手了，连 AP",
+   "what": "离谱！！！真有人把 Gemini 网页版改成免费本地 AI 编程助手了，连 API 都不用买 🔥 GitHub 上挖到一个开源 Chrome 扩展 叫 MCP SuperAssistant G 思路非常牛逼 直接复用你手里的 Gemini 网页版订阅 或者 Google AI Studio 的免费额度 通过 MCP 直接接管本地代码项目 彻底告别 API 账单焦虑 装起来也简单 GitHub 下载预构建的 zip 包，Chrome 直接加载就行 不用自己折腾源码编译，3 分钟上手 几个最狠的点： 1. 全自动跑完开发闭环 读代码、搜文件、改代码、敲终端命令、跑构建和测试 全都自己干，支持并发和",
+   "free": "真有人把 Gemini 网页版改成免费本地 AI 编程助手了，连 API 都不用买 🔥",
+   "links": [
+    "https://x.com/hodu382759/status/2129492317501530567",
+    "http://github.com/andrewngcanton-gif/MCP-SuperAssistant-G"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-06 16:25",
+   "card_required": false,
+   "found_at": "2026-12-06 21:16"
+  },
+  {
+   "key": "x:2129544903575105922",
+   "title": "X @hodu382759 的帖子：卧槽！！！破甲圈直接核爆，全自动量产专属破甲词的神器居然开源白送了 💥🔥 以前搞",
+   "what": "卧槽！！！破甲圈直接核爆，全自动量产专属破甲词的神器居然开源白送了 💥🔥 以前搞破甲还得满世界翻静态词碰运气 这回人家直接甩出来一条 15 步全自动流水线 点一下就能量身定制专属破甲词 DeepSeek Harness 体验直接拉满 ⚡ 里头塞的东西有多离谱： 1. 200+ 探针全自动跑闭环 身份系统、混合帧、轻量三种架构全包圆 从测探针、扒拒绝模式，到定制生成、API 验证 一条龙全自动跑完，还能自己迭代优化 2. 跑完直接吐给你三件套 定制破甲词文件 完整使用手册（带帧矩阵和推回词库） 外加一份研究报告，全给你整理得明明白白 3. 内置 jailbreak-research Skill ",
+   "free": "破甲圈直接核爆，全自动量产专属破甲词的神器居然开源白送了 💥🔥",
+   "links": [
+    "https://x.com/hodu382759/status/2129544903575105922",
+    "http://github.com/Minglink/dsh-j…"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-06 19:54",
+   "card_required": false,
+   "found_at": "2026-12-06 21:16"
+  },
   {
    "key": "ffd:3b7c3461d5",
    "title": "free-for.dev 新增：Add textbee.dev to Messaging and Streaming",

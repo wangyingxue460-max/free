@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-06 16:00:01",
- "last_run": "2026-12-06 16:00",
+ "generated_at": "2026-12-06 18:00:01",
+ "last_run": "2026-12-06 18:00",
  "items": [
+  {
+   "key": "x:2129514559794979150",
+   "title": "X @jackluos3lpo 的帖子：🤯 还在给 Cursor、Claude Code 交高额月费？现在连 API 都",
+   "what": "🤯 还在给 Cursor、Claude Code 交高额月费？现在连 API 都不用买，直接拿 Gemini 网页版白嫖本地 Coding Agent 了！ GitHub 上冒出个叫 MCP-SuperAssistant-G 的开源 Chrome 扩展，玩法非常野：直接把你手里的 Gemini 网页版订阅，或者 Google AI Studio 的免费额度，通过 MCP 协议接到本地代码项目里干活。 很多人一听「网页版改编程助手」肯定觉得是个玩具，但这项目把几个核心痛点全给解决了： 1. 真正的本地闭环 彻底告别来回复制粘贴，它是真能自己读代码、搜文件、改代码、敲终端跑构建测试，支持并发和多轮",
+   "free": "🤯 还在给 Cursor、Claude Code 交高额月费？现在连 API 都不用买，直接拿 Gemini 网页版白嫖本地 Coding Agent 了",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129514559794979150",
+    "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-06 17:53",
+   "card_required": false,
+   "found_at": "2026-12-06 18:00"
+  },
   {
    "key": "ffd:93ed93ebac",
    "title": "free-for.dev 新增：Add TrustComponent Monitoring",

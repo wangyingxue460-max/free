@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-07 06:00:01",
- "last_run": "2026-12-07 06:00",
+ "generated_at": "2026-12-07 08:00:01",
+ "last_run": "2026-12-07 08:00",
  "items": [
+  {
+   "key": "x:2129610562829185141",
+   "title": "X @jackluos3lpo 的帖子：🔥 大羊毛升级！AMD 中国 AI 开发者计划的免费 GPU 算力，认真攒最高能",
+   "what": "🔥 大羊毛升级！AMD 中国 AI 开发者计划的免费 GPU 算力，认真攒最高能白嫖 600+ 小时！ 完全不用绑卡，国内 +86 手机号就能直接注册。 光是注册过完邮箱 + 手机验证，就能直接领 150 积分（1 积分 = 1 小时 Radeon Cloud 算力）。给的是 48GB 显存的 W7900D，直接跑 30B 级别的开源模型完全够用。 叠加魔搭 2.0 联合活动，额度还能再翻几倍： 1. 白拿 100 小时高配 Notebook 从魔搭活动页跳过去注册，新用户直接送 100 小时 GPU Notebook（8 核、200GB 内存、192GB 显存），还附带 10 次热门大模型 ",
+   "free": "AMD 中国 AI 开发者计划的免费 GPU 算力，认真攒最高能白嫖 600+ 小时",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129610562829185141",
+    "https://modelscope.cn/events/247",
+    "http://www.modelscope.cn",
+    "https://developer.amd.com.cn"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-07 00:14",
+   "card_required": false,
+   "found_at": "2026-12-07 08:00"
+  },
+  {
+   "key": "x:2129621057372033195",
+   "title": "X @jackluos3lpo 的帖子：🔥 免费白嫖 Claude Opus 5.5 和 Fable 5.2 的新路子来",
+   "what": "🔥 免费白嫖 Claude Opus 5.5 和 Fable 5.2 的新路子来了！ 不用绑卡，注册直接就能用，而且给的额度非常实在，不是那种聊两句就见底的体验卡。 算了一下能白嫖的额度： 1️⃣ 新号直接拿 650 积分 注册白送 500 迎新积分，加上每天还会自动补齐 150 积分，免绑卡零门槛。 2️⃣ 做新手任务再赚 750 积分 后台顺手点几个关注、分享、连应用之类的小任务，加起来直接凑够 1400 积分。 3️⃣ 模型全家桶随便切 - Ultra 档：Fable 5.2（2x 积分） - Smart 档：Opus 5.5（标准消耗） - Standard 档：Sonnet 5.5（",
+   "free": "🔥 免费白嫖 Claude Opus 5.5 和 Fable 5.2 的新路子来了",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129621057372033195",
+    "https://surething.io"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-07 00:56",
+   "card_required": false,
+   "found_at": "2026-12-07 08:00"
+  },
   {
    "key": "x:2129579087085601028",
    "title": "X @hodu382759 的帖子：卧槽，美区 Verizon 直接白送半年 Google AI Pro 🔥 有 V",
@@ -251,33 +281,6 @@
    "posted_at": "12-05 09:40",
    "card_required": false,
    "found_at": "2026-12-05 14:53"
-  },
-  {
-   "card_required": false,
-   "found_at": "2026-12-05 02:00",
-   "free": "6 个月 Claude Ultra",
-   "key": "x:2128866579442266190",
-   "links": [
-    "https://claude.com/contact-sales/claude-for-oss",
-    "https://x.com/jackluos3lpo/status/2128866579442266190"
-   ],
-   "posted_at": "12-04 22:58",
-   "source": "X @jackluos3lpo 时间线",
-   "title": "Claude Ultra 6 个月免费（开源开发者）",
-   "what": "Claude for Open Source：开源开发者申请，6 个月 Claude Ultra 免费。门槛较高：500+ 依赖仓库的维护者、核心贡献者、12 个月内 100+ 合并 PR 等，条件不完全符合也可以申请。"
-  },
-  {
-   "card_required": false,
-   "found_at": "2026-12-05 02:00",
-   "free": "5 天，每天 800 万 tokens",
-   "key": "seed:zcode-glm54",
-   "links": [
-    "https://zcode.z.ai"
-   ],
-   "posted_at": "12-05",
-   "source": "X @jackluos3lpo 时间线",
-   "title": "ZCode GLM-5.4 新用户试用",
-   "what": "绑定 BigModel 账号，Start Plan 5 天试用，每天 800 万 tokens（GLM-5.4 300 万 + GLM-5.3-Flash 500 万）。"
   }
  ]
 }

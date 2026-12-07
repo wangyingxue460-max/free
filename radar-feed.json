@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-07 14:00:01",
- "last_run": "2026-12-07 14:00",
+ "generated_at": "2026-12-07 15:00:01",
+ "last_run": "2026-12-07 15:00",
  "items": [
+  {
+   "key": "x:2129771737999143015",
+   "title": "X @yedabinbinah 的帖子：豆包教育版，免费领 6 个月高级订阅 重点：能用Seedance2.5的模型，能",
+   "what": "豆包教育版，免费领 6 个月高级订阅 重点：能用Seedance2.5的模型，能做150秒的视频 技巧：全国老师都能领，只要教师资格证认证，先搜索下证书，然后用千问生成 URL：https://www.doubao.com/education/h5",
+   "free": "豆包教育版，免费领 6 个月高级订阅",
+   "links": [
+    "https://x.com/yedabinbinah/status/2129771737999143015",
+    "https://www.doubao.com/education/h5"
+   ],
+   "source": "X @yedabinbinah 时间线",
+   "posted_at": "12-07 10:55",
+   "card_required": false,
+   "found_at": "2026-12-07 15:00"
+  },
   {
    "key": "rss-freebie:fd2eeea5210b",
    "title": "Freebie Radar：gpt生图free限制讨论",
@@ -266,19 +280,6 @@
    "source": "Freebie Radar RSS",
    "posted_at": "12-06 20:42",
    "card_required": true,
-   "found_at": "2026-12-07 08:17"
-  },
-  {
-   "key": "rss-freebie:4dfde8c557ef",
-   "title": "Freebie Radar：freedns正式升级完毕",
-   "what": "域名/建站 · 白嫖福利 · 65 分 升级完毕了，网站大改了 然后功能也进行了优化 还有一个小时不到，新规就正式实行了 实行之后，新用户必须绑定Github账户和nodeloc账户并且给我们的项目点击Star才可以升级为无限配额 并且对新用户引入了健康检查、病毒检测等一堆内容 这些都在2026-12-7-00：00起实行哈，现在你注册账户还是属于老用户 同时，对页面和功能进行了一个整体的优化 有任何建议评论或者发邮件即可 💡 绑定Github并Star可得无限配额 https://www.nodeloc.com/t/121034",
-   "free": "freedns正式升级完毕 域名/建站 · 白嫖福利 · 65 分 升级完毕了，网站大改了 然后功能也进行了优化 还有一个小时不到，新规就正式实行了 实行之后，新用户必须绑定Github账户和nodeloc账户并且给我们的项目点击Star才",
-   "links": [
-    "https://www.nodeloc.com/t/121034"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-06 23:04",
-   "card_required": false,
    "found_at": "2026-12-07 08:17"
   }
  ]

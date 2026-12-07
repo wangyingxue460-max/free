@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-07 22:00:02",
- "last_run": "2026-12-07 22:00",
+ "generated_at": "2026-12-07 23:00:01",
+ "last_run": "2026-12-07 23:00",
  "items": [
+  {
+   "key": "x:2129942598450360735",
+   "title": "X @jackluos3lpo 的帖子：我的发！！腾讯云这波直接杀疯了，白嫖整整 120 天 2 核 4G 云服务器！！",
+   "what": "我的发！！腾讯云这波直接杀疯了，白嫖整整 120 天 2 核 4G 云服务器！！ 一分钱不花，还额外白送 1000 AI 积分 拿来跑脚本、挂服务、搭项目直接起飞 看下这配置有多离谱： 2 核 CPU + 4GB 内存 + 3Mbps 带宽 额外白给 1000 AI 积分 玩法贼简单： 先 0 元直接白拿 1 个月 照着官方教程走完数据迁移，直接再续 3 个月 整整 120 天，四舍五入白捡四个月服务器 今天刚放出来直接秒光，全网都在抢 没抢到的兄弟别拍大腿，这波是每日限量放水，一直持续到 12 月 24 号 赶紧把链接存好定个闹钟，明天蹲点直接冲，手慢真连汤都喝不上 官方活动入口 https",
+   "free": "腾讯云这波直接杀疯了，白嫖整整 120 天 2 核 4G 云服务器",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129942598450360735",
+    "https://cloud.tencent.com/act/pro/datamigration",
+    "https://linux.do/t/topic/3318390",
+    "https://developer.cloud.tencent.com/article/2798748"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-07 22:14",
+   "card_required": false,
+   "found_at": "2026-12-07 23:00"
+  },
   {
    "key": "x:2129910160214614497",
    "title": "X @hodu382759 的帖子：人在麻州的兄弟 Google AI Pro 白送 3 个月又来了 🔥 官方合作的",
@@ -267,19 +283,6 @@
    ],
    "source": "Freebie Radar RSS",
    "posted_at": "12-07 10:21",
-   "card_required": false,
-   "found_at": "2026-12-07 11:00"
-  },
-  {
-   "key": "rss-freebie:57010da46ebc",
-   "title": "Freebie Radar：RR.KG免费子域名一年前，需要的UU可以看一下",
-   "what": "域名/建站 · 白嫖福利 · 免费 · 74 分 RR.KG免费子域名重新开放注册，部分永久域名改为一年期⁠rr.kg是DigitalGleam提供免费子域名的主域名。你可以选一个前缀，申请属于自己的名字.rr.kg地址，等DNS生效后用于个人网站或测试项目。注册入口 https://domain.digitalgleam.net/新用户每人可免费申请3个子域名， 💡 免费子域名重新开放注册，每人可申请3个 https://www.nodeseek.com/post-1111979-1",
-   "free": "RR.KG免费子域名一年前，需要的UU可以看一下 域名/建站 · 白嫖福利 · 免费 · 74 分 RR.KG免费子域名重新开放注册，部分永久域名改为一年期⁠rr.kg是DigitalGleam提供免费子域名的主域名",
-   "links": [
-    "https://www.nodeseek.com/post-1111979-1"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-07 10:30",
    "card_required": false,
    "found_at": "2026-12-07 11:00"
   }

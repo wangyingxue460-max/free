@@ -1,7 +1,75 @@
 {
- "generated_at": "2026-12-07 19:00:01",
- "last_run": "2026-12-07 19:00",
+ "generated_at": "2026-12-07 20:00:01",
+ "last_run": "2026-12-07 20:00",
  "items": [
+  {
+   "key": "rss-freebie:5bc443b33a74",
+   "title": "Freebie Radar：Cognitive Services — AI/ML APIs (Computer Vision, Translator",
+   "what": "AI 额度 · 白嫖福利 · 免费 · 50 分 AI/ML APIs (Computer Vision, Translator, Face detection, Bots, etc) with free tier including limited transactions 💡 AI/ML API免费层限量事务 https://azure.microsoft.com/services/cognitive-services",
+   "free": "Cognitive Services — AI/ML APIs (Computer Vision, Translator, Face detection, Bots, etc) with free ti AI 额度 · 白嫖福利 · 免费 ",
+   "links": [
+    "https://azure.microsoft.com/services/cognitive-services"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-07 19:19",
+   "card_required": false,
+   "found_at": "2026-12-07 20:00"
+  },
+  {
+   "key": "rss-freebie:f0404fae7b1c",
+   "title": "Freebie Radar：Google AI Studio — Get free access to Gemini 3.5 Flash, Gemi",
+   "what": "AI 额度 · 白嫖福利 · 免费 · 61 分 Get free access to Gemini 3.5 Flash, Gemini 3 Flash and Gemma 4 models. The free tier for Flash offers 5 requests per minute, 20 requests per day, and 250k input tokens per minute. Meanwhile the free tier for Gemma 4 offers 30 requests per minute, 14.4k requests per day, but",
+   "free": "Google AI Studio — Get free access to Gemini 3.5 Flash, Gemini 3 Flash and Gemma 4 models. The free AI 额度 · 白嫖福利 · 免费 · ",
+   "links": [
+    "https://aistudio.google.com/"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-07 19:19",
+   "card_required": false,
+   "found_at": "2026-12-07 20:00"
+  },
+  {
+   "key": "x:2129903569461747776",
+   "title": "X @ShuaiMilo 的帖子：捡漏了 早上那篇 Business 试用，有人拿到了 0 刀资格，却在收银台翻车",
+   "what": "捡漏了 早上那篇 Business 试用，有人拿到了 0 刀资格，却在收银台翻车了：一点购买跳回 125 刀，换五六张卡全被风控拦住，我把过结算的法子跑通了 🤩 1. 挂好美区家宽，先走官方试用链接进定价页，看到 Business 首月 5 席位 $0 再动手，别直接点页面上的购买按钮，一点就丢参数跳回原价 2. 停在当前页按 F12 切到控制台，粘贴脚本跑一下，会吐出一条 Stripe 的 0 刀结算长链，完整复制下来 3. 结算走 iPhone Apple Pay，钱包里那张卡发给 Stripe 的是动态虚拟卡号，直接绕过卡段黑名单，刷脸就过了 首月到期次月自动扣 125 刀，拉完人第一时",
+   "free": "1. 挂好美区家宽，先走官方试用链接进定价页，看到 Business 首月 5 席位 $0 再动手，别直接点页面上的购买按钮，一点就丢参数跳回原价",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2129903569461747776"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-07 19:39",
+   "card_required": false,
+   "found_at": "2026-12-07 20:00"
+  },
+  {
+   "key": "x:2129895590406619183",
+   "title": "X @jackluos3lpo 的帖子：豆包这次真下血本了，直接白送半年 Seedance 视频 + Seedream ",
+   "what": "豆包这次真下血本了，直接白送半年 Seedance 视频 + Seedream 生图权益 明天 12 月 8 号开抢，整整 6 个月，官方标价 1000 块，活动一直持续到明年 1 月底 别被「教师专属」四个字劝退，看看里面塞了什么硬货 每月 68 元标准套餐等价额度 每月超百元的创作额度包 Seedance 视频 + Seedream 图片直接用 外加一整套课件、组卷、学情分析功能 怎么上车 电脑打开活动页，用豆包 App 左上角扫一扫进工作台，过一下教师资格证认证就行（仅限 App 内领） 至于手里没证的兄弟，懂的都懂，现在 AI 修图这么强，各显神通吧 活动页 http://doubao",
+   "free": "豆包这次真下血本了，直接白送半年 Seedance 视频 + Seedream 生图权益",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129895590406619183",
+    "http://doubao.com/education/h5"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-07 19:07",
+   "card_required": false,
+   "found_at": "2026-12-07 20:00"
+  },
+  {
+   "key": "x:2129898371771171279",
+   "title": "X @jackluos3lpo 的帖子：0 美元白嫖 5 席位 ChatGPT Business 焚决！！！（原价 12",
+   "what": "0 美元白嫖 5 席位 ChatGPT Business 焚决！！！（原价 125 刀/月），专治进收银台变原价和 Stripe 绑卡拒付 很多人拿到 0 刀资格后，要么一点购买就跳回 125 刀，要么换了五六张卡全被风控拦截 核心解法其实就两步：F12 强提 0 刀结算长链 + iPhone Apple Pay 动态虚拟卡号绕过风控，实测稳过 照着下面直接抄作业 一、前期准备 账号 优先用没开过 Team 的 ChatGPT Plus 号，基本稳出资格，纯白号命中率很低 网络 全程挂干净的美国住宅 IP，千万别中途切节点 支付方式（二选一） 1. PC 直连：美区卡（0 余额就行）+ 真实美",
+   "free": "0 美元白嫖 5 席位 ChatGPT Business 焚决",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129898371771171279",
+    "https://chatgpt.com/auth/login?next=%2F%3Fpromo_campaign%3Dteam-1-month-free%26mweb_fallback%3D1%23pricing",
+    "https://checkout.stripe.com"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-07 19:18",
+   "card_required": false,
+   "found_at": "2026-12-07 20:00"
+  },
   {
    "key": "rss-freebie:4bb5aed3f952",
    "title": "Freebie Radar：免费领 6 个月 Google pro",
@@ -214,78 +282,6 @@
    "posted_at": "12-07 01:14",
    "card_required": false,
    "found_at": "2026-12-07 11:00"
-  },
-  {
-   "key": "x:2129630636038369413",
-   "title": "X @hodu382759 的帖子：炸裂！！！12.6 全网 AI 羊毛彻底井喷：免费 ChatGPT Plus、免",
-   "what": "炸裂！！！12.6 全网 AI 羊毛彻底井喷：免费 ChatGPT Plus、免绑卡白嫖 Opus 5.5、谷歌半年神车一条全收齐 🤯🔥 今天放水口子多到薅不过来，直接给兄弟们汇总成今日终极羊毛日报 建议先收藏，挨个把能薅的全薅一遍 ⚡ 【一、今天必冲！顶级白嫖神车 💸】 1. ChatGPT Plus 免费羊毛又放水（手慢无！） 只需要日本 IP，实测连亚马逊日本机房都能直接刷出来，不挑家宽 🤣 Apple Pay 直接秒领，或者绑卡也能直接白嫖 入口：http://chatgpt.com/?promo_campaig 2. 免绑卡白嫖 Claude Opus 5.5 + Fable 5.2",
-   "free": "12.6 全网 AI 羊毛彻底井喷：免费 ChatGPT Plus、免绑卡白嫖 Opus 5.5、谷歌半年神车一条全收齐 🤯🔥",
-   "links": [
-    "https://x.com/hodu382759/status/2129630636038369413",
-    "http://chatgpt.com/?promo_campaig",
-    "http://surething.io",
-    "http://verizon.com/products-perks/perks/google-ai-pro/",
-    "http://kimi.com/help/kimi-blackboard/moon-companion-plan",
-    "http://github.com/trycua/cua",
-    "http://github.com/Minglink/dsh-j…",
-    "http://github.com/yamadashy/repomix"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-07 01:34",
-   "card_required": false,
-   "found_at": "2026-12-07 11:00"
-  },
-  {
-   "key": "rss-freebie:19362bb8dfbb",
-   "title": "Freebie Radar：rr.kg 免费子域名重新开放 留档",
-   "what": "域名/建站 · 白嫖福利 · 免费 · 66 分 这家国人开的，规则经常改很不稳定主域名：\"rr.kg\"（DigitalGleam）注册：https://domain.digitalgleam.net/新用户：免费申请3个子域名有效期：1年，到期前3个月可续1年邮箱限制：新注册暂不支持Outlook老用户：原邮箱重置密码，Outlook仍可用老 💡 rr.kg 免费子域名重新开放 https://www.nodeseek.com/post-1111885-1",
-   "free": "rr.kg 免费子域名重新开放 留档 域名/建站 · 白嫖福利 · 免费 · 66 分 这家国人开的，规则经常改很不稳定主域名：\"rr.kg\"（DigitalGleam）注册：https://domain.digitalgleam.net/",
-   "links": [
-    "https://www.nodeseek.com/post-1111885-1"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-07 09:54",
-   "card_required": false,
-   "found_at": "2026-12-07 10:00"
-  },
-  {
-   "key": "x:2129740286133985624",
-   "title": "X @ShuaiMilo 的帖子：炸裂 刚开的 Google 免费 Pro 秒没了。😭 我 12 月 6 号刚在 ",
-   "what": "炸裂 刚开的 Google 免费 Pro 秒没了。😭 我 12 月 6 号刚在 Google Play 上注册了一个 Google AI Pro 免费试用，写着能用到 2028 年 3 月 6 号。结果今天早上 07:45，订阅收据和退款邮件同一分钟发过来，退款 0 美元，等于刚开就被退了。😂 链接放评论区了 #Google #Gemini #免费Pro",
-   "free": "刚开的 Google 免费 Pro 秒没了",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2129740286133985624"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-07 08:50",
-   "card_required": false,
-   "found_at": "2026-12-07 10:00"
-  },
-  {
-   "key": "rss-freebie:ccee6c013cf6",
-   "title": "Freebie Radar：装宽带的开始送AI了？10亿token，12月15日前领",
-   "what": "AI 额度 · 白嫖福利 · 83 分 · 9 天后截止 中国电信真的开始白送AI了，不用换套餐、不用办新卡。12月4日，中国电信正式发布星辰大模型新成员 Xing4.1-Preview，发布前已在各大平台开源。最狠的一点：8192张昇腾910C+MindSpore框架从头训出来，总参数285B、单次推理只激活... 💡 10亿token，12月15日前领，白送AI https://post.smzdm.com/p/a03v7q3r",
-   "free": "装宽带的开始送AI了？10亿token，12月15日前领 AI 额度 · 白嫖福利 · 83 分 · 9 天后截止 中国电信真的开始白送AI了，不用换套餐、不用办新卡",
-   "links": [
-    "https://post.smzdm.com/p/a03v7q3r"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-06 10:50",
-   "card_required": false,
-   "found_at": "2026-12-07 08:17"
-  },
-  {
-   "key": "rss-freebie:41365e6ba1af",
-   "title": "Freebie Radar：Cloady AI 网关免绑卡，每账号一小时最多免费 60 次",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 75 分 Cloady AI 网关免绑卡，每账号一小时最多免费 60 次 💡 AI网关免绑卡，每小时免费60次 https://t.me/s/nodeseekc/1059838",
-   "free": "Cloady AI 网关免绑卡，每账号一小时最多免费 60 次 AI 额度 · 白嫖福利 · 免费 · 75 分 Cloady AI 网关免绑卡，每账号一小时最多免费 60 次 💡 AI网关免绑卡，每小时免费60次 https://t.me",
-   "links": [
-    "https://t.me/s/nodeseekc/1059838"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-06 10:58",
-   "card_required": false,
-   "found_at": "2026-12-07 08:17"
   }
  ]
 }

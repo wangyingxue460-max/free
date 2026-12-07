@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-07 15:00:01",
- "last_run": "2026-12-07 15:00",
+ "generated_at": "2026-12-07 16:00:02",
+ "last_run": "2026-12-07 16:00",
  "items": [
+  {
+   "key": "x:2129840605849407504",
+   "title": "X @jackluos3lpo 的帖子：大羊毛！ 免费领半年 ChatGPT Pro + Codex 原价 $200/月",
+   "what": "大羊毛！ 免费领半年 ChatGPT Pro + Codex 原价 $200/月，整整 1,200 美元 赶紧点进去看看你符不符合资格 直达入口： https://openai.com/zh-Hans-CN/form/codex-for-oss/",
+   "free": "免费领半年 ChatGPT Pro + Codex",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2129840605849407504",
+    "https://openai.com/zh-Hans-CN/form/codex-for-oss/"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-07 15:29",
+   "card_required": false,
+   "found_at": "2026-12-07 16:00"
+  },
   {
    "key": "x:2129771737999143015",
    "title": "X @yedabinbinah 的帖子：豆包教育版，免费领 6 个月高级订阅 重点：能用Seedance2.5的模型，能",
@@ -267,19 +281,6 @@
    "source": "Freebie Radar RSS",
    "posted_at": "12-06 16:03",
    "card_required": false,
-   "found_at": "2026-12-07 08:17"
-  },
-  {
-   "key": "rss-freebie:90cee20b4839",
-   "title": "Freebie Radar：IGN Plus 一个月兑换码",
-   "what": "游戏 · 白嫖福利 · 64 分 密匙：HUMBLE_4DO61G8ERPX2 兑换地址：https://www.ign.com/plus 兑换步骤（仅限 IGN Plus 新用户）： [*]在 Humble Bundle 的订单下载页面显示并复制兑换码。 [*]打开 IGN Plus 订阅页面，选择 Monthly（月度） 方案继续。 [*]绑定支付方式后，在弹出的结账窗口中找 ... 💡 兑换IGN Plus一个月，仅限新用户 https://keylol.com/t1057420-1-1",
-   "free": "IGN Plus 一个月兑换码 游戏 · 白嫖福利 · 64 分 密匙：HUMBLE_4DO61G8ERPX2 兑换地址：https://www.ign.com/plus 兑换步骤（仅限 IGN Plus 新用户）： [*]在 Humble",
-   "links": [
-    "https://keylol.com/t1057420-1-1"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-06 20:42",
-   "card_required": true,
    "found_at": "2026-12-07 08:17"
   }
  ]

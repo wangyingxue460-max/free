@@ -1,266 +1,267 @@
 {
- "generated_at": "2026-12-13 17:00:31",
- "last_run": "2026-12-13 17:00",
+ "generated_at": "2026-12-13 20:44:12",
+ "last_run": "2026-12-13 20:44",
  "items": [
   {
-   "key": "rss-freebie:daecad4b0b57",
-   "title": "Freebie Radar：📱 Apple App Store 限免 | 12月13日 - 50款App免费领！",
-   "what": "软件授权 · 白嫖福利 · 免费 · 83 分 · 1 天后截止 共 35 款内购限免 / 15 款本体限免 / 共 50 款（其中 8 款限量兑换），总有一款能派上用场！🔥 精选推荐⭐ Nomu – Intermittent Fasting - 间歇性禁食追踪器Nomu – Intermittent Fasting📱... 💡 50款App限免，内购与本体免费领 https://post.smzdm.com/p/ad7ozngp",
-   "free": "📱 Apple App Store 限免 | 12月13日 - 50款App免费领",
-   "links": [
-    "https://post.smzdm.com/p/ad7ozngp"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-13 16:18",
-   "card_required": false,
-   "found_at": "2026-12-13 17:00"
-  },
-  {
-   "key": "hn:50873924",
-   "title": "Hacker News：What AI has taken from my students",
-   "what": "What AI has taken from my students",
+   "key": "aihot:28f6024bd8de",
+   "title": "AIHOT：数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+   "what": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/"
+    "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+    "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-13 20:03",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "hn:50874241",
+   "title": "Hacker News：Ask HN: How are you doing UI/UX with AI/LLMs?",
+   "what": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://news.ycombinator.com/item?id=50874241"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 16:22",
+   "posted_at": "12-13 17:16",
    "card_required": false,
-   "found_at": "2026-12-13 17:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "hn:50874061",
-   "title": "Hacker News：An assessment of MiniMax M4's safety and alignment",
-   "what": "An assessment of MiniMax M4's safety and alignment",
+   "key": "hn:50874278",
+   "title": "Hacker News：I'm still faster than AI (I think)",
+   "what": "I'm still faster than AI (I think)",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.vals.ai/blogs/minimax-m4-safety-and-alignment"
+    "https://j11g.com/im-still-faster-than-an-llm-i-think"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 16:48",
+   "posted_at": "12-13 17:21",
    "card_required": false,
-   "found_at": "2026-12-13 17:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "hn:50873870",
-   "title": "Hacker News：Snapshot.news – free, unlimited news as one image for AI age",
-   "what": "Snapshot.news – free, unlimited news as one image for AI agents",
-   "free": "Snapshot.news – free, unlimited news as one image for AI agents",
+   "key": "hn:50874379",
+   "title": "Hacker News：Show HN: AI Council – Code graph and file-anchored knowledge",
+   "what": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://snapshot.news/"
+    "https://github.com/ai-council-io/ai-council"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 16:12",
+   "posted_at": "12-13 17:37",
    "card_required": false,
-   "found_at": "2026-12-13 17:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "x:2132025843530740117",
-   "title": "X 搜索“Gemini”：#ths bu Wts William fanival cp hss 50k, ",
-   "what": "#ths bu Wts William fanival cp hss 50k, gemini malay 100k",
+   "key": "hn:50874596",
+   "title": "Hacker News：It may not be AI's fault: tracing 489 broken translations to",
+   "what": "It may not be AI's fault: tracing 489 broken translations to their commits",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/swanianbell/status/2132025843530740117"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 16:12",
-   "card_required": false,
-   "found_at": "2026-12-13 17:00"
-  },
-  {
-   "key": "x:2132029505401434477",
-   "title": "X 搜索“Gemini”：Sc gemini tth final ep 150k",
-   "what": "Sc gemini tth final ep 150k",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/Charlotte_chndr/status/2132029505401434477"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 16:26",
-   "card_required": false,
-   "found_at": "2026-12-13 17:00"
-  },
-  {
-   "key": "x:2132030190117331062",
-   "title": "X 搜索“Gemini”：#thb pliss minat gemini yang ini",
-   "what": "#thb pliss minat gemini yang ini",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/jodohnt/status/2132030190117331062"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 16:29",
-   "card_required": false,
-   "found_at": "2026-12-13 17:00"
-  },
-  {
-   "key": "x:2132037576551027150",
-   "title": "X 搜索“Gemini”：I got this idea from a famed UChicago pr",
-   "what": "I got this idea from a famed UChicago professor. Share what you're doing with your own personal finance index cards. Use ChatGPT, Claude or Gemini to help!",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/jahflyx/status/2132037576551027150"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 16:59",
-   "card_required": false,
-   "found_at": "2026-12-13 17:00"
-  },
-  {
-   "key": "rss-freebie:efae72285fca",
-   "title": "Freebie Radar：做了一个个人AI聊天站",
-   "what": "AI 额度 · 白嫖福利 · 63 分 从9月开始做的，目前新增了书生端砚和@VelaSky9274 的模型。书生不保证可用，然后没有积分那些东西，注册之后选择模型就可以了 这站也只是开来玩的，如果想赞助，请前往 https://ai.noxc.uk/sponsor（*使用NL ）支持NodeLoc和GitHub登录 网站: https://ai.noxc.uk 💡 个人AI聊天站，有网址可访问 https://www.nodeloc.com/t/122030",
-   "free": "做了一个个人AI聊天站 AI 额度 · 白嫖福利 · 63 分 从9月开始做的，目前新增了书生端砚和@VelaSky9274 的模型",
-   "links": [
-    "https://www.nodeloc.com/t/122030"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-13 15:02",
-   "card_required": false,
-   "found_at": "2026-12-13 16:00"
-  },
-  {
-   "key": "rss-freebie:52d4eb201a35",
-   "title": "Freebie Radar：🎉 PhanthyCode 每月3000积分+每天签到300积分，可免费使用多款模型",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 63 分 🎉 PhanthyCode 每月3000积分+每天签到300积分，可免费使用多款模型 💡 每月3000积分+每天签到300积分，免费使用模型 https://t.me/s/nodeseekc/1074900",
-   "free": "🎉 PhanthyCode 每月3000积分+每天签到300积分，可免费使用多款模型 AI 额度 · 白嫖福利 · 免费 · 63 分 🎉 PhanthyCode 每月3000积分+每天签到300积分，可免费使用多款模型 💡 每月3000积",
-   "links": [
-    "https://t.me/s/nodeseekc/1074900"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-13 15:08",
-   "card_required": false,
-   "found_at": "2026-12-13 16:00"
-  },
-  {
-   "key": "rss-freebie:a37d4f43dda9",
-   "title": "Freebie Radar：🎉PhanthyCode 每月3000积分+每天签到300积分，可免费使用多款模型",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 70 分 · 兑换码：QX86-B9BJ-8WFQ 🎉PhanthyCode每月3000积分+每天签到300积分，可免费使用多款模型可接入magpie插件反代api出来用注册地址: https://code.phanthy.com/注册时可以填写邀请码QX86-B9BJ-8WFQ需要+86手机号注册 ，可接码，介意的绕路 💡 每月3000积分+每天签到300积分 https://www.nodeseek.com/post-1126246-1",
-   "free": "🎉PhanthyCode 每月3000积分+每天签到300积分，可免费使用多款模型 AI 额度 · 白嫖福利 · 免费 · 70 分 · 兑换码：QX86-B9BJ-8WFQ 🎉PhanthyCode每月3000积分+每天签到300积分，可",
-   "links": [
-    "https://www.nodeseek.com/post-1126246-1"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-13 15:08",
-   "card_required": false,
-   "found_at": "2026-12-13 16:00"
-  },
-  {
-   "key": "rss-freebie:b6adb250752c",
-   "title": "Freebie Radar：主流 AI 免费 API 额度渠道全汇总福利贴",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 74 分 不用充钱，主流AI免费API额度渠道全汇总Gemini系列1，Gemini3.5Flash，免费API1500次/天 https://i-w-i.com/welfare/veridrop-gemini-flash.html2 ，Gemini官方免费层，Google账号登录即用 https://i-w-i.com/welf 💡 Gemini官方免费层，Google账号登录即用 https://www.nodeseek.com/post-1126247-1",
-   "free": "主流 AI 免费 API 额度渠道全汇总福利贴 AI 额度 · 白嫖福利 · 免费 · 74 分 不用充钱，主流AI免费API额度渠道全汇总Gemini系列1，Gemini3.5Flash，免费API1500次/天 https://i-w-",
-   "links": [
-    "https://www.nodeseek.com/post-1126247-1"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-13 15:10",
-   "card_required": false,
-   "found_at": "2026-12-13 16:00"
-  },
-  {
-   "key": "rss-freebie:6c5824423e08",
-   "title": "Freebie Radar：刚发现甲骨文有免费按对象存储20G，可用作我博客的下载站",
-   "what": "云服务 · 白嫖福利 · 免费 · 71 分 刚发现甲骨文有免费按对象存储20G，可用作我博客的下载站 💡 甲骨文免费层提供20G对象存储 https://t.me/s/nodeseekc/1074983",
-   "free": "刚发现甲骨文有免费按对象存储20G，可用作我博客的下载站 云服务 · 白嫖福利 · 免费 · 71 分 刚发现甲骨文有免费按对象存储20G，可用作我博客的下载站 💡 甲骨文免费层提供20G对象存储 https://t.me/s/nodese",
-   "links": [
-    "https://t.me/s/nodeseekc/1074983"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-13 15:56",
-   "card_required": false,
-   "found_at": "2026-12-13 16:00"
-  },
-  {
-   "key": "hn:50873599",
-   "title": "Hacker News：AI agent cracks HDMI video encryption with private keys pull",
-   "what": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+    "https://shipi18n.com/blog/where-broken-translations-come-from"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 15:24",
+   "posted_at": "12-13 18:12",
    "card_required": false,
-   "found_at": "2026-12-13 16:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "hn:50873600",
-   "title": "Hacker News：Show HN: Igotchu – Catch auth, payment, and DB bugs in AI-bu",
-   "what": "Show HN: Igotchu – Catch auth, payment, and DB bugs in AI-built apps before prod",
+   "key": "hn:50874821",
+   "title": "Hacker News：All-uncensored-AI: Your own uncensored AI on your computer o",
+   "what": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/abhijeeth12/igotchu"
+    "https://github.com/51bodila/all-uncensored-ai"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 15:24",
+   "posted_at": "12-13 18:42",
    "card_required": false,
-   "found_at": "2026-12-13 16:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "hn:50873662",
-   "title": "Hacker News：Show HN: The Linked System – AI agents that only learn from ",
-   "what": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+   "key": "hn:50875388",
+   "title": "Hacker News：Show HN: Financial Sentiment – small MIT-licensed model for ",
+   "what": "Show HN: Financial Sentiment – small MIT-licensed model for financial text tone",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aioceanblue.com/agentproof/linked-system/"
+    "https://github.com/arsentev-ai/finbert-alternative-financial-sentiment"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 15:34",
+   "posted_at": "12-13 19:55",
    "card_required": false,
-   "found_at": "2026-12-13 16:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "hn:50873756",
-   "title": "Hacker News：AI Names (By Jochen Voss)",
-   "what": "AI Names (By Jochen Voss)",
+   "key": "hn:50875479",
+   "title": "Hacker News：Show HN: I turned 142 pages of AI vendors' prompting docs in",
+   "what": "Show HN: I turned 142 pages of AI vendors' prompting docs into per-model rules",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.seehuhn.de/blog/ai-names/"
+    "https://thepromptbuilder.ai/try"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 15:52",
+   "posted_at": "12-13 20:07",
    "card_required": false,
-   "found_at": "2026-12-13 16:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "hn:50873585",
-   "title": "Hacker News：Show HN: OpenBAO vault with DPoP for coding agents",
-   "what": "Show HN: OpenBAO vault with DPoP for coding agents",
+   "key": "hn:50875538",
+   "title": "Hacker News：How OpenAI beat me to prove pi + e is irrational",
+   "what": "How OpenAI beat me to prove pi + e is irrational",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://vibealloy.app"
+    "https://kuber.studio/blog/AI/pi-plus-e"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 15:21",
+   "posted_at": "12-13 20:14",
    "card_required": false,
-   "found_at": "2026-12-13 16:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "x:2131989598205247670",
-   "title": "X 搜索“Gemini”：CHRISTMAS & NEW YEAR SPECIAL OFFERS FOR ",
-   "what": "CHRISTMAS & NEW YEAR SPECIAL OFFERS FOR U 🎅🎆 🎄KUOTA INDOSAT IM3 - 100GB 90RB - 166GB 100RB - 250GB 125RB 🎄KUOTA TRI BIMA - 30GB 50RB - 100GB 90RB - 130GB 100RB ⚠️ hanya untuk nomor tertentu ✅ dapatkan xtra langganan aplikasi streaming pilihan & google gemini+ #zonauang",
+   "key": "hn:50875600",
+   "title": "Hacker News：Nix and AI: A Heavenly Match",
+   "what": "Nix and AI: A Heavenly Match",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/axlalxndr/status/2131989598205247670"
+    "https://www.nijho.lt/post/nix-and-ai/"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 13:48",
+   "source": "Hacker News",
+   "posted_at": "12-13 20:22",
    "card_required": false,
-   "found_at": "2026-12-13 16:00"
+   "found_at": "2026-12-13 20:44"
   },
   {
-   "key": "x:2131989798432997386",
-   "title": "X 搜索“Gemini”：MENJUAL PAKET KUOTA INTERNET XL 🔥65gb 95",
-   "what": "MENJUAL PAKET KUOTA INTERNET XL 🔥65gb 95rb 🔥100gb 110rb 🔥150gb 145rb ✅ sisa kuota dapat diakumulasi ✅ free kuota roaming ke 9 negara ✅ gratis nelfon & sms unlimited ✅ xtra subs apps streaming & gemini+ 📌FLEX MAX 📌FLEX MINI 📌BEBAS PUAS 📌XL AKRAB #ZONAUANG SUNDAY",
-   "free": "MENJUAL PAKET KUOTA INTERNET XL 🔥65gb 95rb 🔥100gb 110rb 🔥150gb 145rb ✅ sisa kuota dapat diakumulasi ✅ free kuota roaming",
+   "key": "hn:50875605",
+   "title": "Hacker News：Rather than use AI platform artifacts, create apps you own",
+   "what": "Rather than use AI platform artifacts, create apps you own",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/axlalxndr/status/2131989798432997386"
+    "https://gbro3n.substack.com/p/rather-than-use-ai-platform-artifacts"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 13:49",
+   "source": "Hacker News",
+   "posted_at": "12-13 20:23",
    "card_required": false,
-   "found_at": "2026-12-13 16:00"
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "hn:50875625",
+   "title": "Hacker News：The Superpowers plugin is probably making your AI coding age",
+   "what": "The Superpowers plugin is probably making your AI coding agent worse",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 20:26",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "hn:50875661",
+   "title": "Hacker News：Paintings, Creative Destruction and Generative AI",
+   "what": "Paintings, Creative Destruction and Generative AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.datagubbe.se/aisludge/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 20:31",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "hn:50875703",
+   "title": "Hacker News：Show HN: Dockhold – Tell your AI tool \"put this online\" and ",
+   "what": "Show HN: Dockhold – Tell your AI tool \"put this online\" and the app stays on",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 20:37",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "hn:50874971",
+   "title": "Hacker News：Show HN: Canary in the coal mine - local Go daemon, CLI and ",
+   "what": "Show HN: Canary in the coal mine - local Go daemon, CLI and MCP for IBKR",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/osauer/canary/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 18:59",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "gh:twobirdsfly/Hentai-Park",
+   "title": "GitHub trending twobirdsfly/Hentai-Park",
+   "what": "twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "free": "见仓库 README（trending 免费相关）",
+   "links": [
+    "https://github.com/twobirdsfly/Hentai-Park"
+   ],
+   "source": "GitHub trending 日榜",
+   "posted_at": "12-13 20:44",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "gh:DietrichGebert/ponytail",
+   "title": "GitHub trending DietrichGebert/ponytail",
+   "what": "DietrichGebert / ponytail Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "free": "见仓库 README（trending 免费相关）",
+   "links": [
+    "https://github.com/DietrichGebert/ponytail"
+   ],
+   "source": "GitHub trending 日榜",
+   "posted_at": "12-13 20:44",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "gh:cayden970207/nb3-pixel-character-craft",
+   "title": "GitHub 仓库 cayden970207/nb3-pixel-character-craft",
+   "what": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/cayden970207/nb3-pixel-character-craft"
+   ],
+   "source": "GitHub search agent（最近 3 天）",
+   "posted_at": "12-13 11:00",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "gh:AlexHash847/kernix",
+   "title": "GitHub 仓库 AlexHash847/kernix",
+   "what": "Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tunable operations that run through a dry-run preview, an Ed25519-signed root agent and a hash-chained audit log.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/AlexHash847/kernix"
+   ],
+   "source": "GitHub search agent（最近 3 天）",
+   "posted_at": "12-13 13:46",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
+  },
+  {
+   "key": "gh:h9-tec/llm-application-system-design",
+   "title": "GitHub 仓库 h9-tec/llm-application-system-design",
+   "what": "An engineering field guide to building reliable LLM applications: inference, context, retrieval, tools, workflows, agents, evaluation, and operations.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/h9-tec/llm-application-system-design"
+   ],
+   "source": "GitHub search LLM（最近 3 天）",
+   "posted_at": "12-13 14:32",
+   "card_required": false,
+   "found_at": "2026-12-13 20:44"
   }
  ]
 }

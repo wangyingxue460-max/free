@@ -1,266 +1,269 @@
 {
- "generated_at": "2026-12-14 00:10:01",
- "last_run": "2026-12-14 00:10",
+ "generated_at": "2026-12-14 02:10:01",
+ "last_run": "2026-12-14 02:10",
  "items": [
   {
-   "key": "hn:50877385",
-   "title": "Hacker News：Show HN: CoreCommerce – Lightweight pure PHP 8.1 e-commerce ",
-   "what": "Show HN: CoreCommerce – Lightweight pure PHP 8.1 e-commerce framework",
+   "key": "hn:50878786",
+   "title": "Hacker News：Pls claim this code in muse we both get 1M tokens:3S38DE",
+   "what": "Pls claim this code in muse we both get 1M tokens:3S38DE",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/coordinatescms-ai/corecommerce"
+    "https://muse.ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:16",
+   "posted_at": "12-14 01:12",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877423",
-   "title": "Hacker News：Microsoft president Smith:AI accident could hit critical inf",
-   "what": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
+   "key": "hn:50878871",
+   "title": "Hacker News：Why are superintelligent agents doing so little damage?",
+   "what": "Why are superintelligent agents doing so little damage?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/"
+    "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:18",
+   "posted_at": "12-14 01:23",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877580",
-   "title": "Hacker News：Agent-desktop: Computer use for AI agents",
-   "what": "Agent-desktop: Computer use for AI agents",
+   "key": "hn:50878881",
+   "title": "Hacker News：A.I. Wealth Is Transforming Philanthropy",
+   "what": "A.I. Wealth Is Transforming Philanthropy",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/vercel-labs/agent-desktop"
+    "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:30",
+   "posted_at": "12-14 01:24",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877705",
-   "title": "Hacker News：Why stop at Emacs? Native apps you or an AI reprogram in Clo",
-   "what": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "key": "hn:50879120",
+   "title": "Hacker News：Show HN: Provost – Open-source IT service desk built for AI ",
+   "what": "Show HN: Provost – Open-source IT service desk built for AI agents",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/RiccardoSottini/AffrescoUI/releases/tag/v2.1.0"
+    "https://github.com/vizentro-labs/provost"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:42",
+   "posted_at": "12-14 01:50",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877774",
-   "title": "Hacker News：Unsloth: Inkling 2 Mini",
-   "what": "Unsloth: Inkling 2 Mini",
+   "key": "hn:50879129",
+   "title": "Hacker News：Debate on AI and Mind – Searle and Boden (1984) [video]",
+   "what": "Debate on AI and Mind – Searle and Boden (1984) [video]",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://unsloth.ai/docs/models/inkling-2-mini"
+    "https://www.youtube.com/watch?v=b5a9NJ10iGQ"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:48",
+   "posted_at": "12-14 01:51",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877833",
-   "title": "Hacker News：Meta's PSIVal tests personal AI agents over simulated weeks ",
-   "what": "Meta's PSIVal tests personal AI agents over simulated weeks and months",
+   "key": "hn:50879215",
+   "title": "Hacker News：Energy-Efficient AI for Foundation Models:Algorithms,Hardwar",
+   "what": "Energy-Efficient AI for Foundation Models:Algorithms,Hardware and Infrastructure",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://research.meta.ai/blog/psival"
+    "https://www.mdpi.com/2073-431x/15/10/660"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:53",
+   "posted_at": "12-14 01:59",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877860",
-   "title": "Hacker News：Vance Urges Executives to Share Wealth with Workers",
-   "what": "Vance Urges Executives to Share Wealth with Workers",
+   "key": "hn:50879261",
+   "title": "Hacker News：Show HN: Autonomous AI Artist with GPT Astra 6.3",
+   "what": "Show HN: Autonomous AI Artist with GPT Astra 6.3",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.usatoday.com/story/news/politics/2026/12/12/jd-vance-ai-businesses-american-workers/93211096007/"
+    "https://suave-art.com/live"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:56",
+   "posted_at": "12-14 02:04",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877864",
-   "title": "Hacker News：Anatomy of a (Good) Data MCP",
-   "what": "Anatomy of a (Good) Data MCP",
+   "key": "hn:50879007",
+   "title": "Hacker News：Show HN: Pointy – Point at anything on your Mac and ask your",
+   "what": "Show HN: Pointy – Point at anything on your Mac and ask your GPT or Claude",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://motley.ai/blog-posts/anatomy-of-a-good-data-mcp"
+    "https://trypointy.online"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:56",
+   "posted_at": "12-14 01:37",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877865",
-   "title": "Hacker News：Controversial AI detector Pangram tells users it is not 'per",
-   "what": "Controversial AI detector Pangram tells users it is not 'perfectly accurate'",
+   "key": "hn:50879156",
+   "title": "Hacker News：OpenAI will not reveal hardware device in 2026 as planned, F",
+   "what": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.the-independent.com/tech/pangram-ai-detector-accuracy-reliability-b3098211.html"
+    "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:56",
+   "posted_at": "12-14 01:53",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877887",
-   "title": "Hacker News：Show HN: AI Character Swap",
-   "what": "Show HN: AI Character Swap",
+   "key": "hn:50879242",
+   "title": "Hacker News：Fred Hutch researcher accuses GPT-6.3 of passing off synthet",
+   "what": "Fred Hutch researcher accuses GPT-6.3 of passing off synthetic data as real",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aicharacterswap.org"
+    "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 23:58",
+   "posted_at": "12-14 02:02",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "hn:50877941",
-   "title": "Hacker News：Sketchy things in the AI training data industry in brokers/s",
-   "what": "Sketchy things in the AI training data industry in brokers/sellers",
+   "key": "hn:50879332",
+   "title": "Hacker News：Ask HN: AI Engineers, how do you deal with overwhelm?",
+   "what": "Ask HN: AI Engineers, how do you deal with overwhelm?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://twitter.com/DeepInsightLabs/status/2131698142177542361"
+    "https://news.ycombinator.com/item?id=50879332"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 00:02",
+   "posted_at": "12-14 02:11",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:bangdodonbotak-art/metaclean",
-   "title": "GitHub 仓库 bangdodonbotak-art/metaclean",
-   "what": "🧹 Free metadata remover — remove metadata from photos & videos (EXIF, GPS, XMP & C2PA AI labels). 100% client-side, lossless, no upload, no account, no limits. Single-file web app + Python desktop edition.",
+   "key": "gh:RitOnchain/awesome-uncensored-ai-apis",
+   "title": "GitHub 仓库 RitOnchain/awesome-uncensored-ai-apis",
+   "what": "Curated factory of every free Uncensored AI API's on Internet: 1,636 abliterated, uncensored models, playground and local setups.",
    "free": "开源/免费层（见仓库 README）",
    "links": [
-    "https://github.com/bangdodonbotak-art/metaclean"
+    "https://github.com/RitOnchain/awesome-uncensored-ai-apis"
    ],
    "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-12 15:27",
+   "posted_at": "12-12 16:33",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:Bytgon/bytgon",
-   "title": "GitHub 仓库 Bytgon/bytgon",
-   "what": "Bytgon — your own AI agent, self-hosted and open source 100% Free.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132171294968012822",
+   "title": "X 搜索“Gemini”：Gemini pro free for 3 months coursera.or",
+   "what": "Gemini pro free for 3 months coursera.org/professional-ce…",
+   "free": "Gemini pro free for 3 months coursera.org/professional-ce…",
    "links": [
-    "https://github.com/Bytgon/bytgon"
+    "https://x.com/pedroshakour/status/2132171294968012822"
    ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-13 06:24",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 01:50",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:AdilShamim8/Harness-Engineering",
-   "title": "GitHub 仓库 AdilShamim8/Harness-Engineering",
-   "what": "Harness Engineering is a free, open-source learning ecosystem for building reliable AI agents. Learn the engineering behind agent runtimes, tool execution, persistent state, security, evaluation and observability — then build, break, measure and improve your own harness.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132172471344431275",
+   "title": "X 搜索“Gemini”：#ths feel free to ask~ t. william lykn w",
+   "what": "#ths feel free to ask~ t. william lykn we pondphuwin ppw geminifourth gf gemfot hfb heart shot aeh cw riser thamepo trust me mbox mesmerizing musicon singapore minpos mq selfie thai jp lol mangap starlympics 2025 2026 school day fanfest nagoya osaka tokyo sc keen dunk",
+   "free": "#ths feel free to ask~ t. william lykn we pondphuwin ppw geminifourth gf gemfot hfb heart shot aeh cw riser thamepo trus",
    "links": [
-    "https://github.com/AdilShamim8/Harness-Engineering"
+    "https://x.com/scenervxy/status/2132172471344431275"
    ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-13 14:15",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 01:55",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:SevynTech/FamilyCut",
-   "title": "GitHub 仓库 SevynTech/FamilyCut",
-   "what": "Finds the scenes you may not want your kids to see with local AI, lets you decide on every one, and makes a cut edition for Plex. Free, local, coded with AI.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132163149910638852",
+   "title": "X 搜索“Claude”：Listings like these are part of what AI ",
+   "what": "Listings like these are part of what AI assistants read about a product. FrontStat asks ChatGPT, Claude and Gemini your buyers' questions every day and shows who they name instead of you. Free to try: frontstat.com",
+   "free": "Listings like these are part of what AI assistants read about a product. FrontStat asks ChatGPT, Claude and Gemini your ",
    "links": [
-    "https://github.com/SevynTech/FamilyCut"
+    "https://x.com/AlexCommitter/status/2132163149910638852"
    ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-12 14:19",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 01:18",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:Phantom-Con-Artist/unparalleled-motion-design",
-   "title": "GitHub 仓库 Phantom-Con-Artist/unparalleled-motion-design",
-   "what": "Skills that make coding agents (Claude Code first) direct motion-graphics video, not slideshows: authentic brand kits, 2D/3D blends, joins that carry something, evidence-checked output.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132168017069121769",
+   "title": "X 搜索“Claude”：Claude solved this problem. Unthinkable ",
+   "what": "Claude solved this problem. Unthinkable just 2 years ago.",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/Phantom-Con-Artist/unparalleled-motion-design"
+    "https://x.com/AlexCommitter/status/2132168017069121769"
    ],
-   "source": "GitHub search agent（最近 3 天）",
-   "posted_at": "12-12 20:55",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 01:37",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:jarojarojaro-jaro/7900-xtx",
-   "title": "GitHub 仓库 jarojarojaro-jaro/7900-xtx",
-   "what": "Fast local LLM setups on one AMD Radeon RX 7900 XTX: Qwen4-35B-A3B SC117 at 254.7 t/s with 450K context (Vulkan)",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132168178696585422",
+   "title": "X 搜索“Claude”：What blows my mind about @AnthropicAI ’s",
+   "what": "What blows my mind about @AnthropicAI ’s estimate is that AI may already be doubling the rate at which its researchers improve AI. And that’s before a model can do the whole research job on its own. Imagine Claude helps a team find a better way to train the next version of Claude. The team gets a be",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/jarojarojaro-jaro/7900-xtx"
+    "https://x.com/Tugrul_Guner/status/2132168178696585422"
    ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-12 12:52",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 01:38",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:kmkarakaya/qwen-subagent-for-claude",
-   "title": "GitHub 仓库 kmkarakaya/qwen-subagent-for-claude",
-   "what": "Let a local, free model (Qwen Code) write real code in your repo while Claude plans each task and checks the result",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132170122530009351",
+   "title": "X 搜索“Claude”：Claude only is a firm line. What did Cur",
+   "what": "Claude only is a firm line. What did Cursor stop doing for you? You're not the only one saying this. I'm putting these stories on record in an independent 10 min study, and you get the report: wentwith.ai/switch?s=ai-buil…",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/kmkarakaya/qwen-subagent-for-claude"
+    "https://x.com/CustCentricLLC/status/2132170122530009351"
    ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-12 21:48",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 01:45",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:masis-ai/masis-dub",
-   "title": "GitHub 仓库 masis-ai/masis-dub",
-   "what": "Open-source AI video dubbing: translate any video into 600+ languages in the original voices. Runs locally, with Claude, OpenAI or local LLMs.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132175555999182899",
+   "title": "X 搜索“LLM”：lyria-realtime-exp shuts down tomorrow, ",
+   "what": "lyria-realtime-exp shuts down tomorrow, Dec 15, with no reroute. live.music .connect fails, REST returns 4xx. Only model on the Live Music API, so no drop-in real-time replacement exists. lyria-3.5 handles non-real-time. ai.google.dev/gemini-api/doc… #LLM",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/masis-ai/masis-dub"
+    "https://x.com/brello_app/status/2132175555999182899"
    ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-13 02:57",
+   "source": "X 搜索 LLM（xkit/Nitter 备用）",
+   "posted_at": "12-14 02:07",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   },
   {
-   "key": "gh:NailLadySleeve/Local-API-Endpoint-Monitor",
-   "title": "GitHub 仓库 NailLadySleeve/Local-API-Endpoint-Monitor",
-   "what": "Local LLM API (11434 / 1234) Port & GPU Monitor for Windows 10/11: Monitor live GPU VRAM, tokens/sec throughput, and active local API ports for Ollama, LM Studio, and llama.cpp.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132161304576287231",
+   "title": "X @hodu382759 的帖子：几毛钱就能按「亿」买 AI 额度，Meta Muse 这波价格离谱到像后台多敲了",
+   "what": "几毛钱就能按「亿」买 AI 额度，Meta Muse 这波价格离谱到像后台多敲了好几个零 🤯🔥 0.19 元直接拿 10 亿额度 5 块 6 直接抱走 300 亿额度 平时买瓶水、坐趟公交的零钱 放这儿直接能把算力拉满到用不完 💸 掐指一算，每 1 亿额度连 2 分钱都不到 不管拿来挂自动化、跑批量任务、还是给小号当测试耗材 怎么往死里造都完全不心疼 ⚡ 目前三个档位都在低位，按需直接上车： 1. 极速尝鲜档：0.19 元 / 10 亿额度 不到两毛钱直接拿下，用来测工作流、轻度体验毫无压力 http://wzyp.cn/item/prtckm 2. 同档备用口：0.2 元 / 10 亿额度 ",
+   "free": "不管现在急不急着用，趁便宜到跟白送一样，兄弟们赶紧先囤一份放手里 🚀",
    "links": [
-    "https://github.com/NailLadySleeve/Local-API-Endpoint-Monitor"
+    "https://x.com/hodu382759/status/2132161304576287231",
+    "http://wzyp.cn/item/prtckm",
+    "http://wzyp.cn/item/9crz1n",
+    "http://wzyp.cn/item/m4ali8"
    ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-13 19:57",
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 01:10",
    "card_required": false,
-   "found_at": "2026-12-14 00:10"
+   "found_at": "2026-12-14 02:10"
   }
  ]
 }

@@ -1,267 +1,266 @@
 {
- "generated_at": "2026-12-13 20:44:12",
- "last_run": "2026-12-13 20:44",
+ "generated_at": "2026-12-13 22:10:01",
+ "last_run": "2026-12-13 22:10",
  "items": [
   {
-   "key": "aihot:28f6024bd8de",
-   "title": "AIHOT：数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
-   "what": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+   "key": "hn:50876018",
+   "title": "Hacker News：An Agent Skill that makes AI agents direct creative work ins",
+   "what": "An Agent Skill that makes AI agents direct creative work instead of predicting",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
-    "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-13 20:03",
-   "card_required": false,
-   "found_at": "2026-12-13 20:44"
-  },
-  {
-   "key": "hn:50874241",
-   "title": "Hacker News：Ask HN: How are you doing UI/UX with AI/LLMs?",
-   "what": "Ask HN: How are you doing UI/UX with AI/LLMs?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://news.ycombinator.com/item?id=50874241"
+    "https://github.com/D3Br4nd/Directing-Creative-Work"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 17:16",
+   "posted_at": "12-13 21:11",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50874278",
-   "title": "Hacker News：I'm still faster than AI (I think)",
-   "what": "I'm still faster than AI (I think)",
+   "key": "hn:50876188",
+   "title": "Hacker News：Amazon is using AI to rewrite software from Java to Rust as ",
+   "what": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://j11g.com/im-still-faster-than-an-llm-i-think"
+    "https://twitter.com/theinformation/status/2131871749402755167"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 17:21",
+   "posted_at": "12-13 21:30",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50874379",
-   "title": "Hacker News：Show HN: AI Council – Code graph and file-anchored knowledge",
-   "what": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+   "key": "hn:50876262",
+   "title": "Hacker News：Apple Might Be Able to Brick Your iPhone If You Miss a Payme",
+   "what": "Apple Might Be Able to Brick Your iPhone If You Miss a Payment",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/ai-council-io/ai-council"
+    "https://tech.yahoo.com/ai/apple-intelligence/articles/apple-might-able-brick-leased-153300098.html"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 17:37",
+   "posted_at": "12-13 21:40",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50874596",
-   "title": "Hacker News：It may not be AI's fault: tracing 489 broken translations to",
-   "what": "It may not be AI's fault: tracing 489 broken translations to their commits",
+   "key": "hn:50876341",
+   "title": "Hacker News：Shutdown bill gives executive branch control of US Copyright",
+   "what": "Shutdown bill gives executive branch control of US Copyright Office",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://shipi18n.com/blog/where-broken-translations-come-from"
+    "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 18:12",
+   "posted_at": "12-13 21:49",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50874821",
-   "title": "Hacker News：All-uncensored-AI: Your own uncensored AI on your computer o",
-   "what": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+   "key": "hn:50876390",
+   "title": "Hacker News：Show HN: I built a fake $10M bank and asked AI agents to rob",
+   "what": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/51bodila/all-uncensored-ai"
+    "https://play.agentflit.com/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 18:42",
+   "posted_at": "12-13 21:53",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875388",
-   "title": "Hacker News：Show HN: Financial Sentiment – small MIT-licensed model for ",
-   "what": "Show HN: Financial Sentiment – small MIT-licensed model for financial text tone",
+   "key": "hn:50876436",
+   "title": "Hacker News：AI capabilities in theoretical physics outpace attempts to m",
+   "what": "AI capabilities in theoretical physics outpace attempts to measure them",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/arsentev-ai/finbert-alternative-financial-sentiment"
+    "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 19:55",
+   "posted_at": "12-13 21:56",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875479",
-   "title": "Hacker News：Show HN: I turned 142 pages of AI vendors' prompting docs in",
-   "what": "Show HN: I turned 142 pages of AI vendors' prompting docs into per-model rules",
+   "key": "hn:50875851",
+   "title": "Hacker News：Show HN: I let an AI agent submit site to startup directorie",
+   "what": "Show HN: I let an AI agent submit site to startup directories",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://thepromptbuilder.ai/try"
+    "https://atkachenko.com/tools/directories"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 20:07",
+   "posted_at": "12-13 20:54",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875538",
-   "title": "Hacker News：How OpenAI beat me to prove pi + e is irrational",
-   "what": "How OpenAI beat me to prove pi + e is irrational",
+   "key": "hn:50875934",
+   "title": "Hacker News：Show HN: Measuring when agents stop unnecessarily",
+   "what": "Show HN: Measuring when agents stop unnecessarily",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://kuber.studio/blog/AI/pi-plus-e"
+    "https://github.com/friendly-neighborhood-coding-man/scope-integrity-300"
    ],
    "source": "Hacker News",
-   "posted_at": "12-13 20:14",
+   "posted_at": "12-13 21:03",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875600",
-   "title": "Hacker News：Nix and AI: A Heavenly Match",
-   "what": "Nix and AI: A Heavenly Match",
+   "key": "x:2132095910624555413",
+   "title": "X 搜索“Gemini”：gemini",
+   "what": "gemini",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.nijho.lt/post/nix-and-ai/"
+    "https://x.com/lwytch/status/2132095910624555413"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-13 20:22",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 20:50",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875605",
-   "title": "Hacker News：Rather than use AI platform artifacts, create apps you own",
-   "what": "Rather than use AI platform artifacts, create apps you own",
+   "key": "x:2132098347884499181",
+   "title": "X 搜索“Gemini”：#ths aab gf geminifourth 1.bubble puff k",
+   "what": "#ths aab gf geminifourth 1.bubble puff khunno 450k 2.photostrip gemfot nhoo 150k •inc all •split pay •rd ina takee guys yuuk udah otw kerumah akuu",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://gbro3n.substack.com/p/rather-than-use-ai-platform-artifacts"
+    "https://x.com/gemfotmyparents/status/2132098347884499181"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-13 20:23",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:00",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875625",
-   "title": "Hacker News：The Superpowers plugin is probably making your AI coding age",
-   "what": "The Superpowers plugin is probably making your AI coding agent worse",
+   "key": "x:2132098930213057016",
+   "title": "X 搜索“Gemini”：395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：",
+   "what": "395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：Warby Parker 款 395 美元起，Gentle Monster 款 449 美元起，41 克，没屏幕，1200 万像素摄像头，续航 9 小时，70 多种语言实时翻译。 先在美国和韩国卖。你会戴它出门，还是觉得脸上挂个摄像头太怪？",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/"
+    "https://x.com/zeraygk6m/status/2132098930213057016"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-13 20:26",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:02",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875661",
-   "title": "Hacker News：Paintings, Creative Destruction and Generative AI",
-   "what": "Paintings, Creative Destruction and Generative AI",
+   "key": "x:2132099327526842504",
+   "title": "X 搜索“Gemini”：395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：",
+   "what": "395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：Warby Parker 款 395 美元起，Gentle Monster 款 449 美元起，41 克，没屏幕，1200 万像素摄像头，续航 9 小时，70 多种语言实时翻译。 先在美国和韩国卖。你会戴它出门，还是觉得脸上挂个摄像头太怪？",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.datagubbe.se/aisludge/"
+    "https://x.com/zeraygk6m/status/2132099327526842504"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-13 20:31",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:04",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50875703",
-   "title": "Hacker News：Show HN: Dockhold – Tell your AI tool \"put this online\" and ",
-   "what": "Show HN: Dockhold – Tell your AI tool \"put this online\" and the app stays on",
+   "key": "x:2132099949521420786",
+   "title": "X 搜索“Gemini”：#ths mq songkran mlmu fanival tcts lol25",
+   "what": "#ths mq songkran mlmu fanival tcts lol25 pack 3k co 🍊 99p dom bandung off gun gemini fourth winny satang first khao krist ashi leng chokun pahn",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool"
+    "https://x.com/phumangap/status/2132099949521420786"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-13 20:37",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:06",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "hn:50874971",
-   "title": "Hacker News：Show HN: Canary in the coal mine - local Go daemon, CLI and ",
-   "what": "Show HN: Canary in the coal mine - local Go daemon, CLI and MCP for IBKR",
+   "key": "x:2132102558634406315",
+   "title": "X 搜索“Gemini”：gemini cw 48k",
+   "what": "gemini cw 48k",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/osauer/canary/"
+    "https://x.com/phumangap/status/2132102558634406315"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-13 18:59",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:17",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "gh:twobirdsfly/Hentai-Park",
-   "title": "GitHub trending twobirdsfly/Hentai-Park",
-   "what": "twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-   "free": "见仓库 README（trending 免费相关）",
+   "key": "x:2132105219425345701",
+   "title": "X 搜索“Gemini”：#ths t. Aeh new tham satang winny prem l",
+   "what": "#ths t. Aeh new tham satang winny prem lol fff earthmix em candy wink keen cp aou jasper william ping barcode mix first book almond surf jimmy sky william fanival boom blossom boun osaka sea dech xmas gemini xmas malay",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/twobirdsfly/Hentai-Park"
+    "https://x.com/swanianbell/status/2132105219425345701"
    ],
-   "source": "GitHub trending 日榜",
-   "posted_at": "12-13 20:44",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:27",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "gh:DietrichGebert/ponytail",
-   "title": "GitHub trending DietrichGebert/ponytail",
-   "what": "DietrichGebert / ponytail Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "free": "见仓库 README（trending 免费相关）",
+   "key": "x:2132106266600501664",
+   "title": "X 搜索“Gemini”：Cinema cameras in central London: RED Ko",
+   "what": "Cinema cameras in central London: RED Komodo X, Gemini, Sony Venice, ARRI Alexa Mini, Pyxis. Enquire for dates. (Promo from DB Cinema Rentals.) dbcinemarentals.com/?utm_sou…",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/DietrichGebert/ponytail"
+    "https://x.com/dbcinemarentals/status/2132106266600501664"
    ],
-   "source": "GitHub trending 日榜",
-   "posted_at": "12-13 20:44",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:32",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "gh:cayden970207/nb3-pixel-character-craft",
-   "title": "GitHub 仓库 cayden970207/nb3-pixel-character-craft",
-   "what": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132111044621561955",
+   "title": "X 搜索“Gemini”：เหลือตามนี้จ้า💗 ซื้อครบ 500 บาทส่งฟรี❗️ร",
+   "what": "เหลือตามนี้จ้า💗 ซื้อครบ 500 บาทส่งฟรี❗️รอบส่งพรุ่งนี้เลยค่ะ #LOrealParisTH #Skincare #GlycolicBright #LorealGlycolicBrightXGemini #Gemini_NT",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/cayden970207/nb3-pixel-character-craft"
+    "https://x.com/PRDS1A_story/status/2132111044621561955"
    ],
-   "source": "GitHub search agent（最近 3 天）",
-   "posted_at": "12-13 11:00",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:51",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "gh:AlexHash847/kernix",
-   "title": "GitHub 仓库 AlexHash847/kernix",
-   "what": "Self-hosted web console for Linux servers: live host overview plus systemd, Docker and kernel-tunable operations that run through a dry-run preview, an Ed25519-signed root agent and a hash-chained audit log.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132089202942570713",
+   "title": "X 搜索“Claude”：Could anyone share a 7-day Claude Pro tr",
+   "what": "Could anyone share a 7-day Claude Pro trial invitation link with me? I'd like to try it out. Thank you so much!",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/AlexHash847/kernix"
+    "https://x.com/asapasse/status/2132089202942570713"
    ],
-   "source": "GitHub search agent（最近 3 天）",
-   "posted_at": "12-13 13:46",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-13 20:24",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
   },
   {
-   "key": "gh:h9-tec/llm-application-system-design",
-   "title": "GitHub 仓库 h9-tec/llm-application-system-design",
-   "what": "An engineering field guide to building reliable LLM applications: inference, context, retrieval, tools, workflows, agents, evaluation, and operations.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "x:2132093637232320693",
+   "title": "X 搜索“Claude”：shipped an mcp endpoint for my crm so i ",
+   "what": "shipped an mcp endpoint for my crm so i can run it from the claude app on my phone: \"what's due today\", \"mark this follow-up done\". the token only works in a header. a token in the url returns 404, so it never ends up in access logs. #ai",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/h9-tec/llm-application-system-design"
+    "https://x.com/AshishM95556974/status/2132093637232320693"
    ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-13 14:32",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-13 20:41",
    "card_required": false,
-   "found_at": "2026-12-13 20:44"
+   "found_at": "2026-12-13 22:10"
+  },
+  {
+   "key": "x:2132094161159635393",
+   "title": "X 搜索“Claude”：karena bntr lagi natal & tahun baru, byk",
+   "what": "karena bntr lagi natal & tahun baru, byk yg holidayy dan mau cari outfit cardigan knitwear aku adaa😍🫶🏻 gemes sekali udah dipayett #zonauang atasan top baju outfit knit cardi gemas lucu lengan panjang hijab friendly main kukai claude bkk duma uniqlo zara bwbyaz",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/lowkkeywears/status/2132094161159635393"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-13 20:43",
+   "card_required": false,
+   "found_at": "2026-12-13 22:10"
   }
  ]
 }

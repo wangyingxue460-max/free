@@ -1,7 +1,244 @@
 {
- "generated_at": "2026-12-13 22:10:01",
- "last_run": "2026-12-13 22:10",
+ "generated_at": "2026-12-13 23:10:01",
+ "last_run": "2026-12-13 23:10",
  "items": [
+  {
+   "key": "hn:50876647",
+   "title": "Hacker News：Running Qwen 3.5 4B locally with Ollama and OpenCode",
+   "what": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 22:15",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "hn:50876719",
+   "title": "Hacker News：Has anyone written a complex software system with Claude?",
+   "what": "Has anyone written a complex software system with Claude?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://news.ycombinator.com/item?id=50876719"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 22:22",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "hn:50876811",
+   "title": "Hacker News：AI attacked AWS,got down playing games",
+   "what": "AI attacked AWS,got down playing games",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://agentic.tracebit.com/agents-play-games/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 22:29",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "hn:50876994",
+   "title": "Hacker News：The Hardest Math Class Has a Brutal New Problem–and AI Can't",
+   "what": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 22:46",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "hn:50877091",
+   "title": "Hacker News：Show HN: Execlock – a lockfile for the files AI coding agent",
+   "what": "Show HN: Execlock – a lockfile for the files AI coding agents run automatically",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/gkganesh12/execlock"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-13 22:52",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "gh:duozokker/zack",
+   "title": "GitHub 仓库 duozokker/zack",
+   "what": "Tasks, wiki and time tracking for a small team and its AI agents, in one place every agent can read.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/duozokker/zack"
+   ],
+   "source": "GitHub search agent（最近 3 天）",
+   "posted_at": "12-11 14:10",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132100916115341820",
+   "title": "X 搜索“ChatGPT”：#localai #ai #text #chatgpt",
+   "what": "#localai #ai #text #chatgpt",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/alicegrabme/status/2132100916115341820"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:10",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132104037755494850",
+   "title": "X 搜索“ChatGPT”：تعليقات بتشوفونها الثلاثاء - بالنهاية فز",
+   "what": "تعليقات بتشوفونها الثلاثاء - بالنهاية فزت ومسامحه خالتو رابيكا وادري انها ملخبطه وما تقصد 🥹 - اهم شيء فزت بالفيلا واحتفلت والفوز الحقيقي محبتكم وووو خرابيط ChatGPT الفانز: - حرام نيتها طيبه مكذبه عليها التبوله 🥹 - لنا الكيك ولكم الشيك يا حديثين النعمه (وهم يغلون من جوا)",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/Rama_SA90/status/2132104037755494850"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:23",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132104213752901632",
+   "title": "X 搜索“ChatGPT”：How it's made: 1. ChatGPT image of the c",
+   "what": "How it's made: 1. ChatGPT image of the character on white 2. Cut out + upscaled (Real-ESRGAN) 3. Mirror shards drawn in code, each showing a shifted reflection 4. Assemble → hold → shatter, as an 8 s seamless loop",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/nosignal_op/status/2132104213752901632"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:23",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132110160403574897",
+   "title": "X 搜索“ChatGPT”：students ask chatgpt for everything now,",
+   "what": "students ask chatgpt for everything now, is the seo traffic dropping too?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/abhiijayVinayak/status/2132110160403574897"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-13 21:47",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132113765588250986",
+   "title": "X 搜索“ChatGPT”：I asked ChatGPT to create me a conceptua",
+   "what": "I asked ChatGPT to create me a conceptual Uzi album. Here's the album and tracklist:",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/gravestarracks/status/2132113765588250986"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-13 22:01",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132125850367857066",
+   "title": "X 搜索“ChatGPT”：Teri chatgpt ka writing teri chumt me da",
+   "what": "Teri chatgpt ka writing teri chumt me dal le bsdk english likhna aaye na bkl aa gaya chutgpt",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/CrispyPaneerr/status/2132125850367857066"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-13 22:49",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132119836197376483",
+   "title": "X 搜索“LLM”：And with llm we have bridged the gap bet",
+   "what": "And with llm we have bridged the gap between the two Btw would love to have u on my network...let's connect",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/rohitgrowth/status/2132119836197376483"
+   ],
+   "source": "X 搜索 LLM（xkit/Nitter 备用）",
+   "posted_at": "12-13 22:25",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132125600399909303",
+   "title": "X 搜索“LLM”：i normally use ai mode on google for sea",
+   "what": "i normally use ai mode on google for searches so used to using google it just feels more natural than running searches in an llm - although sometimes i do do that but mainly for deep research into a particular topic",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/lwytch/status/2132125600399909303"
+   ],
+   "source": "X 搜索 LLM（xkit/Nitter 备用）",
+   "posted_at": "12-13 22:48",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132119428611588431",
+   "title": "X @hodu382759 的帖子：你充的谷歌会员天天白扔一半钱！开源邪修把反重力算力直接干翻倍，连 Deep Th",
+   "what": "你充的谷歌会员天天白扔一半钱！开源邪修把反重力算力直接干翻倍，连 Deep Think 都抓进来当苦力 🤯💥 绝大多数人开了 Pro、Ultra，其实一直在白花冤枉钱 Antigravity 和 Gemini 网页端的额度本来就是分开算的 反重力刷空了只能干瞪眼 网页端那一整池满血算力，却天天放着吃灰 🤡 刚挖到一个野到没边的开源项目 agx 直接拿 MCP 把 Gemini 网页端打包成子 Agent 硬生生缝进了反重力的工作流里 ⚡ 这套邪修玩法有多狠，直接看： 1. 一份钱烧两套池子，算力原地翻倍 主 Agent 专管任务规划和改代码 子 Agent 直接薅 Gemini 网页端，专啃复",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132119428611588431",
+    "http://github.com/xsser/agx"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-13 22:24",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132120930008838158",
+   "title": "X @hodu382759 的帖子：炸了！彻底炸了！！！刚出的 GPT-6.3 Astra 免费用！！！ Jarvi",
+   "what": "炸了！彻底炸了！！！刚出的 GPT-6.3 Astra 免费用！！！ Jarvis 公益站这波真是把家底都掏出来了 不用蹲邀请码，直接拿邮箱就能注册上车 💸 白送的羊毛厚到离谱，直接看明细 ⚡ 1. 首签直接送 $300 额度，上手就能猛造 2. 前三天每天再白送 $100，连拿三天又白捡 300 刀 3. 用到一定额度还能继续返，边用边回血 重点玩法和注意点： 支持直接白嫖 GPT-6.3 Astra 手里有 Muse 的兄弟可以直接接进去猛薅 唯一注意：目前只支持 Codex 调用，别接错协议白折腾 趁现在还免邀请码、池子还没被薅干 赶紧先拿邮箱去占坑，把首签 $300 锁进兜里直接给我爽",
+   "free": "刚出的 GPT-6.3 Astra 免费用",
+   "links": [
+    "https://x.com/hodu382759/status/2132120930008838158",
+    "http://jarvisai.to/register?aff=5EZ92WNEC8ZN"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-13 22:30",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132127627116986421",
+   "title": "X @hodu382759 的帖子：GPT-6.3 Astra 被玩出无限额度了！5 步接上本地目录直接开蹬，亲测可",
+   "what": "GPT-6.3 Astra 被玩出无限额度了！5 步接上本地目录直接开蹬，亲测可用，手慢随时封口子 直接靠桌面 MCP 把本地项目直接挂进了网页版 走 Dot 对话就能无限蹬 6.3，还能直接读你电脑里的工作目录干活 ⚡ 全流程就 5 步，直接抄作业 👇 1. 下载最新版 Coding Tools MCP 桌面版 2. 创建工作区，文件夹路径填你的工作目录文件夹 3. 访问方式选「临时共享」，身份验证选「URL 令牌」 4. 创建成功后复制公网访问端点，配置到网页版 GPT 的 MCP 里面 5. 接着直接用 Dot 对话，立刻无限蹬 6.3，无缝读取你绑定的本地工作目录 四舍五入直接白嫖一套",
+   "free": "四舍五入直接白嫖一套无限额度的本地开发流 💸",
+   "links": [
+    "https://x.com/hodu382759/status/2132127627116986421",
+    "http://coding-tools-mcp.github.io/docs/"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-13 22:56",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
+  {
+   "key": "x:2132116531433832889",
+   "title": "X @jackluos3lpo 的帖子：如何让你的 ChatGPT 账户近乎无限使用 GPT-6.3 Astra？ 之前",
+   "what": "如何让你的 ChatGPT 账户近乎无限使用 GPT-6.3 Astra？ 之前分享过的 Dot 调用 Astra 的玩法依然可以尝试，而且现在最多可以尝试开启 6 个代理协同工作。 操作非常简单，打开你的 Dot，直接发送下面这段指令： 「先确认当前环境是否支持 GPT-6.3 Astra，若支持，则以最高推理强度的 GPT-6.3 Astra 作为主控代理，同时启动另外 5 个子代理，由主控代理负责拆解任务、分配工作、审核结果和最终交付。」 相比单个 Agent 执行任务，这种多代理协作模式更适合复杂编程、深度调研和大型项目。 当然，每个账号的环境和模型调度情况都不一样，降智程度也有所不同",
+   "free": "操作非常简单，打开你的 Dot，直接发送下面这段指令：",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2132116531433832889"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-13 22:12",
+   "card_required": false,
+   "found_at": "2026-12-13 23:10"
+  },
   {
    "key": "hn:50876018",
    "title": "Hacker News：An Agent Skill that makes AI agents direct creative work ins",
@@ -25,240 +262,6 @@
    ],
    "source": "Hacker News",
    "posted_at": "12-13 21:30",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "hn:50876262",
-   "title": "Hacker News：Apple Might Be Able to Brick Your iPhone If You Miss a Payme",
-   "what": "Apple Might Be Able to Brick Your iPhone If You Miss a Payment",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://tech.yahoo.com/ai/apple-intelligence/articles/apple-might-able-brick-leased-153300098.html"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-13 21:40",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "hn:50876341",
-   "title": "Hacker News：Shutdown bill gives executive branch control of US Copyright",
-   "what": "Shutdown bill gives executive branch control of US Copyright Office",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-13 21:49",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "hn:50876390",
-   "title": "Hacker News：Show HN: I built a fake $10M bank and asked AI agents to rob",
-   "what": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://play.agentflit.com/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-13 21:53",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "hn:50876436",
-   "title": "Hacker News：AI capabilities in theoretical physics outpace attempts to m",
-   "what": "AI capabilities in theoretical physics outpace attempts to measure them",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-13 21:56",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "hn:50875851",
-   "title": "Hacker News：Show HN: I let an AI agent submit site to startup directorie",
-   "what": "Show HN: I let an AI agent submit site to startup directories",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://atkachenko.com/tools/directories"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-13 20:54",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "hn:50875934",
-   "title": "Hacker News：Show HN: Measuring when agents stop unnecessarily",
-   "what": "Show HN: Measuring when agents stop unnecessarily",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://github.com/friendly-neighborhood-coding-man/scope-integrity-300"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-13 21:03",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132095910624555413",
-   "title": "X 搜索“Gemini”：gemini",
-   "what": "gemini",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/lwytch/status/2132095910624555413"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 20:50",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132098347884499181",
-   "title": "X 搜索“Gemini”：#ths aab gf geminifourth 1.bubble puff k",
-   "what": "#ths aab gf geminifourth 1.bubble puff khunno 450k 2.photostrip gemfot nhoo 150k •inc all •split pay •rd ina takee guys yuuk udah otw kerumah akuu",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/gemfotmyparents/status/2132098347884499181"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:00",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132098930213057016",
-   "title": "X 搜索“Gemini”：395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：",
-   "what": "395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：Warby Parker 款 395 美元起，Gentle Monster 款 449 美元起，41 克，没屏幕，1200 万像素摄像头，续航 9 小时，70 多种语言实时翻译。 先在美国和韩国卖。你会戴它出门，还是觉得脸上挂个摄像头太怪？",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zeraygk6m/status/2132098930213057016"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:02",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132099327526842504",
-   "title": "X 搜索“Gemini”：395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：",
-   "what": "395 美元，Gemini 住进眼镜里了。 Google 和三星的智能眼镜开卖：Warby Parker 款 395 美元起，Gentle Monster 款 449 美元起，41 克，没屏幕，1200 万像素摄像头，续航 9 小时，70 多种语言实时翻译。 先在美国和韩国卖。你会戴它出门，还是觉得脸上挂个摄像头太怪？",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zeraygk6m/status/2132099327526842504"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:04",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132099949521420786",
-   "title": "X 搜索“Gemini”：#ths mq songkran mlmu fanival tcts lol25",
-   "what": "#ths mq songkran mlmu fanival tcts lol25 pack 3k co 🍊 99p dom bandung off gun gemini fourth winny satang first khao krist ashi leng chokun pahn",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/phumangap/status/2132099949521420786"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:06",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132102558634406315",
-   "title": "X 搜索“Gemini”：gemini cw 48k",
-   "what": "gemini cw 48k",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/phumangap/status/2132102558634406315"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:17",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132105219425345701",
-   "title": "X 搜索“Gemini”：#ths t. Aeh new tham satang winny prem l",
-   "what": "#ths t. Aeh new tham satang winny prem lol fff earthmix em candy wink keen cp aou jasper william ping barcode mix first book almond surf jimmy sky william fanival boom blossom boun osaka sea dech xmas gemini xmas malay",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/swanianbell/status/2132105219425345701"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:27",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132106266600501664",
-   "title": "X 搜索“Gemini”：Cinema cameras in central London: RED Ko",
-   "what": "Cinema cameras in central London: RED Komodo X, Gemini, Sony Venice, ARRI Alexa Mini, Pyxis. Enquire for dates. (Promo from DB Cinema Rentals.) dbcinemarentals.com/?utm_sou…",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/dbcinemarentals/status/2132106266600501664"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:32",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132111044621561955",
-   "title": "X 搜索“Gemini”：เหลือตามนี้จ้า💗 ซื้อครบ 500 บาทส่งฟรี❗️ร",
-   "what": "เหลือตามนี้จ้า💗 ซื้อครบ 500 บาทส่งฟรี❗️รอบส่งพรุ่งนี้เลยค่ะ #LOrealParisTH #Skincare #GlycolicBright #LorealGlycolicBrightXGemini #Gemini_NT",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/PRDS1A_story/status/2132111044621561955"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-13 21:51",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132089202942570713",
-   "title": "X 搜索“Claude”：Could anyone share a 7-day Claude Pro tr",
-   "what": "Could anyone share a 7-day Claude Pro trial invitation link with me? I'd like to try it out. Thank you so much!",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/asapasse/status/2132089202942570713"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-13 20:24",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132093637232320693",
-   "title": "X 搜索“Claude”：shipped an mcp endpoint for my crm so i ",
-   "what": "shipped an mcp endpoint for my crm so i can run it from the claude app on my phone: \"what's due today\", \"mark this follow-up done\". the token only works in a header. a token in the url returns 404, so it never ends up in access logs. #ai",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/AshishM95556974/status/2132093637232320693"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-13 20:41",
-   "card_required": false,
-   "found_at": "2026-12-13 22:10"
-  },
-  {
-   "key": "x:2132094161159635393",
-   "title": "X 搜索“Claude”：karena bntr lagi natal & tahun baru, byk",
-   "what": "karena bntr lagi natal & tahun baru, byk yg holidayy dan mau cari outfit cardigan knitwear aku adaa😍🫶🏻 gemes sekali udah dipayett #zonauang atasan top baju outfit knit cardi gemas lucu lengan panjang hijab friendly main kukai claude bkk duma uniqlo zara bwbyaz",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/lowkkeywears/status/2132094161159635393"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-13 20:43",
    "card_required": false,
    "found_at": "2026-12-13 22:10"
   }

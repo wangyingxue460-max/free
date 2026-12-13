@@ -1,266 +1,266 @@
 {
- "generated_at": "2026-12-14 04:10:02",
- "last_run": "2026-12-14 04:10",
+ "generated_at": "2026-12-14 05:10:01",
+ "last_run": "2026-12-14 05:10",
  "items": [
   {
-   "key": "hn:50880068",
-   "title": "Hacker News：Coding benchmark: one-shot remakes of Pac-Man and Asteroids ",
-   "what": "Coding benchmark: one-shot remakes of Pac-Man and Asteroids in 3D",
+   "key": "hn:50880727",
+   "title": "Hacker News：Running local models to triage Kubernetes incidents on air-g",
+   "what": "Running local models to triage Kubernetes incidents on air-gapped clusters",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://gameslop.live/best-ai-model-for-games/"
+    "https://opsllama.ai/news/running-opsllama-with-no-internet-access/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 03:26",
+   "posted_at": "12-14 04:26",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50880137",
-   "title": "Hacker News：Battleship Island: What Hashima Tells Us About the AI Credit",
-   "what": "Battleship Island: What Hashima Tells Us About the AI Credit Boom",
+   "key": "hn:50880773",
+   "title": "Hacker News：Alan's conservative countdown to AGI reaches 100%",
+   "what": "Alan's conservative countdown to AGI reaches 100%",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://ehwazwaves.substack.com/p/battleship-island-what-hashima-tells"
+    "https://lifearchitect.ai/agi/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 03:32",
+   "posted_at": "12-14 04:30",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50880138",
-   "title": "Hacker News：Design Docs Are All You Need: An AI-Native Machine-Learning ",
-   "what": "Design Docs Are All You Need: An AI-Native Machine-Learning Performance Tool",
+   "key": "hn:50880885",
+   "title": "Hacker News：F1 opens aero simulation to GPUs in 2028 under a 125 kW hard",
+   "what": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://arxiv.org/abs/2609.05364"
+    "https://mlq.ai/news/f1-opens-aero-simulation-to-gpus-in-2028-under-a-125-kw-hardware-cap/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 03:32",
+   "posted_at": "12-14 04:38",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50880159",
-   "title": "Hacker News：Claude users' biggest request is AI safety",
-   "what": "Claude users' biggest request is AI safety",
+   "key": "hn:50881026",
+   "title": "Hacker News：Show HN: Seedfarer – Trace the humble chili’s rise from Hisp",
+   "what": "Show HN: Seedfarer – Trace the humble chili’s rise from Hispaniola to Sichuan",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    "https://claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 03:34",
+   "posted_at": "12-14 04:49",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50880522",
-   "title": "Hacker News：'Almost all important scientific discoveries to involve AI':",
-   "what": "'Almost all important scientific discoveries to involve AI':Anthropic co-founder",
+   "key": "hn:50881090",
+   "title": "Hacker News：Ask HN: Should I switch Cursor plans?",
+   "what": "Ask HN: Should I switch Cursor plans?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.nature.com/articles/d41586-026-04061-4"
+    "https://news.ycombinator.com/item?id=50881090"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 04:08",
+   "posted_at": "12-14 04:53",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50880288",
-   "title": "Hacker News：I built 2 AI symbients. They call me their 'flesh ambassador",
-   "what": "I built 2 AI symbients. They call me their 'flesh ambassador.'",
+   "key": "hn:50881174",
+   "title": "Hacker News：Who decides if an AI is 'aligned'?",
+   "what": "Who decides if an AI is 'aligned'?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12"
+    "https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 03:45",
+   "posted_at": "12-14 05:00",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "gh:zach0028/oxil",
-   "title": "GitHub 仓库 zach0028/oxil",
-   "what": "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.",
-   "free": "开源/免费层（见仓库 README）",
+   "key": "hn:50881033",
+   "title": "Hacker News：Point-and-click hacking is here: what free AI tools can and ",
+   "what": "Point-and-click hacking is here: what free AI tools can and can't do",
+   "free": "Point-and-click hacking is here: what free AI tools can and can't do",
    "links": [
-    "https://github.com/zach0028/oxil"
+    "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and"
    ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-13 03:01",
+   "source": "Hacker News",
+   "posted_at": "12-14 04:50",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132202978652385686",
-   "title": "X 搜索“Gemini”：Everyone: Astra 6.3 is insane. Hallucina",
-   "what": "Everyone: Astra 6.3 is insane. Hallucination rate on AA-Omniscience: • Astra 6.3: 64% • Fable 5.2: 59% • Gemini 4 Neon: 14% (Not 64% of all answers. Read the metric.)",
+   "key": "x:2132217379233157568",
+   "title": "X 搜索“Gemini”：Anyone seeing shooting stares tonight Di",
+   "what": "Anyone seeing shooting stares tonight Did anyone get a little extra luck? #Geminids #UIDesign #WebDesign #SaaS",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/pedroshakour/status/2132202978652385686"
+    "https://x.com/madebydivyansh/status/2132217379233157568"
    ],
    "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 03:56",
+   "posted_at": "12-14 04:53",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132206773864124662",
-   "title": "X 搜索“Gemini”：Gemini",
-   "what": "Gemini",
+   "key": "x:2132206941950939206",
+   "title": "X 搜索“Claude”：if medium went from 10 to 4, i'd like to",
+   "what": "if medium went from 10 to 4, i'd like to know what the hell i've been benchmarking. @AddySein2441 reports these opus 5.5 effort values changed in claude code v2.1.346: low 5 -> 3 medium 10 -> 4 high 15 -> 8 new high is numerically below old medium. that alone tells us nothing about how much reasonin",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/mrandmsyoutv/status/2132206773864124662"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 04:11",
-   "card_required": false,
-   "found_at": "2026-12-14 04:10"
-  },
-  {
-   "key": "x:2132193221342265806",
-   "title": "X 搜索“Claude”：One week before Nasdaq 100 entry, Anthro",
-   "what": "One week before Nasdaq 100 entry, Anthropic halved $200 weekly caps (20x to 10x) on Claude Ultra, locking Fable at 50%. Two $100 Max plans match 10x + $200 API credits; no 5-hour brake just burns quota faster. Keeping Ultra, splitting 2x Max, or switching?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/Undefined202603/status/2132193221342265806"
+    "https://x.com/gulikaluo/status/2132206941950939206"
    ],
    "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 03:17",
+   "posted_at": "12-14 04:12",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132194844319903758",
-   "title": "X 搜索“Claude”：Unpopular opinion: Claude Duet is really",
-   "what": "Unpopular opinion: Claude Duet is really good and useful",
+   "key": "x:2132208620683092286",
+   "title": "X 搜索“Claude”：\"I can't find a faceless YouTube niche.\"",
+   "what": "\"I can't find a faceless YouTube niche.\" Bro, try this: 1. Open Claude. 2. Type: \"Find me profitable faceless YouTube niches in [your interest].\" 3. Ask for channels and video ideas. 4. Validate the best suggestions. I tested Space, Finance and True Crime. Found 40+ ideas!",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/themoneygps/status/2132194844319903758"
+    "https://x.com/Khadijatb9/status/2132208620683092286"
    ],
    "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 03:23",
+   "posted_at": "12-14 04:18",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132205658024149404",
-   "title": "X 搜索“Claude”：Pasting the actual guidelines in is the ",
-   "what": "Pasting the actual guidelines in is the smart part. Did Claude flag anything you'd never have caught yourself?",
+   "key": "x:2132209730701443546",
+   "title": "X 搜索“Claude”：I don't have the capital to splurge on t",
+   "what": "I don't have the capital to splurge on the max plans like the big creators, since I'm a student. But being able to seamlessly continue the convo from Gemini Neon to Claude to DeepSeek in one thread has been my favorite part of this.",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/jonghyukbuilds/status/2132205658024149404"
+    "https://x.com/arelaxedscholar/status/2132209730701443546"
    ],
    "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 04:06",
+   "posted_at": "12-14 04:23",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132195578041770254",
-   "title": "X 搜索“ChatGPT”：have you tried ADs in ChatGPT?",
-   "what": "have you tried ADs in ChatGPT?",
+   "key": "x:2132213604053373095",
+   "title": "X 搜索“Claude”：For anyone with an AI agent (Claude Code",
+   "what": "For anyone with an AI agent (Claude Code, Codex, Gemini CLI): which ETHPQ track would you point it at first? Signatures, Keccak, protocol soundness, or on-chain blueprints? Tell me and I'll share how I'd pick.",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/SoloCapitalistX/status/2132195578041770254"
+    "https://x.com/Mimh313/status/2132213604053373095"
    ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 03:26",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 04:38",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132204081322057760",
+   "key": "x:2132218665080918517",
+   "title": "X 搜索“Claude”：Hellooo, moots. Estudando marketing de s",
+   "what": "Hellooo, moots. Estudando marketing de social media durante as férias 😃 Usei o Claude integrado com o Notion para gerar questões [ Sprint: 60 min ]",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ralfineline/status/2132218665080918517"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 04:58",
+   "card_required": false,
+   "found_at": "2026-12-14 05:10"
+  },
+  {
+   "key": "x:2132221774708531667",
+   "title": "X 搜索“Claude”：Every app agency in 2026 has probably re",
+   "what": "Every app agency in 2026 has probably received this email. 💀😂 Client gets a $5K quote, asks Claude, gets a prototype and thinks the whole app should cost $200. But building an app is easy. Making it production-ready is another story. Who can build one that actually works?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/DesiRichDev/status/2132221774708531667"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 05:11",
+   "card_required": false,
+   "found_at": "2026-12-14 05:10"
+  },
+  {
+   "key": "x:2132206647372021910",
    "title": "X 搜索“ChatGPT”：Xorventa Link starts free: ask Claude, C",
    "what": "Xorventa Link starts free: ask Claude, ChatGPT, Gemini or Grok to post what you made, and Link puts it on your social accounts. First three networks free, no card.",
    "free": "Xorventa Link starts free: ask Claude, ChatGPT, Gemini or Grok to post what you made, and Link puts it on your social ac",
    "links": [
-    "https://x.com/xorventa/status/2132204081322057760"
+    "https://x.com/xorventa/status/2132206647372021910"
    ],
    "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 04:00",
+   "posted_at": "12-14 04:10",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132205380386120001",
+   "key": "x:2132207914626466157",
    "title": "X 搜索“ChatGPT”：Xorventa Link starts free: ask Claude, C",
    "what": "Xorventa Link starts free: ask Claude, ChatGPT, Gemini or Grok to post what you made, and Link puts it on your social accounts. First three networks free, no card.",
    "free": "Xorventa Link starts free: ask Claude, ChatGPT, Gemini or Grok to post what you made, and Link puts it on your social ac",
    "links": [
-    "https://x.com/xorventa/status/2132205380386120001"
+    "https://x.com/xorventa/status/2132207914626466157"
    ],
    "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 04:05",
+   "posted_at": "12-14 04:15",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "x:2132201456690507798",
-   "title": "X 搜索“LLM”：Read a paper last month: human-LLM agree",
-   "what": "Read a paper last month: human-LLM agreement is highest on a 0-5 grading scale. Spent this week building one - levels generated from the question, not hand-written per question. #BuildInPublic",
+   "key": "x:2132209955516100647",
+   "title": "X 搜索“ChatGPT”：In my opinion, ChatGPT and Gemini share ",
+   "what": "In my opinion, ChatGPT and Gemini share similarities; however, their architectures and models are different. We could compare them to Facebook and Instagram: both help people connect, but each has its own purpose and approach. When it comes to AI, both can help you explore ideas, deepen your knowled",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/VaibhavGandotr1/status/2132201456690507798"
+    "https://x.com/ALLANVILLA63459/status/2132209955516100647"
    ],
-   "source": "X 搜索 LLM（xkit/Nitter 备用）",
-   "posted_at": "12-14 03:50",
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 04:24",
    "card_required": false,
-   "found_at": "2026-12-14 04:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50879445",
-   "title": "Hacker News：Nearly every scenario in Anthropic's new paper ends in an AI",
-   "what": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "key": "x:2132213469562962070",
+   "title": "X 搜索“ChatGPT”：What did ChatGPT say the last time you a",
+   "what": "What did ChatGPT say the last time you asked it about your own product? Paste the answer. The wrong ones are the interesting ones.",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+    "https://x.com/AlexCommitter/status/2132213469562962070"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 02:24",
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 04:38",
    "card_required": false,
-   "found_at": "2026-12-14 03:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50879488",
-   "title": "Hacker News：The AI Avalanche Continues to Sweep over Math",
-   "what": "The AI Avalanche Continues to Sweep over Math",
+   "key": "x:2132219267936641432",
+   "title": "X 搜索“ChatGPT”：【話題】ChatGPT、パソコンの不具合を相談していた男性の異変に気づき救急車を",
+   "what": "【話題】ChatGPT、パソコンの不具合を相談していた男性の異変に気づき救急車を呼ぶよう促す",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    "https://x.com/ACS69833016/status/2132219267936641432"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 02:28",
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 05:01",
    "card_required": false,
-   "found_at": "2026-12-14 03:10"
+   "found_at": "2026-12-14 05:10"
   },
   {
-   "key": "hn:50879656",
-   "title": "Hacker News：New York Is Using AI to Clean Up 'Policy Sludge'",
-   "what": "New York Is Using AI to Clean Up 'Policy Sludge'",
+   "key": "x:2132213633631318344",
+   "title": "X 搜索“人工智能”：Muse 是我的个人 AI 智能体，可以帮你处理工作、研究、写作和整理任务。加入",
+   "what": "Muse 是我的个人 AI 智能体，可以帮你处理工作、研究、写作和整理任务。加入后 48 小时内在「设置 > 兑换邀请码」使用我的邀请码，我们双方各得 10 亿 Muse 代币 🎁 链接： muse.ai/join 邀请码：A2P4FW #Muse #AI #人工智能",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/"
+    "https://x.com/amros4567/status/2132213633631318344"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 02:45",
+   "source": "X 搜索 人工智能（xkit/Nitter 备用）",
+   "posted_at": "12-14 04:38",
    "card_required": false,
-   "found_at": "2026-12-14 03:10"
-  },
-  {
-   "key": "hn:50879674",
-   "title": "Hacker News：AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S",
-   "what": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.air.security/blog-posts/ai-hulud"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 02:47",
-   "card_required": false,
-   "found_at": "2026-12-14 03:10"
+   "found_at": "2026-12-14 05:10"
   }
  ]
 }

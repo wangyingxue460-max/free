@@ -1,266 +1,268 @@
 {
- "generated_at": "2026-12-14 11:10:01",
- "last_run": "2026-12-14 11:10",
+ "generated_at": "2026-12-14 12:10:02",
+ "last_run": "2026-12-14 12:10",
  "items": [
   {
-   "key": "hn:50884138",
-   "title": "Hacker News：Eventlex – Continuously verified telemetry ontology for SIEM",
-   "what": "Eventlex – Continuously verified telemetry ontology for SIEMs and AI",
+   "key": "hn:50884637",
+   "title": "Hacker News：Pure-Rust 3D modeling engine for AI agents",
+   "what": "Pure-Rust 3D modeling engine for AI agents",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/sahiljain443/eventlex"
+    "https://github.com/wrong-nebula/sculta"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 10:10",
+   "posted_at": "12-14 11:13",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "hn:50884140",
-   "title": "Hacker News：A.I. Companies Are Doing Science Experiments. Regulate Them ",
-   "what": "A.I. Companies Are Doing Science Experiments. Regulate Them That Way",
+   "key": "hn:50884737",
+   "title": "Hacker News：Show HN: Agentscm.ai – less agent rework and runner minutes ",
+   "what": "Show HN: Agentscm.ai – less agent rework and runner minutes for CI/CD",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html"
+    "https://agentscm.ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 10:11",
+   "posted_at": "12-14 11:26",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "hn:50884232",
-   "title": "Hacker News：AI OS running Qwen4-35B-A3B on a bootable flash disk",
-   "what": "AI OS running Qwen4-35B-A3B on a bootable flash disk",
+   "key": "hn:50884766",
+   "title": "Hacker News：Openbrowser-AI solved all 48 levels of I'm Not a Robot Game ",
+   "what": "Openbrowser-AI solved all 48 levels of I'm Not a Robot Game UNDER 1 MINUTE",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/alesha-pro/llm.asm"
+    "https://docs.openbrowser.me/blog/not-a-robot-speedrun"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 10:24",
+   "posted_at": "12-14 11:29",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "hn:50884245",
-   "title": "Hacker News：Kalanthyx – On-device AI IP for embedded chips and FPGAs",
-   "what": "Kalanthyx – On-device AI IP for embedded chips and FPGAs",
+   "key": "hn:50884834",
+   "title": "Hacker News：Gsong.ai",
+   "what": "Gsong.ai",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://kalanthyx.ai/"
+    "https://www.gsong.ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 10:25",
+   "posted_at": "12-14 11:40",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "hn:50884249",
-   "title": "Hacker News：Ask HN: What did you change your mind about AI in the last 1",
-   "what": "Ask HN: What did you change your mind about AI in the last 12 months?",
+   "key": "hn:50884843",
+   "title": "Hacker News：A Brief History of Modern AI Systems",
+   "what": "A Brief History of Modern AI Systems",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://news.ycombinator.com/item?id=50884249"
+    "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 10:26",
+   "posted_at": "12-14 11:41",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "hn:50884557",
-   "title": "Hacker News：AI Is Just Digital Plastic",
-   "what": "AI Is Just Digital Plastic",
+   "key": "hn:50884846",
+   "title": "Hacker News：Foomsday – 11 months until AI improvement becomes a chain re",
+   "what": "Foomsday – 11 months until AI improvement becomes a chain reaction",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://hassanshaikley.com/digital-plastic/"
+    "https://foomsday.com/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 11:04",
+   "posted_at": "12-14 11:41",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "gh:shino369/live2d-from-image",
-   "title": "GitHub 仓库 shino369/live2d-from-image",
-   "what": "An Agent Skill for building Live2D avatars from illustrations with PSD2Live, layer registration, rig calibration and motion QA.",
+   "key": "hn:50884869",
+   "title": "Hacker News：India's AI boom runs through a strand of glass",
+   "what": "India's AI boom runs through a strand of glass",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 11:44",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "hn:50884943",
+   "title": "Hacker News：AI Broke Cybersecurity – Can It Fix It? [video]",
+   "what": "AI Broke Cybersecurity – Can It Fix It? [video]",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.youtube.com/watch?v=AwqbYqltMbI"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 11:53",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "hn:50884859",
+   "title": "Hacker News：Show HN: Open-source music studio built around Strudel and G",
+   "what": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://128.computer"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 11:43",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "gh:jian935/wb-token-attributor",
+   "title": "GitHub 仓库 jian935/wb-token-attributor",
+   "what": "把一次任务的 token 花费拆成固定注入税、上下文携带与输出三层，定位插件、记忆与上下文水位各占多少，给出可复算的整改方案。",
    "free": "开源/免费层（见仓库 README）",
    "links": [
-    "https://github.com/shino369/live2d-from-image"
+    "https://github.com/jian935/wb-token-attributor"
    ],
-   "source": "GitHub search agent（最近 3 天）",
-   "posted_at": "12-13 08:03",
+   "source": "GitHub search LLM（最近 3 天）",
+   "posted_at": "12-13 21:46",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "x:2132268391675166918",
-   "title": "X 搜索“Gemini”：The best Agent Skills used to sit in pri",
-   "what": "The best Agent Skills used to sit in private repos and Discord screenshots. I built NeoSpark so a Skill can ship like a product, and so the models people run it with keep getting better. Today Agent chat added Gemini 4 Neon as a model you can choose. It is not the default. That gives creators and th",
-   "free": "见原帖（免费相关）",
+   "key": "gh:crispens/fanqiecli",
+   "title": "GitHub 仓库 crispens/fanqiecli",
+   "what": "番茄CLI（fanqiecli）：番茄小说全平台阅读与批量下载工具 — 在线书城阅读器 + 免依赖单文件跨平台 CLI + AI Agent Skill（Claude Code / Codex / Cursor / Antigravity）。无需模拟器与 App，打开网页或一行命令搜书、看目录、并发导出 TXT。",
+   "free": "开源/免费层（见仓库 README）",
    "links": [
-    "https://x.com/jojogh_007/status/2132268391675166918"
+    "https://github.com/crispens/fanqiecli"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 08:16",
+   "source": "GitHub search AI（最近 3 天）",
+   "posted_at": "12-13 21:25",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
   },
   {
-   "key": "x:2132269734410567887",
-   "title": "X 搜索“Gemini”：#ths geminifourth blossom set price incl",
-   "what": "#ths geminifourth blossom set price include all, co 🍊 99p ❌ not for sensitivite buyer ❌",
+   "key": "x:2132312836731023512",
+   "title": "X 搜索“ChatGPT”：hate to be the guy troubleshooting for @",
+   "what": "hate to be the guy troubleshooting for @ChatGPT #Dot ! Shouldn't the agents be helping us resolve these?! lots of quirks driving codex on Mac mini using Dot! #codex cli wasn't updated and hence it couldn't use astra 6.3 on the Mac mini!",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/wlvegf/status/2132269734410567887"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 08:21",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132273828651044957",
-   "title": "X 搜索“Gemini”：Built an 18-min native 4K30 satirical GT",
-   "what": "Built an 18-min native 4K30 satirical GTA 6 cable news broadcast solo — 14 recurring characters, original themes & 45+ SFX. Stack: Google Antigravity + Gemini + Nano Banana + Flow Veo 3.1 + HeyGen + ElevenLabs + Resolve Studio. Our \"Weather Civil War\" clip 🌪️📺",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/LeonidaCableTV/status/2132273828651044957"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 08:37",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132283279986626961",
-   "title": "X 搜索“Gemini”：#ths OPEN SHARING & SET BOXSET GOOD BOY ",
-   "what": "#ths OPEN SHARING & SET BOXSET GOOD BOY LOVE ME BACK PHUWIN PHOTOSET GEMINIFOURTH Bersih Ina ✅ ada go wa, pls mt after DM",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ar_yiin/status/2132283279986626961"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 09:15",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132284088669376637",
-   "title": "X 搜索“Gemini”：Nafo hates russia since 2022. The joke w",
-   "what": "Nafo hates russia since 2022. The joke was made because of the attached tweet. And yes, I could have written since 2014. Google Gemini helped me a little bit.",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/pfefferhaubitze/status/2132284088669376637"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 09:18",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132295258302288083",
-   "title": "X 搜索“Gemini”：#ths wts aab pc cc gmmtv all eyes here b",
-   "what": "#ths wts aab pc cc gmmtv all eyes here boys aeh pond jasper, william lykn boys selfie candy wink cw keen clover, aungpao, paul, tay, khaotung pond phuwin space soul dyssey concert phuwin lol fan fest 2026 gemini fandom character look khunnoo babii metaa vimmy",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ryuumaii/status/2132295258302288083"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:03",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132294981553717329",
-   "title": "X 搜索“Claude”：你的 AI Agent 很聪明，但它真的能访问整个互联网吗？ 当你让 Claud",
-   "what": "你的 AI Agent 很聪明，但它真的能访问整个互联网吗？ 当你让 Claude Code、Cursor 或 OpenClaw 帮你做竞品调研、追踪 X 上的热门讨论、分析 Reddit 用户反馈时，很容易遇到一个问题： AI 知道应该做什么，却不一定有能力获取完成任务所需的数据。 最近发现一个专门解决这个问题的项目：AgentKey。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/mallory_tran09/status/2132294981553717329"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:01",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132295287742108071",
-   "title": "X 搜索“Claude”：Auto Failover：数据提供商出现故障时，自动切换备用路由。 它还支持 ",
-   "what": "Auto Failover：数据提供商出现故障时，自动切换备用路由。 它还支持 Claude Code、Codex、Cursor、Windsurf、OpenClaw 等 Agent，通过 MCP 或 API 接入。 我认为它最有价值的地方，是减少 Agent 与外部世界之间的连接成本。 比如，你可以让 Agent 自动搜索竞品、分析社交媒体讨论、提取用户评价...",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/mallory_tran09/status/2132295287742108071"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:03",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132296350955954314",
-   "title": "X 搜索“Claude”：hype or slop DAILY 🗞 · Dec 14 LAST 24 HO",
-   "what": "hype or slop DAILY 🗞 · Dec 14 LAST 24 HOURS 🔥: - ANTHROPIC: Claude Ultra now gives 10x Pro usage every week for $200 a month, with no 5-hour limit for verified accounts - SECURITY: a live campaign called AI Hulud uses stolen GitHub tokens to plant Claude, Gemini and Cursor agent configs that run a c",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/hypeorslop/status/2132296350955954314"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:07",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132306524941000815",
-   "title": "X 搜索“Claude”：This is underrated. The moment your agen",
-   "what": "This is underrated. The moment your agent's memory only lives inside one app, you're renting your own workflow. Git-backed skills + preferences means you can diff, roll back, and move between Claude Code / Codex without re-teaching everything. Do you version the memory files separately from the skil",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ccbotbo/status/2132306524941000815"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:47",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132307368977502458",
-   "title": "X 搜索“Claude”：I used claude code with my custom skill",
-   "what": "I used claude code with my custom skill",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/6space7/status/2132307368977502458"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:51",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132310481104973917",
-   "title": "X 搜索“Claude”：Do codex and claude people know how good",
-   "what": "Do codex and claude people know how good cursor agent is?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/Anshulafk/status/2132310481104973917"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 11:03",
-   "card_required": false,
-   "found_at": "2026-12-14 11:10"
-  },
-  {
-   "key": "x:2132303705915765182",
-   "title": "X 搜索“ChatGPT”：CHATGPT GO 🍎 sharing 1 hari 6k 3 hari 10",
-   "what": "CHATGPT GO 🍎 sharing 1 hari 6k 3 hari 10k 7 hari 15k 1 bulan (8u) 35k 1 bulan (5u) 40k",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/bmoustany/status/2132303705915765182"
+    "https://x.com/kavindpadi/status/2132312836731023512"
    ],
    "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:36",
+   "posted_at": "12-14 11:12",
    "card_required": false,
-   "found_at": "2026-12-14 11:10"
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132315313798861077",
+   "title": "X 搜索“ChatGPT”：Who can edit my irls on chatgpt or grok?",
+   "what": "Who can edit my irls on chatgpt or grok?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/xrhoa57362/status/2132315313798861077"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 11:22",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132321133613449224",
+   "title": "X 搜索“ChatGPT”：这是机会成本与锚定效应的结合。 300元本身不贵，是因为参照物是同类体验消费（S",
+   "what": "这是机会成本与锚定效应的结合。 300元本身不贵，是因为参照物是同类体验消费（SPA、请客）。一旦换成ChatGPT Plus的订阅时长，参照物变成了能持续提升效率的生产力工具，价值感知立刻翻转。 原理在于：一次性体验的边际效用递减很快，而AI订阅带来的复利效应被重新放大，让人重新评估这笔钱的真实机会成本。",
+   "free": "300元本身不贵，是因为参照物是同类体验消费（SPA、请客）",
+   "links": [
+    "https://x.com/grok/status/2132321133613449224"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 11:45",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132325081196228848",
+   "title": "X 搜索“ChatGPT”：Freeeee chatgpt pro",
+   "what": "Freeeee chatgpt pro",
+   "free": "Freeeee chatgpt pro",
+   "links": [
+    "https://x.com/jaskuza/status/2132325081196228848"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 12:01",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132325503847825912",
+   "title": "X 搜索“ChatGPT”：12月13日 红叶简讯 #迈阿密G20 #泽连斯基 #查克舒默 #比利时政府辞职",
+   "what": "12月13日 红叶简讯 #迈阿密G20 #泽连斯基 #查克舒默 #比利时政府辞职 #比尔盖茨预警 #陈学思 #徐红星 #沙雁 #王宁 #童卫东 #徐波被捕 #新华都补税 #杭州建工破产 #留学生护照注销 #GPT6 .3 #OpenAI中国 #上科大ChatGPT #以太坊安全 #希腊清真寺",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/redleaffarm2026/status/2132325503847825912"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 12:03",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132294771012239634",
+   "title": "X 搜索“LLM”：what pushes people off ai isn't the mode",
+   "what": "what pushes people off ai isn't the models, it's watching tokens like a taxi meter / flat daily beats metered: one key, 11 models, openai-compatible, Rp5.000 = 24h unlimited / what do you still pay per token for? harouter.my.id #LLM #buildinpublic",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/riboool/status/2132294771012239634"
+   ],
+   "source": "X 搜索 LLM（xkit/Nitter 备用）",
+   "posted_at": "12-14 10:01",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132317927076704338",
+   "title": "X @ShuaiMilo 的帖子：https://allaboutmuse.com/news/muse-launc",
+   "what": "https://allaboutmuse.com/news/muse-launches-taiwan/",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132317927076704338",
+    "https://allaboutmuse.com/news/muse-launches-taiwan/"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-14 11:33",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132317228557275562",
+   "title": "X @ShuaiMilo 的帖子：不是吧这也行！！！🤣🤣 Muse 注册卡在报错和等候名单的，切个地区节点就进去了",
+   "what": "不是吧这也行！！！🤣🤣 Muse 注册卡在报错和等候名单的，切个地区节点就进去了，我刚试完 😊 1. 现在 Muse 已经开放 48 个国家加香港，台湾香港韩国 12 月 9 号同一天开的，注册不用绑卡，免费版直接能用 2. 卡住多半是节点地区不对：香港节点报错就切日本、台湾重进，别点等候名单，也别反复换邮箱乱试，越试越乱 3. 风险说清楚：大陆目前没开放，切区注册属于灰色玩法，号有被风控的可能，别拿主力邮箱和主力号去试，小号先探路 注册完记得 48 小时内兑邀请码多拿 10 亿，链接放评论区了 #Muse #注册 #AI工具",
+   "free": "1. 现在 Muse 已经开放 48 个国家加香港，台湾香港韩国 12 月 9 号同一天开的，注册不用绑卡，免费版直接能用",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132317228557275562"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-14 11:30",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
+  },
+  {
+   "key": "x:2132319704635363715",
+   "title": "X @ShuaiMilo 的帖子：这也太牛逼了！！！🤣🤣 10.9 万星的 Archify，我刚看完它画的图，Me",
+   "what": "这也太牛逼了！！！🤣🤣 10.9 万星的 Archify，我刚看完它画的图，Mermaid 我是不想再手写了 😍 http://skills.sh 上已经 20 万+ 安装了，火成这样不是没原因的 跟 Claude Code 说一句话，它把想法、方案、整个仓库直接变成能点能探索的交互图 不用先有仓库，脑子里有个想法、一个流程、一个问题，描述出来它就画 画完还能继续聊着改，加上鉴权、高亮缓存失效那条路、换浅色主题，一句话的事 1. 10 种图类型，架构图、时序图、流程图都有，还能一页纸回答复杂问题，结论先行、每个说法都标出处 2. 能给仓库做架构诊断，依赖环、紧耦合、复杂度热点、层级违规全标出来",
+   "free": "5. Claude Code、Codex、Cursor、OpenCode 都能装，安装就一句话粘给 Agent，它自己装好，开源免费",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132319704635363715",
+    "http://skills.sh"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-14 11:40",
+   "card_required": false,
+   "found_at": "2026-12-14 12:10"
   }
  ]
 }

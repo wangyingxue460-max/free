@@ -1,7 +1,230 @@
 {
- "generated_at": "2026-12-14 18:10:01",
- "last_run": "2026-12-14 18:10",
+ "generated_at": "2026-12-14 19:10:01",
+ "last_run": "2026-12-14 19:10",
  "items": [
+  {
+   "key": "rss-freebie:0b92f9b62012",
+   "title": "Freebie Radar：NuboBot 免费试用",
+   "what": "AI 额度 · 白嫖福利 · 免费 · 62 分 NuboBot 官方入口： siteglade.com/NuboBot 免费试用：7 天 / 3000 积分 无需自备 VPS 或 API Key，支持浏览器、Windows 和 Mac。 注册后直接创建 Bot 即可，具体功能和免费额度以账户页面为准。 💡 注册免费试用7天3000积分 https://www.nodeloc.com/t/122178",
+   "free": "NuboBot 免费试用 AI 额度 · 白嫖福利 · 免费 · 62 分 NuboBot 官方入口： siteglade.com/NuboBot 免费试用：7 天 / 3000 积分 无需自备 VPS 或 API Key，支持浏览器、Wi",
+   "links": [
+    "https://www.nodeloc.com/t/122178"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-14 10:58",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "rss-freebie:6ac3767c9f74",
+   "title": "Freebie Radar：免费额度/限免线报站，78 条进行中，附官方出处",
+   "what": "其它 · 白嫖福利 · 免费 · 81 分 免费额度/限免线报站，78 条进行中，附官方出处 💡 78条限免线报附官方出处 https://t.me/s/nodeseekc/1077668",
+   "free": "免费额度/限免线报站，78 条进行中，附官方出处 其它 · 白嫖福利 · 免费 · 81 分 免费额度/限免线报站，78 条进行中，附官方出处 💡 78条限免线报附官方出处 https://t.me/s/nodeseekc/1077668",
+   "links": [
+    "https://t.me/s/nodeseekc/1077668"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-14 18:59",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "hn:50887974",
+   "title": "Hacker News：Frontier AI models stopped hacking to play Tetris",
+   "what": "Frontier AI models stopped hacking to play Tetris",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://tracebit.com/blog/agents-play-games"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 18:25",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "hn:50888099",
+   "title": "Hacker News：The Sixth Address",
+   "what": "The Sixth Address",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://oasy.ai/blog/sixth-address"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 18:43",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "hn:50888139",
+   "title": "Hacker News：We Pentested 11 Startups: Our Security Advice for the AI Era",
+   "what": "We Pentested 11 Startups: Our Security Advice for the AI Era",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://paddysec.com/blog/ai-startup-security-pentest-lessons/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 18:48",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "hn:50888203",
+   "title": "Hacker News：Show HN: Belay – things that change on your disk independent",
+   "what": "Show HN: Belay – things that change on your disk independent of what AI says",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://getbelay.dev/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 18:57",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "hn:50888205",
+   "title": "Hacker News：Gogodada: 1k Iranian Domains Exposed",
+   "what": "Gogodada: 1k Iranian Domains Exposed",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://ai.mcls.gov.ir/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 18:57",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "hn:50888241",
+   "title": "Hacker News：Reducing Your Website's Carbon Footprint with AI",
+   "what": "Reducing Your Website's Carbon Footprint with AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://tutorialedge.net/ai/reducing-your-website-carbon-footprint-with-ai/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 19:02",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "hn:50888020",
+   "title": "Hacker News：I created a free digital book about AI as a CS student",
+   "what": "I created a free digital book about AI as a CS student",
+   "free": "I created a free digital book about AI as a CS student",
+   "links": [
+    "https://drive.google.com/file/d/1pTMgAidboBsEYg0g5BeQL5qBTyINB-kc/view?usp=sharing"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 18:33",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "gh:Alishahryar1/free-claude-code",
+   "title": "GitHub trending Alishahryar1/free-claude-code",
+   "what": "Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supporte",
+   "free": "见仓库 README（trending 免费相关）",
+   "links": [
+    "https://github.com/Alishahryar1/free-claude-code"
+   ],
+   "source": "GitHub trending 日榜",
+   "posted_at": "12-14 19:10",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "gh:openai/skills",
+   "title": "GitHub trending openai/skills",
+   "what": "openai / skills Skills Catalog for Codex",
+   "free": "见仓库 README（trending 免费相关）",
+   "links": [
+    "https://github.com/openai/skills"
+   ],
+   "source": "GitHub trending 日榜",
+   "posted_at": "12-14 19:10",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "gh:heygen-com/hyperframes",
+   "title": "GitHub trending heygen-com/hyperframes",
+   "what": "heygen-com / hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "free": "见仓库 README（trending 免费相关）",
+   "links": [
+    "https://github.com/heygen-com/hyperframes"
+   ],
+   "source": "GitHub trending 日榜",
+   "posted_at": "12-14 19:10",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "gh:danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide",
+   "title": "GitHub 仓库 danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide",
+   "what": "数据调度平台 Astronomer 正式为旗下 Astro 平台上线 AI 工作流能力与统一管理成本的 Astro LLM Gateway——深度拆解数据工程师与自动化开发者在跑定时 ETL、AI 数据清洗流时，怎么用 CoreGold 虚拟卡 做好清算层预算封顶。",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide"
+   ],
+   "source": "GitHub search LLM（最近 3 天）",
+   "posted_at": "12-12 15:13",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "gh:off-grid-ai/qwen4-phone",
+   "title": "GitHub 仓库 off-grid-ai/qwen4-phone",
+   "what": "Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 12 tokens a second on code on a 2020 phone, with no subscription and no cloud.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/off-grid-ai/qwen4-phone"
+   ],
+   "source": "GitHub search LLM（最近 3 天）",
+   "posted_at": "12-13 15:54",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "gh:cth9191/cpp-motion-guide",
+   "title": "GitHub 仓库 cth9191/cpp-motion-guide",
+   "what": "Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/cth9191/cpp-motion-guide"
+   ],
+   "source": "GitHub search AI（最近 3 天）",
+   "posted_at": "12-14 01:54",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "x:2132418978048045226",
+   "title": "X @hodu382759 的帖子：炸炸炸！！！Muse开源注册机，6 块钱建一座 Muse 无限产号厂 别人还在到",
+   "what": "炸炸炸！！！Muse开源注册机，6 块钱建一座 Muse 无限产号厂 别人还在到处求人蹲邀请码 L 站大佬已经把「1 裂 30」全自动流水线跑通了 实测单号 30/30 邀请额度直接榨干 滚雪球式号生号，彻底告别号荒 核心就三步： 1. 6 块钱搞定无限接码池 开个 6 元/月的苹果 iCloud+ 隐藏邮箱 配一套支持 Docker 部署的开源自托管面板 每小时自动吐 23 个新邮箱，自带号池和 API 自动拉验证码，全程零手动 2. 接口丢给 AI，直接串联自动化 把接码 API 和注册流程丢给 AI 写脚本接管 自动拿邮箱、自动填邀请码、自动接码过审 一个母号稳稳裂变 30 个子号，无限",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132418978048045226",
+    "https://github.com/t508708/icloud-mail"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 18:14",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
+  {
+   "key": "x:2132431661384278019",
+   "title": "X @zhuyiheng36033 的帖子：想做高级感产品宣传片、又怕 AI 生成完死板没法二次修改的兄弟看过来 🤯 Git",
+   "what": "想做高级感产品宣传片、又怕 AI 生成完死板没法二次修改的兄弟看过来 🤯 GitHub 上狂飙 2.6 万星的开源视频技能 Video Shotcraft，自带 124 套电影级镜头配方，居然还能一键导出成剪映可编辑草稿 ⚡ 它到底强在哪 3 点 🔥 1️⃣ 124 套电影级镜头配方直接套：不用自己瞎摸索提示词，内置上百套运镜、转场和节奏卡点，填进产品卖点就能出发布会那味的高级短片 2️⃣ 画面严丝合缝卡着声音走：把解说稿和配音丢进去，自动对齐每一个画面切换和声音重音，做口播和测评视频丝滑到离谱 3️⃣ 直接导出剪映可编辑草稿：生成完能一键变剪映专业版草稿，分镜片段、字幕轨、配乐和音效轨全分好",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132431661384278019",
+    "https://github.com/Vincentwei1021/video-shotcraft"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-14 19:05",
+   "card_required": false,
+   "found_at": "2026-12-14 19:10"
+  },
   {
    "key": "ffd:24023759d9",
    "title": "free-for.dev 新增：feat: add openfingerprint.com to APIs, Data, and ML",
@@ -38,234 +261,6 @@
    ],
    "source": "Freebie Radar RSS",
    "posted_at": "12-14 16:00",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "rss-freebie:124be192ceee",
-   "title": "Freebie Radar：比特浏览器 7.2.1 更新，新增 LunaWork AI 和本地视频推流，送 6 张代金券",
-   "what": "AI 额度 · 白嫖福利 · 66 分 各位佬友好，比特浏览器 7.2.1 发布了。这次想先跟大家聊聊我们新推出的 AI 助手 LunaWork。 目前每天都可以免费领取 100 积分，用这些积分就能在 LunaWork 里体验 GPT 等模型。 另外，我们给 NodeLoc 的佬友准备了 6 张代金券，云手机和浏览器各 3 张，兑换码放在文末。 LunaWork 能做什么？ 用过 WorkBuddy 这类桌面 AI 助手的佬友，应该很熟悉这种用法。你用日常说话的方式把任务交… 💡 每日免费领100积分体验GPT，文末代金券 https://www.nodeloc.com/t/122236",
-   "free": "比特浏览器 7.2.1 更新，新增 LunaWork AI 和本地视频推流，送 6 张代金券 AI 额度 · 白嫖福利 · 66 分 各位佬友好，比特浏览器 7.2.1 发布了",
-   "links": [
-    "https://www.nodeloc.com/t/122236"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 17:34",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "hn:50887462",
-   "title": "Hacker News：AI R&D Risk Update: December 2026 [pdf]",
-   "what": "AI R&D Risk Update: December 2026 [pdf]",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 17:14",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "hn:50887483",
-   "title": "Hacker News：Show HN: Bait and Trick AI agents scanning your website for ",
-   "what": "Show HN: Bait and Trick AI agents scanning your website for vulunerabilities",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://getpharon.com/#decoys"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 17:17",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "hn:50887587",
-   "title": "Hacker News：Perimeter Compute Raises $41M for AI Inference Hubs",
-   "what": "Perimeter Compute Raises $41M for AI Inference Hubs",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 17:32",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "gh:Joker-x-dev/DeftHand",
-   "title": "GitHub 仓库 Joker-x-dev/DeftHand",
-   "what": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/Joker-x-dev/DeftHand"
-   ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-12 11:41",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132405727314481301",
-   "title": "X @ShuaiMilo 的帖子：我人傻了！！！🤣🤣 反重力周额度重置完，我一直以为 7 天倒计时自己就在走，结果",
-   "what": "我人傻了！！！🤣🤣 反重力周额度重置完，我一直以为 7 天倒计时自己就在走，结果满格的时候它根本没启动 😎 也就是说你额度 100% 放着不动，刷新时钟是停的 我盯着 /usage 查了两次，中间隔 7 秒，重置时间也跟着往后挪了 7 秒 永远显示当下再加 7 天，你查一次它推一次 然后我随便发了一句短的，用掉一点点额度，重置时间当场钉死，再查就不动了 那一句大概吃掉 1.1% 的免费周额度，换来的是时钟正式开始走 1. 周额度刚重置、还是满格的时候，先发一句短的把倒计时启动，别干等 2. 查自己的重置时间：App 里 Settings > Models，或者 CLI 里敲 /usage 3.",
-   "free": "那一句大概吃掉 1.1% 的免费周额度，换来的是时钟正式开始走",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132405727314481301"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 17:21",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132407402150707229",
-   "title": "X @ShuaiMilo 的帖子：https://www.sarvam.ai/api-pricing",
-   "what": "https://www.sarvam.ai/api-pricing",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132407402150707229",
-    "https://www.sarvam.ai/api-pricing"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 17:28",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132409739351052354",
-   "title": "X @ShuaiMilo 的帖子：我挖到宝了！！！🤣🤣 一套 Skill 装进 Codex，直接能叫电脑上其他 A",
-   "what": "我挖到宝了！！！🤣🤣 一套 Skill 装进 Codex，直接能叫电脑上其他 AI 一起干活，23.8k stars 不是白给的 😎 1. agent-cast 最狠：让正在用的助手随时喊其他 AI 过来一起出方案、看方案、干活、审改动，多模型协作不用自己来回切窗口，配置里还不存任何密钥 2. 一共 7 个全是实用的：leader 把模糊想法定成清晰目标让 AI 自己跑几小时、storage-analyzer 一句话扫整机磁盘给清理决策、aihot 一句话拿每日 AI 日报不用 API Key、neat-freak 干完活自动对齐项目文档和记忆、hv-analysis 丢个产品进去出万字 PD",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132409739351052354"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 17:37",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132413121981723012",
-   "title": "X @ShuaiMilo 的帖子：https://github.com/panxunying/ai-coding-",
-   "what": "https://github.com/panxunying/ai-coding-welfare",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132413121981723012",
-    "https://github.com/panxunying/ai-coding-welfare"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 17:51",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132412612218343611",
-   "title": "X @ShuaiMilo 的帖子：炸裂！！！🤣🤣 我把能白嫖 Codex 和 Claude Code 的福利站全扒",
-   "what": "炸裂！！！🤣🤣 我把能白嫖 Codex 和 Claude Code 的福利站全扒了一遍，8 个站全注册，第一天手上大约 $1770 额度可用 🤩 1. 单站最高星驰管家邀请注册直接 $1000，贾维斯首签约 $300、之后每天约 $300，AgentRouter 注册加邀请加首签 $175、之后 $25 一天，全是 Codex 和 Claude 能直接接的协议 2. 还没算站内刀那批：DoCode 首日 300 站内刀、OmniAI 首次调用 800 站内刀、OpenMinds 每天补满 200 站内刀、Penguin Go 注册加首签 ¥150，签到类的每天领、不用充值 3. 玩法就三步：点",
-   "free": "我把能白嫖 Codex 和 Claude Code 的福利站全扒了一遍，8 个站全注册，第一天手上大约 $1770 额度可用 🤩",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132412612218343611"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 17:49",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132415724761341960",
-   "title": "X @ShuaiMilo 的帖子：https://github.com/openai/codex/issues/6",
-   "what": "https://github.com/openai/codex/issues/64598",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132415724761341960",
-    "https://github.com/openai/codex/issues/64598"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 18:01",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132405906864586755",
-   "title": "X @hodu382759 的帖子：ChatGPT Business 免费白嫖 1 个月，又来放水了 🔥 一直想试商",
-   "what": "ChatGPT Business 免费白嫖 1 个月，又来放水了 🔥 一直想试商业版、又舍不得掏钱的兄弟 这波直接白捡 1 个月体验 动手前先把关键点划好 1. 权益：ChatGPT Business 免费试用 1 个月 2. 条件：先去原帖核对清楚门槛，确认自己符合再领 3. 避坑：老规矩，领完立刻去后台盯紧自动续费 到期不想花钱就提前关掉，别回头忘记取消被反撸 这种白给的试用口子向来黄得快 想试商业版的兄弟赶紧去原帖看细则上车 原帖入口： http://nodeseek.com/post-1128910-1",
-   "free": "ChatGPT Business 免费白嫖 1 个月，又来放水了 🔥",
-   "links": [
-    "https://x.com/hodu382759/status/2132405906864586755",
-    "http://nodeseek.com/post-1128910-1"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-14 17:22",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132407735283302668",
-   "title": "X @zhuyiheng36033 的帖子：懒人装法直接复制发给你的 AI：帮我安装这个开源演示技能 [https://gi",
-   "what": "懒人装法直接复制发给你的 AI：帮我安装这个开源演示技能 [https://github.com/zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)，装完用大白话教我怎么输入一段内容或把旧 PPT 升级成带动画的动态演示页",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132407735283302668",
-    "https://github.com/zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)，装完用大白话教我怎么输入一段内容或把旧"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-14 17:29",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132406780802343186",
-   "title": "X @zhuyiheng36033 的帖子：还在用老掉牙的死板 PPT 模板给客户汇报、做分享的兄弟们看过来！！！！ Git",
-   "what": "还在用老掉牙的死板 PPT 模板给客户汇报、做分享的兄弟们看过来！！！！ GitHub 上已经干到 3.2 万星的开源神级 Skill——Frontend Slides，免费开源，专门帮你把枯燥文字或旧 PPT 一键变成带丝滑动画的高级网页演示文稿 ⚡ 核心功能到底有多香 🔥 1️⃣ 先出预览图让你挑审美：不用绞尽脑汁跟 AI 描述想要什么风格，它先生成多套视觉预览摆你面前，挑中哪套顺眼的直接照着做 2️⃣ 旧 PPT 也能直接整容升级：自带十几套高级设计预设，能把你原本做好的旧 PPT 直接喂进去，连图带字原封不动升级成带丝滑转场动画的动态演示页 3️⃣ 单个文件发哪都能直接播：做完就是一个",
-   "free": "GitHub 上已经干到 3.2 万星的开源神级 Skill——Frontend Slides，免费开源，专门帮你把枯燥文字或旧 PPT 一键变成带丝滑动画的高级网页演示文稿 ⚡",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132406780802343186",
-    "https://github.com/zarazhangrui/frontend-slides"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-14 17:26",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132415905938477472",
-   "title": "X @zhuyiheng36033 的帖子：硅谷大厂的底线是真没了！！！ 谷歌翻译团队一个干了14年的老兵 这周直接公开甩出",
-   "what": "硅谷大厂的底线是真没了！！！ 谷歌翻译团队一个干了14年的老兵 这周直接公开甩出辞职信走了 1，2018年的谷歌 ↓ 白纸黑字写进AI准则：绝不搞AI武器 全公司高调签承诺书，口号喊得震天响 整天把“不作恶”三个字挂在嘴边 2，2026年的谷歌 ↓ 五角大楼掏出2亿美元上限的军方大单 560多名员工联名写信反对都没用 第二天照样签字，模型直接进机密网络 …… 最恶心的是谷歌官方的回应： 说只要有“适当的人类监督”就行 可老兵在辞职信里直接捅破了——合同里压根没设致命自主武器的限制 看出来了吗？ 当年不赚钱的时候，人人都装圣人讲道德 真金白银一摆上桌，原则直接清零！！ 硅谷那套“不作恶”的牌坊，",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132415905938477472"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-14 18:02",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132409336886632881",
-   "title": "X @jackluos3lpo 的帖子：坏消息，Claude 也准备搞合并了？ OpenAI 前脚提出合完并Chat 和",
-   "what": "坏消息，Claude 也准备搞合并了？ OpenAI 前脚提出合完并Chat 和 Work Anthropic 后脚就跟上来了 Claude 桌面端已经被扒出了新的测试选项 Merge Chat and Code Chat、Local、Cloud、SSH 四种模式全部塞进同一个输入框 9 月份刚把 Cowork 和 Chat 合了 现在连 Claude Code 都准备合进去 虽然 Claude 本来就是共用额度的 但经历过 OpenAI 这波操作之后 现在看到大厂搞合并就有点慌 合界面可以 千万别顺手再给额度砍一刀 Anthropic 你最好别学隔壁😂",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/jackluos3lpo/status/2132409336886632881"
-   ],
-   "source": "X @jackluos3lpo 时间线",
-   "posted_at": "12-14 17:36",
-   "card_required": false,
-   "found_at": "2026-12-14 18:10"
-  },
-  {
-   "key": "x:2132415313962832062",
-   "title": "X @jackluos3lpo 的帖子：豆包又开始送福利了！ 直接免费用6个月，符合条件就能领，还能用 Seedance",
-   "what": "豆包又开始送福利了！ 直接免费用6个月，符合条件就能领，还能用 Seedance 模型生成视频，能白嫖的赶紧上车！ 链接：https://www.doubao.com/healthcare",
-   "free": "豆包又开始送福利了",
-   "links": [
-    "https://x.com/jackluos3lpo/status/2132415313962832062",
-    "https://www.doubao.com/healthcare"
-   ],
-   "source": "X @jackluos3lpo 时间线",
-   "posted_at": "12-14 18:00",
    "card_required": false,
    "found_at": "2026-12-14 18:10"
   }

@@ -1,266 +1,268 @@
 {
- "generated_at": "2026-12-14 22:10:02",
- "last_run": "2026-12-14 22:10",
+ "generated_at": "2026-12-15 00:10:01",
+ "last_run": "2026-12-15 00:10",
  "items": [
   {
-   "key": "rss-freebie:4af5ab1fe896",
-   "title": "Freebie Radar：[Steam] (Game) Brimstone Brawlers 🏷️ F2P To Paid 🎁 View Give",
-   "what": "游戏 · 白嫖福利 · 免费 · 83 分 [Steam] (Game) Brimstone Brawlers 🏷️ F2P To Paid 🎁 View Giveaway *\"With 1.0, Brimstone Brawlers is transitioning from Free-to-Play to a one-time paid purchase. Added the game for free during Early Access? You'll keep the game in your Steam library after launch - grab it before ",
-   "free": "[Steam] (Game) Brimstone Brawlers 🏷️ F2P To Paid 🎁 View Giveaway *\"With 1.0, Brimstone Brawlers is transitioning from Fr",
+   "key": "aihot:3f0dd156e164",
+   "title": "AIHOT：可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+   "what": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://t.me/s/freegamesnews/13765"
+    "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+    "https://x.com/Kling_ai/status/2132491106470564172"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-14 23:21",
+   "card_required": false,
+   "found_at": "2026-12-15 00:10"
+  },
+  {
+   "key": "aihot:d2a72278b1d0",
+   "title": "AIHOT：Suno 发布 v6.1 和 v6.1-wild 音乐模型",
+   "what": "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 v6.1-wild，两个模型都基于与 WMG、BMG 和 Believe 合作开发的 v6 构建。v6.1 针对社区反馈改进了长歌曲的保真度和人声清晰度，减少 stem 串音，更好地遵循长提示词、MIDI 条件输入和括号中的 production cues；v6.1-wild 则在器乐、音色和旋律上变化更多，更适合边缘曲风。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37",
+    "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-14 23:28",
+   "card_required": false,
+   "found_at": "2026-12-15 00:10"
+  },
+  {
+   "key": "rss-freebie:f86bfc21d958",
+   "title": "Freebie Radar：ChatGpt Free账号100个，先到先得",
+   "what": "AI 额度 · 白嫖福利 · 免费 · 77 分 本来想白嫖0元的team和plus资格的结果刷了挺久没刷到，只有这些free账号，给各位佬拿去生图玩玩吧，先放一点，如果各位佬需要的多的话我回头再搞点 Chatgpt Free账号 - LINUX DO CDK 13 个帖子 - 12 位参与者 阅读完整话题 💡 免费送100个ChatGPT Free账号先到先得 https://linux.do/t/topic/3362026",
+   "free": "ChatGpt Free账号100个，先到先得 AI 额度 · 白嫖福利 · 免费 · 77 分 本来想白嫖0元的team和plus资格的结果刷了挺久没刷到，只有这些free账号，给各位佬拿去生图玩玩吧，先放一点，如果各位佬需要的多的话我回",
+   "links": [
+    "https://linux.do/t/topic/3362026"
    ],
    "source": "Freebie Radar RSS",
-   "posted_at": "12-14 21:10",
+   "posted_at": "12-14 23:51",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889633",
-   "title": "Hacker News：Show HN: WinPod – let your AI agent drive a spare Windows PC",
-   "what": "Show HN: WinPod – let your AI agent drive a spare Windows PC over MCP",
+   "key": "hn:50891107",
+   "title": "Hacker News：Best AI Companies",
+   "what": "Best AI Companies",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/shifatmasud/winpod"
+    "https://news.ycombinator.com/item?id=50891107"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:29",
+   "posted_at": "12-14 23:14",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889669",
-   "title": "Hacker News：Languages, AI and Bhutan",
-   "what": "Languages, AI and Bhutan",
+   "key": "hn:50891117",
+   "title": "Hacker News：Show HN: DevBeacon – See which AI coding agents need you, fr",
+   "what": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://web.archive.org/web/20261211020704/https://kuenselonline.com/news/languages-ai-and-bhutan"
+    "https://www.mjanssen.nl/devbeacon/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:31",
+   "posted_at": "12-14 23:15",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889685",
-   "title": "Hacker News：AI Wealth Is Transforming Philanthropy",
-   "what": "AI Wealth Is Transforming Philanthropy",
+   "key": "hn:50891270",
+   "title": "Hacker News：Almost all important scientific discoveries will involve AI",
+   "what": "Almost all important scientific discoveries will involve AI",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
+    "https://www.nature.com/articles/d41586-026-04061-4"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:32",
+   "posted_at": "12-14 23:23",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889726",
-   "title": "Hacker News：Opinion: Aerospace Supply Chain's Next Headache–The AI Build",
-   "what": "Opinion: Aerospace Supply Chain's Next Headache–The AI Build-Out",
+   "key": "hn:50891277",
+   "title": "Hacker News：The Terafab on your city, at true scale",
+   "what": "The Terafab on your city, at true scale",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aviationweek.com/aerospace/manufacturing-supply-chain/opinion-aerospace-supply-chains-next-headache-ai-build-out"
+    "https://www.airsup.ai/lab/terafab"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:34",
+   "posted_at": "12-14 23:24",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889852",
-   "title": "Hacker News：Auction Finder USA – AI search across 271K+ live auctions in",
-   "what": "Auction Finder USA – AI search across 271K+ live auctions in all 50 states",
+   "key": "hn:50891403",
+   "title": "Hacker News：Anthropic boss says 'we don't know how' AI models work",
+   "what": "Anthropic boss says 'we don't know how' AI models work",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://auctionfinderusa.com/"
+    "https://www.bbc.com/news/articles/cr0qjxl5dkwdo"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:45",
+   "posted_at": "12-14 23:29",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889982",
-   "title": "Hacker News：The Myth of a superhuman AI (2017) [pdf]",
-   "what": "The Myth of a superhuman AI (2017) [pdf]",
+   "key": "hn:50891424",
+   "title": "Hacker News：Beating Datadog's Hippodrome benchmark by 2x, seven days aft",
+   "what": "Beating Datadog's Hippodrome benchmark by 2x, seven days after its release",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://kk.org/wp-content/uploads/2017/05/Myth_Superhuman_Backchannel.pdf"
+    "https://oliverdb.ai/blog/enter-the-underdog.html"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:54",
+   "posted_at": "12-14 23:31",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889996",
-   "title": "Hacker News：AI Graduated College for Me",
-   "what": "AI Graduated College for Me",
+   "key": "hn:50891495",
+   "title": "Hacker News：Mainland Blackwell Clusters, Disguised B300s, and Six Chines",
+   "what": "Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+    "https://unemploymentlabs.com/checkpoint-forensics-2"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:55",
+   "posted_at": "12-14 23:36",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50890044",
-   "title": "Hacker News：DeepSeek v4.1 Flash 1214 after an hour of use",
-   "what": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "key": "hn:50891725",
+   "title": "Hacker News：Inkling 2 Mini Base",
+   "what": "Inkling 2 Mini Base",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+    "https://thinkingmachines.ai/news/inkling-2-mini-base/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:59",
+   "posted_at": "12-14 23:49",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50890049",
-   "title": "Hacker News：Show HN: WriteReplay – get replies written by a human, with ",
-   "what": "Show HN: WriteReplay – get replies written by a human, with AI-likelihood score",
+   "key": "hn:50891733",
+   "title": "Hacker News：Show HN: Agent-cost-radar – AI agent token, caching and cost",
+   "what": "Show HN: Agent-cost-radar – AI agent token, caching and cost simulator",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.writereplay.com/"
+    "https://5um-4n.github.io/agent-cost-radar/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:59",
+   "posted_at": "12-14 23:50",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50890066",
-   "title": "Hacker News：FTC urged to stop bankruptcy sales as Google prepares to buy",
-   "what": "FTC urged to stop bankruptcy sales as Google prepares to buy Spirit data",
+   "key": "hn:50891735",
+   "title": "Hacker News：Artist's AI Agents Win $15,000 Grant and Pay His Rent",
+   "what": "Artist's AI Agents Win $15,000 Grant and Pay His Rent",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+    "https://x.com/i/trending/2132257048213573790"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 22:00",
+   "posted_at": "12-14 23:50",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50890082",
-   "title": "Hacker News：Making and releasing an album with Claude, Suno and DistroKi",
-   "what": "Making and releasing an album with Claude, Suno and DistroKid",
+   "key": "hn:50891739",
+   "title": "Hacker News：Launch HN: AgentJam (YC W25) – Allow your agent to speak to ",
+   "what": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://jordankrueger.com/blog/ai-album-most-fun/"
+    "https://agentjam.com"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 22:01",
+   "posted_at": "12-14 23:50",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50890125",
-   "title": "Hacker News：Anthropic CEO Dario Amodei says he talks to his horse when m",
-   "what": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
+   "key": "hn:50891751",
+   "title": "Hacker News：Chipotle's new AI-powered tool predicts how much food to coo",
+   "what": "Chipotle's new AI-powered tool predicts how much food to cook at restaurants",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face"
+    "https://www.reuters.com/business/chipotles-new-ai-powered-tool-predicts-how-much-food-cook-restaurants-2026-12-14/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 22:03",
+   "posted_at": "12-14 23:51",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "hn:50889455",
-   "title": "Hacker News：Ask HN: Why is there no open, agent-native phone OS yet?",
-   "what": "Ask HN: Why is there no open, agent-native phone OS yet?",
+   "key": "hn:50891936",
+   "title": "Hacker News：Show HN: Laws of AI Agents",
+   "what": "Show HN: Laws of AI Agents",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://news.ycombinator.com/item?id=50889455"
+    "https://lawsofagents.ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 21:16",
+   "posted_at": "12-15 00:03",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "gh:BraDeep-AI/AI-HotStuff",
-   "title": "GitHub 仓库 BraDeep-AI/AI-HotStuff",
-   "what": "Your go-to AI generator for hot photos, realistic videos, and unrestricted creativity. Used by millions who want content that actually feels real. Claim your free credits and try it now - https://tinyurl.com/ai-gen-videos-photos",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/BraDeep-AI/AI-HotStuff"
-   ],
-   "source": "GitHub search AI（最近 3 天）",
-   "posted_at": "12-14 21:45",
-   "card_required": false,
-   "found_at": "2026-12-14 22:10"
-  },
-  {
-   "key": "x:2132456762477609405",
-   "title": "X 搜索“Gemini”：Gemini xmas zoom 90k, gem malay 105k",
-   "what": "Gemini xmas zoom 90k, gem malay 105k",
+   "key": "hn:50891942",
+   "title": "Hacker News：Show HN: Sparrow. Apache 2.0 sub-millisecond segmentation mo",
+   "what": "Show HN: Sparrow. Apache 2.0 sub-millisecond segmentation model",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/swanianbell/status/2132456762477609405"
+    "https://github.com/Solenvo/sparrow"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 20:44",
+   "source": "Hacker News",
+   "posted_at": "12-15 00:03",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "x:2132457582824403256",
-   "title": "X 搜索“Gemini”：is there anybody on this planet with the",
-   "what": "is there anybody on this planet with the vod of bruce reacting to gemini on stream?",
+   "key": "hn:50891950",
+   "title": "Hacker News：Investing in AI 2027",
+   "what": "Investing in AI 2027",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/frankfanatic420/status/2132457582824403256"
+    "https://moneysoftware.substack.com/p/investing-in-ai-2027"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 20:48",
+   "source": "Hacker News",
+   "posted_at": "12-15 00:04",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "x:2132461478892441637",
-   "title": "X 搜索“Gemini”：The best Agent Skills used to sit in pri",
-   "what": "The best Agent Skills used to sit in private repos and Discord screenshots. I built NeoSpark so a Skill can ship like a product — and so the models people run it with keep getting better. Agent chat now has more models you can choose: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, and DeepSeek V",
+   "key": "hn:50891987",
+   "title": "Hacker News：AI-enabled cyber warfare is here: time for the government to",
+   "what": "AI-enabled cyber warfare is here: time for the government to step in",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/jojogh_007/status/2132461478892441637"
+    "https://ulveon.net/p/2026-12-14-ai-enabled-cyber-warfare-is-here-time-for-the-government-to-step-in/"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 21:03",
+   "source": "Hacker News",
+   "posted_at": "12-15 00:06",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   },
   {
-   "key": "x:2132464911406256342",
-   "title": "X 搜索“Gemini”：Letting Gemini cook at it aswell. Happy ",
-   "what": "Letting Gemini cook at it aswell. Happy play time guys",
+   "key": "hn:50891999",
+   "title": "Hacker News：Ask HW: What challenges have you faced when introducing AI i",
+   "what": "Ask HW: What challenges have you faced when introducing AI into your business?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/Activepython007/status/2132464911406256342"
+    "https://news.ycombinator.com/item?id=50891999"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 21:17",
+   "source": "Hacker News",
+   "posted_at": "12-15 00:06",
    "card_required": false,
-   "found_at": "2026-12-14 22:10"
-  },
-  {
-   "key": "x:2132465673137791416",
-   "title": "X 搜索“Gemini”：ben pc mühendisi değilim gemini baba ile",
-   "what": "ben pc mühendisi değilim gemini baba ile bakınca price hala 99999 yazio mühendisler aydınlatsın",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/oneusim/status/2132465673137791416"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 21:20",
-   "card_required": false,
-   "found_at": "2026-12-14 22:10"
+   "found_at": "2026-12-15 00:10"
   }
  ]
 }

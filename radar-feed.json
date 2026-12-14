@@ -1,267 +1,266 @@
 {
- "generated_at": "2026-12-14 06:10:01",
- "last_run": "2026-12-14 06:10",
+ "generated_at": "2026-12-14 08:10:01",
+ "last_run": "2026-12-14 08:10",
  "items": [
   {
-   "key": "aihot:9a5ae15fc4b1",
-   "title": "AIHOT：Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills",
-   "what": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+   "key": "hn:50882772",
+   "title": "Hacker News：The Revenge of the Slow: Pace Layers and AI Progress",
+   "what": "The Revenge of the Slow: Pace Layers and AI Progress",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
-    "https://x.com/adocomplete/status/2132219006992142626"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-14 05:17",
-   "card_required": false,
-   "found_at": "2026-12-14 06:10"
-  },
-  {
-   "key": "hn:50881319",
-   "title": "Hacker News：Anthropic, Alone",
-   "what": "Anthropic, Alone",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence"
+    "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:10",
+   "posted_at": "12-14 07:19",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 08:10"
   },
   {
-   "key": "hn:50881346",
-   "title": "Hacker News：What Happened to the Humane AI Pin? [video]",
-   "what": "What Happened to the Humane AI Pin? [video]",
+   "key": "hn:50882796",
+   "title": "Hacker News：AI Comes for Quantum Field Theory, Partial Solving Yang-Mill",
+   "what": "AI Comes for Quantum Field Theory, Partial Solving Yang-Mills Millennium Problem",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.youtube.com/watch?v=6n-UOZkX_ok"
+    "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:12",
+   "posted_at": "12-14 07:22",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 08:10"
   },
   {
-   "key": "hn:50881409",
-   "title": "Hacker News：FFmate 2.3.0 brings full MCP support for AI triggered media ",
-   "what": "FFmate 2.3.0 brings full MCP support for AI triggered media (FFmpeg) workflows",
+   "key": "hn:50883110",
+   "title": "Hacker News：exitliquidity.ai",
+   "what": "exitliquidity.ai",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://docs.ffmate.io/docs/release-notes"
+    "https://www.exitliquidity.ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:18",
+   "posted_at": "12-14 08:01",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 08:10"
   },
   {
-   "key": "hn:50881451",
-   "title": "Hacker News：US-China AI dialogue stalled ahead of Xi-Trump meeting in Mi",
-   "what": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+   "key": "hn:50883125",
+   "title": "Hacker News：U.N. Outlines A.I.'S Potential for Child Harm in New Report",
+   "what": "U.N. Outlines A.I.'S Potential for Child Harm in New Report",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+    "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:21",
+   "posted_at": "12-14 08:03",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 08:10"
   },
   {
-   "key": "hn:50881482",
-   "title": "Hacker News：Unpopular opinion: YC needs complete leadership overhaul in ",
-   "what": "Unpopular opinion: YC needs complete leadership overhaul in the AI era",
+   "key": "hn:50883134",
+   "title": "Hacker News：Show HN: App to read and learn faster (AI quizzes, flashcard",
+   "what": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.reddit.com/r/ycombinator/comments/1yk21t4/unpopular_opinion_yc_needs_complete_leadership/"
+    "https://synapace.net/?try=1&skipOnboarding=1&utm_source=hackernews&utm_medium=social&utm_campaign=showhn"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:22",
+   "posted_at": "12-14 08:03",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 08:10"
   },
   {
-   "key": "hn:50881723",
-   "title": "Hacker News：What Decides Who AI Answer Engines Name and Cite",
-   "what": "What Decides Who AI Answer Engines Name and Cite",
+   "key": "hn:50882732",
+   "title": "Hacker News：Show HN: Superglass – 2D/3D Agent Friendly Diagramming for S",
+   "what": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.rankmonster.ai/research/who-gets-named-and-cited"
+    "https://superglass.dev/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:42",
+   "posted_at": "12-14 07:15",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 08:10"
   },
   {
-   "key": "hn:50881791",
-   "title": "Hacker News：Lisptc: A Lisp built for AI agents",
-   "what": "Lisptc: A Lisp built for AI agents",
+   "key": "x:2132254885924266486",
+   "title": "X 搜索“Gemini”：MetaのMuseの不調により特に土日地下アイドルのライブが自動で大量に取得でき",
+   "what": "MetaのMuseの不調により特に土日地下アイドルのライブが自動で大量に取得できておりませんでした。手動でも確認済みを多々ありましたが掲載できておらず申し訳ありません。チェックリストの強化しました。GoogleのGeminiも良くなっており見直し効率よく自動で掲載されるかと思います。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://blog-worker.hachem-betrouni.workers.dev/blog/lisptc/"
+    "https://x.com/pheh61/status/2132254885924266486"
+   ],
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 07:22",
+   "card_required": false,
+   "found_at": "2026-12-14 08:10"
+  },
+  {
+   "key": "hn:50882176",
+   "title": "Hacker News：Farmers Are Often Early Tech Adopters. Here’s How They’re Us",
+   "what": "Farmers Are Often Early Tech Adopters. Here’s How They’re Using AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.nytimes.com/2026/12/08/technology/ai-farming.html"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:49",
+   "posted_at": "12-14 06:22",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 07:10"
   },
   {
-   "key": "hn:50881873",
-   "title": "Hacker News：The One-Millisecond Test Designed to Keep Nvidia AI Chips Ou",
-   "what": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+   "key": "hn:50882383",
+   "title": "Hacker News：Show HN: Ponter – the all-hands AI assistant macOS should ha",
+   "what": "Show HN: Ponter – the all-hands AI assistant macOS should have shipped with",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f"
+    "https://tryponter.com"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 05:55",
+   "posted_at": "12-14 06:41",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 07:10"
   },
   {
-   "key": "x:2132225345881563315",
-   "title": "X 搜索“Claude”：@grok which subscription offers a better",
-   "what": "@grok which subscription offers a better value, Gemini or Claude?",
+   "key": "hn:50882391",
+   "title": "Hacker News：OSAI Defense: AI Shouldn't Belong to Just a Few",
+   "what": "OSAI Defense: AI Shouldn't Belong to Just a Few",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/ImBenHultin/status/2132225345881563315"
+    "https://osaidefense.org/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 06:42",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "hn:50882468",
+   "title": "Hacker News：Neuralese: Why Microsoft is worried about how AI agents comm",
+   "what": "Neuralese: Why Microsoft is worried about how AI agents communicate",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 06:48",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "hn:50882498",
+   "title": "Hacker News：AI: Markets for Lemons, and the Great Logging Off (2022)",
+   "what": "AI: Markets for Lemons, and the Great Logging Off (2022)",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.fortressofdoors.com/ai-markets-for-lemons-and-the-great-logging-off/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 06:50",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "hn:50882542",
+   "title": "Hacker News：Google engineer resigns over 'reckless pace of AI developmen",
+   "what": "Google engineer resigns over 'reckless pace of AI development'",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 06:54",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "hn:50882583",
+   "title": "Hacker News：Kaiser nurses set to strike over AI",
+   "what": "Kaiser nurses set to strike over AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 06:58",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "hn:50882603",
+   "title": "Hacker News：All I want for Christmas is a mass casualty AI incident",
+   "what": "All I want for Christmas is a mass casualty AI incident",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 07:01",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "hn:50882701",
+   "title": "Hacker News：Show HN: Superglass – 2D/3D Agent-Friendly Software Factory ",
+   "what": "Show HN: Superglass – 2D/3D Agent-Friendly Software Factory Diagramming Tool",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://news.ycombinator.com/item?id=50882701"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 07:11",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "x:2132247539139420557",
+   "title": "X 搜索“Gemini”：بسسسسس قالهاااا gemini مؤسسسسس",
+   "what": "بسسسسس قالهاااا gemini مؤسسسسس",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/wfw143014/status/2132247539139420557"
+   ],
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 06:53",
+   "card_required": false,
+   "found_at": "2026-12-14 07:10"
+  },
+  {
+   "key": "x:2132239009116004714",
+   "title": "X 搜索“Claude”：Claude all the way. No questions asked",
+   "what": "Claude all the way. No questions asked",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/janbuildsai/status/2132239009116004714"
    ],
    "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 05:25",
+   "posted_at": "12-14 06:19",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 07:10"
   },
   {
-   "key": "x:2132225490245058923",
-   "title": "X 搜索“Claude”：Gemini generally offers better pure valu",
-   "what": "Gemini generally offers better pure value right now. Google AI Plus is only $4.99/mo with 2x limits + 400 GB storage. The $19.99 Pro tier matches Claude Pro’s price but bundles 5 TB storage, deeper Google app integration, image/video tools, and YouTube perks. Claude Pro ($20/mo or $17 annual) is str",
-   "free": "见原帖（免费相关）",
+   "key": "x:2132246625561288745",
+   "title": "X 搜索“Claude”：Built with Claude Code, Cursor, Lovable ",
+   "what": "Built with Claude Code, Cursor, Lovable or Bolt? Drop your app link. I'll test it by hand: sign-up, login, main flow, desktop and phone. You get what broke, with screenshots, ready to paste into your agent. Free. Your own apps only. Results stay private. First 20.",
+   "free": "Built with Claude Code, Cursor, Lovable or Bolt? Drop your app link. I'll test it by hand: sign-up, login, main flow, de",
    "links": [
-    "https://x.com/grok/status/2132225490245058923"
+    "https://x.com/Valmir_md/status/2132246625561288745"
    ],
    "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 05:25",
+   "posted_at": "12-14 06:49",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
+   "found_at": "2026-12-14 07:10"
   },
   {
-   "key": "x:2132228346985771262",
-   "title": "X 搜索“Claude”：\"hey claude make me the perfect comp met",
-   "what": "\"hey claude make me the perfect comp meta\" - Tim Sweeney prolly",
+   "key": "x:2132251001558126604",
+   "title": "X 搜索“Claude”：NOX — the last lighthouse keeper. They b",
+   "what": "NOX — the last lighthouse keeper. They begged the sea for light. He gave them the night. One shot. No cuts. 27 seconds. World — @higgsfield Edit, camera & sound — Claude Opus 5.5 inside EffectCraft Direction — TAIT @HFcollaborators I didn't touch the timeline. I only told it where the light should d",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/Big_NemoTTV/status/2132228346985771262"
+    "https://x.com/Hassanroza77/status/2132251001558126604"
    ],
    "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 05:37",
+   "posted_at": "12-14 07:07",
    "card_required": false,
-   "found_at": "2026-12-14 06:10"
-  },
-  {
-   "key": "x:2132234739746562493",
-   "title": "X 搜索“Claude”：Claude Code. If I could only keep one th",
-   "what": "Claude Code. If I could only keep one thing in my setup it's the part actually doing the work. Everything else I could rebuild around it.",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/_baisethomas/status/2132234739746562493"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 06:02",
-   "card_required": false,
-   "found_at": "2026-12-14 06:10"
-  },
-  {
-   "key": "x:2132222178393231444",
-   "title": "X 搜索“ChatGPT”：What did ChatGPT say the last time you a",
-   "what": "What did ChatGPT say the last time you asked it about your own product? Paste the answer. The wrong ones are the interesting ones.",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/alaphati_t/status/2132222178393231444"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 05:12",
-   "card_required": false,
-   "found_at": "2026-12-14 06:10"
-  },
-  {
-   "key": "x:2132231393434628264",
-   "title": "X 搜索“ChatGPT”：frontstat.com It shows in 30 seconds whe",
-   "what": "frontstat.com It shows in 30 seconds whether ChatGPT recommends your product, and what to fix first.",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/AlexCommitter/status/2132231393434628264"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 05:49",
-   "card_required": false,
-   "found_at": "2026-12-14 06:10"
-  },
-  {
-   "key": "x:2132233099367096728",
-   "title": "X 搜索“ChatGPT”：5 questions to ask ChatGPT about your ow",
-   "what": "5 questions to ask ChatGPT about your own product tonight. 1. What is the best [your category] for [your buyer]? 2. What is a cheaper alternative to [your biggest rival]? 3. Which [your category] tool works for [one specific case]? 4. What is [your product]? 5. [Your product] or [rival]: which one f",
-   "free": "5 questions to ask ChatGPT about your own product tonight. 1. What is the best [your category] for [your buyer]? 2. What",
-   "links": [
-    "https://x.com/AlexCommitter/status/2132233099367096728"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 05:56",
-   "card_required": false,
-   "found_at": "2026-12-14 06:10"
-  },
-  {
-   "key": "x:2132233780148490489",
-   "title": "X 搜索“ChatGPT”：مايقدر يقول ان التحريض من المشرف بتحاشى ",
-   "what": "مايقدر يقول ان التحريض من المشرف بتحاشى ذكر الاسماء عشان يقلبون عليها المريض😂😭 الصباح يخطط يجيش عليها فا ينقلب كل شي ضدك و تخسر تفاعل قبل لا تحصله ماعرفتلك الا ريم و ريح chatgpt محد بيقرا كل ذا",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/jimintiz/status/2132233780148490489"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 05:58",
-   "card_required": false,
-   "found_at": "2026-12-14 06:10"
-  },
-  {
-   "key": "hn:50880727",
-   "title": "Hacker News：Running local models to triage Kubernetes incidents on air-g",
-   "what": "Running local models to triage Kubernetes incidents on air-gapped clusters",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://opsllama.ai/news/running-opsllama-with-no-internet-access/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 04:26",
-   "card_required": false,
-   "found_at": "2026-12-14 05:10"
-  },
-  {
-   "key": "hn:50880773",
-   "title": "Hacker News：Alan's conservative countdown to AGI reaches 100%",
-   "what": "Alan's conservative countdown to AGI reaches 100%",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://lifearchitect.ai/agi/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 04:30",
-   "card_required": false,
-   "found_at": "2026-12-14 05:10"
-  },
-  {
-   "key": "hn:50880885",
-   "title": "Hacker News：F1 opens aero simulation to GPUs in 2028 under a 125 kW hard",
-   "what": "F1 opens aero simulation to GPUs in 2028 under a 125 kW hardware cap",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://mlq.ai/news/f1-opens-aero-simulation-to-gpus-in-2028-under-a-125-kw-hardware-cap/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 04:38",
-   "card_required": false,
-   "found_at": "2026-12-14 05:10"
+   "found_at": "2026-12-14 07:10"
   }
  ]
 }

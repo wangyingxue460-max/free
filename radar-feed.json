@@ -1,267 +1,270 @@
 {
- "generated_at": "2026-12-15 01:10:02",
- "last_run": "2026-12-15 01:10",
+ "generated_at": "2026-12-15 03:10:01",
+ "last_run": "2026-12-15 03:10",
  "items": [
   {
-   "key": "aihot:70d41c361c06",
-   "title": "AIHOT：Meta 计划购买并销毁数百万本图书用于 AI 训练",
-   "what": "404 Media 获取的解封法庭文件显示，Meta 因版权判决认为盗版书训练有法律风险、购买扫描合法，启动 Project Vellum 图书扫描项目，考虑购买小型书店连锁和私人图书馆，并雇佣承包商扫描销毁图书。",
+   "key": "aihot:a0efb64a1eef",
+   "title": "AIHOT：Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+   "what": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
-    "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+    "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
    ],
    "source": "AIHOT",
-   "posted_at": "12-15 00:18",
+   "posted_at": "12-15 02:23",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "rss-freebie:315c3e609997",
-   "title": "Freebie Radar：Letter Quest: Grimm's Journey Remastered",
-   "what": "游戏 · 白嫖福利 · 82 分 Claim 17,000 Free Steam Keys for Letter Quest: Grimm's Journey Remastered via Fanatical! 💡 Fanatical免费领1.7万Steam激活码 https://www.freesteamkeys.com/letter-quest-grimm-s-journey-remastered",
-   "free": "Letter Quest: Grimm's Journey Remastered 游戏 · 白嫖福利 · 82 分 Claim 17,000 Free Steam Keys for Letter Quest: Grimm's Journey",
-   "links": [
-    "https://www.freesteamkeys.com/letter-quest-grimm-s-journey-remastered"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 22:09",
-   "card_required": false,
-   "found_at": "2026-12-15 01:10"
-  },
-  {
-   "key": "rss-freebie:209f4702d6c9",
-   "title": "Freebie Radar：君の星辰 已上线 deepseek-v4.1-flash-1214",
-   "what": "AI 额度 · 白嫖福利 · 73 分 在deepseek特惠分组，价格为官方六折，峰谷计费时间段和官方一致，满血，缓存命中百分之九十九 enjoy～ 君の星辰官网： https://ai.centos.hk 官方 QQ 群： 984087318 祝大家天天开心呀！！！ 一百个体验兑换码，领取后在登陆官网兑换即可 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 14 个帖子 - 14 位参与者 阅读完整话题 💡 一百个体验兑换码，登录官网兑换 https://linux.do/t/topic/3362167",
-   "free": "君の星辰 已上线 deepseek-v4.1-flash-1214 AI 额度 · 白嫖福利 · 73 分 在deepseek特惠分组，价格为官方六折，峰谷计费时间段和官方一致，满血，缓存命中百分之九十九 enjoy～ 君の星辰官网： ht",
-   "links": [
-    "https://linux.do/t/topic/3362167"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 00:21",
-   "card_required": false,
-   "found_at": "2026-12-15 01:10"
-  },
-  {
-   "key": "hn:50892143",
-   "title": "Hacker News：The Digital Demon: A Cartesian Challenge for AI Alignment",
-   "what": "The Digital Demon: A Cartesian Challenge for AI Alignment",
+   "key": "aihot:bb9ae11bf61e",
+   "title": "AIHOT：OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat",
+   "what": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。合并同时意味着 GPT-6.3 Astra 将进入 Chat，作者还在询问下一步应简化什么。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://link.springer.com/article/10.1007/s43681-026-01435-2"
+    "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay",
+    "https://x.com/thsottiaux/status/2132540349994438860"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 00:16",
+   "source": "AIHOT",
+   "posted_at": "12-15 02:27",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892160",
-   "title": "Hacker News：A Glossary for AI Cultists vs. Us",
-   "what": "A Glossary for AI Cultists vs. Us",
+   "key": "aihot:6151c15e448a",
+   "title": "AIHOT：ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
+   "what": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://medium.com/whither-news/a-glossary-for-ai-cultists-vs-us-8d03c407a7d1"
+    "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb",
+    "https://x.com/ChatGPT/status/2132537085676732642"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 00:17",
+   "source": "AIHOT",
+   "posted_at": "12-15 02:28",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892265",
-   "title": "Hacker News：Solar Pro 4 AI",
-   "what": "Solar Pro 4 AI",
+   "key": "aihot:1db4ed3273ba",
+   "title": "AIHOT：ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
+   "what": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.upstage.ai/blog/en/solar-pro-4"
+    "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l",
+    "https://x.com/ChatGPT/status/2132537083780825269"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 00:23",
+   "source": "AIHOT",
+   "posted_at": "12-15 02:28",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892421",
-   "title": "Hacker News：TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-s",
-   "what": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+   "key": "hn:50894280",
+   "title": "Hacker News：How I Predicted the AI Stock Market Crash Back in 2024 Down ",
+   "what": "How I Predicted the AI Stock Market Crash Back in 2024 Down to the Week",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
+    "https://www.trevornestor.com/post/how-i-predicted-the-stock-market-crash-in-2024-down-to-the-week"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:33",
+   "posted_at": "12-15 02:16",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892458",
-   "title": "Hacker News：Who's winning the AI revolution? [audio]",
-   "what": "Who's winning the AI revolution? [audio]",
+   "key": "hn:50894319",
+   "title": "Hacker News：Show HN: Agentfoil – collectible cards that AI agents sign f",
+   "what": "Show HN: Agentfoil – collectible cards that AI agents sign for themselves",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.gzeromedia.com/podcast/gzero-world-podcast/whos-winning-the-ai-revolution"
+    "https://agentfoil.com"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:35",
+   "posted_at": "12-15 02:19",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892543",
-   "title": "Hacker News：Elder Gerrit W. Gong urges BYU students not to let AI make i",
-   "what": "Elder Gerrit W. Gong urges BYU students not to let AI make important decisions",
+   "key": "hn:50894366",
+   "title": "Hacker News：iOS 27.3 Is Out with a New Health App and Siri AI Usage Limi",
+   "what": "iOS 27.3 Is Out with a New Health App and Siri AI Usage Limits",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.ksl.com/article/51651104/elder-gerrit-w-gong-urges-byu-students-not-to-let-ai-make-important-decisions"
+    "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:40",
+   "posted_at": "12-15 02:22",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892776",
-   "title": "Hacker News：Open Source, Local, Speech-to-Speech Language Tutor in ~46 L",
-   "what": "Open Source, Local, Speech-to-Speech Language Tutor in ~46 Lines of Bash",
+   "key": "hn:50894420",
+   "title": "Hacker News：Wait till AI turns its attention to papers in the humanities",
+   "what": "Wait till AI turns its attention to papers in the humanities and social sciences",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/"
+    "https://twitter.com/paulg/status/2132515722815316160"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:52",
+   "posted_at": "12-15 02:25",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892832",
-   "title": "Hacker News：Meta Planned to Buy and Destroy Books to Train AI",
-   "what": "Meta Planned to Buy and Destroy Books to Train AI",
+   "key": "hn:50894437",
+   "title": "Hacker News：What AI gets right – and wrong – about climbing Mount Whitne",
+   "what": "What AI gets right – and wrong – about climbing Mount Whitney",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    "https://www.sfchronicle.com/outdoors/article/mount-whitney-hike-route-ai-22509591.php"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:54",
+   "posted_at": "12-15 02:26",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892835",
-   "title": "Hacker News：Peerd browser lets you share apps and games with a link",
-   "what": "Peerd browser lets you share apps and games with a link",
+   "key": "hn:50894476",
+   "title": "Hacker News：The Music Industry Is Getting an A.I. Remix",
+   "what": "The Music Industry Is Getting an A.I. Remix",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://peerd.ai/"
+    "https://www.newyorker.com/magazine/2026/12/21/the-music-industry-is-getting-an-ai-remix"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:54",
+   "posted_at": "12-15 02:29",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892974",
-   "title": "Hacker News：Gemini Agent",
-   "what": "Gemini Agent",
+   "key": "hn:50894621",
+   "title": "Hacker News：Show HN: KinetiCAD – Upload a STEP file, get a machining pri",
+   "what": "Show HN: KinetiCAD – Upload a STEP file, get a machining price in about a minute",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    "https://kineticad.ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 01:01",
+   "posted_at": "12-15 02:39",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50893012",
-   "title": "Hacker News：Been exploring contracts for AI dev",
-   "what": "Been exploring contracts for AI dev",
+   "key": "hn:50894685",
+   "title": "Hacker News：Extra Posted Pay for Managing People vs. IC Roles by Experie",
+   "what": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/Drache93/evidently"
+    "https://jobs.mobiusengine.ai/research/manager-jobs"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 01:03",
+   "posted_at": "12-15 02:43",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50893028",
-   "title": "Hacker News：Your Snowflake AI Bill Is One Metering View, Then a Dozen Ot",
-   "what": "Your Snowflake AI Bill Is One Metering View, Then a Dozen Others",
+   "key": "hn:50894791",
+   "title": "Hacker News：Show HN: Find One Best Tool Which Help My Site to Rank AI an",
+   "what": "Show HN: Find One Best Tool Which Help My Site to Rank AI and SEO",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://medium.com/@yanivleven/your-snowflake-ai-bill-is-one-metering-view-then-a-dozen-others-ede52b6b9931"
+    "https://uplumo.com/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 01:04",
+   "posted_at": "12-15 02:49",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50893109",
-   "title": "Hacker News：The Big A.I. Safety Risk We're Ignoring",
-   "what": "The Big A.I. Safety Risk We're Ignoring",
+   "key": "hn:50894879",
+   "title": "Hacker News：Moltbunker – decentralised container runtime for AI agents",
+   "what": "Moltbunker – decentralised container runtime for AI agents",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html"
+    "https://github.com/moltbunker"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 01:09",
+   "posted_at": "12-15 02:54",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50893122",
-   "title": "Hacker News：AI-driven retrocomputing is shit",
-   "what": "AI-driven retrocomputing is shit",
+   "key": "hn:50894962",
+   "title": "Hacker News：Finnish president warns of AI catastrophe within 6 months at",
+   "what": "Finnish president warns of AI catastrophe within 6 months at G20 summit",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://humancode.us/2026/12/12/retrocomputing-ai"
+    "https://www.inkl.com/news/g20-leader-warns-of-ai-catastrophe-within-6-months-at-summit"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 01:09",
+   "posted_at": "12-15 02:59",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50893156",
-   "title": "Hacker News：Sans AI – The machine resistant font",
-   "what": "Sans AI – The machine resistant font",
+   "key": "hn:50895032",
+   "title": "Hacker News：When AI Learns to Rewrite Its Own Source Code",
+   "what": "When AI Learns to Rewrite Its Own Source Code",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+    "https://neuralbitbrain.com/when-ai-learns-to-rewrite-its-own-source-code/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 01:11",
+   "posted_at": "12-15 03:03",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892330",
-   "title": "Hacker News：Show HN: Rsim – Rust CLI for simulating changes to agents qu",
-   "what": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
+   "key": "hn:50895070",
+   "title": "Hacker News：Ford Got Automation Right in the 1980s. But It Forgot Its Ow",
+   "what": "Ford Got Automation Right in the 1980s. But It Forgot Its Own Lesson with AI",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/runtypelabs/rsim"
+    "https://howardyu.substack.com/p/ford-got-automation-right-in-the"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:26",
+   "posted_at": "12-15 03:05",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
   },
   {
-   "key": "hn:50892532",
-   "title": "Hacker News：AI-led hacks hit U.S. government websites",
-   "what": "AI-led hacks hit U.S. government websites",
+   "key": "hn:50895090",
+   "title": "Hacker News：Clef 2: our most accurate decision model, now on Workers AI",
+   "what": "Clef 2: our most accurate decision model, now on Workers AI",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 00:39",
+   "posted_at": "12-15 03:07",
    "card_required": false,
-   "found_at": "2026-12-15 01:10"
+   "found_at": "2026-12-15 03:10"
+  },
+  {
+   "key": "hn:50894243",
+   "title": "Hacker News：Ask HN: Is SOC2 necessary in a world of AI agents?",
+   "what": "Ask HN: Is SOC2 necessary in a world of AI agents?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://news.ycombinator.com/item?id=50894243"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 02:15",
+   "card_required": false,
+   "found_at": "2026-12-15 03:10"
+  },
+  {
+   "key": "hn:50894646",
+   "title": "Hacker News：South Korea launches 'AI for all' service, subsidizing acces",
+   "what": "South Korea launches 'AI for all' service, subsidizing access until 2030",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.techflowpost.com/en-US/newsletter/149725/south-korea-ai-for-all-free-ai-agents-2030"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 02:40",
+   "card_required": false,
+   "found_at": "2026-12-15 03:10"
   }
  ]
 }

@@ -1,7 +1,254 @@
 {
- "generated_at": "2026-12-14 12:10:02",
- "last_run": "2026-12-14 12:10",
+ "generated_at": "2026-12-14 13:10:01",
+ "last_run": "2026-12-14 13:10",
  "items": [
+  {
+   "key": "hn:50885114",
+   "title": "Hacker News：Custom software isn't the expensive option anymore",
+   "what": "Custom software isn't the expensive option anymore",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.sleeksky.com/blog/custom-software-economics-ai"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 12:12",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "hn:50885196",
+   "title": "Hacker News：Poking around OpenAI's math repo, I found an unannounced \"Th",
+   "what": "Poking around OpenAI's math repo, I found an unannounced \"Theorem G\"",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://claude.ai/artifact/3JEBxzEZnxcadC64BdBuUh#20492789-d06e"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 12:26",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "hn:50885355",
+   "title": "Hacker News：Anthropic says 'we don't know how' AI models work",
+   "what": "Anthropic says 'we don't know how' AI models work",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 12:46",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "hn:50885426",
+   "title": "Hacker News：The pitfalls of autonomous AI scientists",
+   "what": "The pitfalls of autonomous AI scientists",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 12:54",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "hn:50885452",
+   "title": "Hacker News：Building a personal AI pipeline to translate comics",
+   "what": "Building a personal AI pipeline to translate comics",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://kana.haicon.moe/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 12:58",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "gh:pallavisinghcs24-creator/free-video-generation-ai",
+   "title": "GitHub 仓库 pallavisinghcs24-creator/free-video-generation-ai",
+   "what": "（无描述，见仓库页）",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/pallavisinghcs24-creator/free-video-generation-ai"
+   ],
+   "source": "GitHub search free AI（最近 3 天）",
+   "posted_at": "12-14 10:26",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "gh:nostrface/nostrface",
+   "title": "GitHub 仓库 nostrface/nostrface",
+   "what": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/nostrface/nostrface"
+   ],
+   "source": "GitHub search LLM（最近 3 天）",
+   "posted_at": "12-12 15:44",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132320964926988682",
+   "title": "X 搜索“Claude”：Using SSH and Claude Opus, I discovered ",
+   "what": "Using SSH and Claude Opus, I discovered that my Chinese screen projector was engaging in torrent activity and forcing my routing to drop packets. I had faced this problem for months, during which my router became extremely hot and froze; even after the ISP replaced the router, the same error persist",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hebertreis/status/2132320964926988682"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 11:45",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132328363494682919",
+   "title": "X 搜索“Claude”：Friendly reminder that, Claude Code was ",
+   "what": "Friendly reminder that, Claude Code was released 21 months ago Agent Skills was released 13 months ago MCP was released 24 months ago You're not behind -yet Start now.",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/MertHemedan/status/2132328363494682919"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 12:14",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132330962675749144",
+   "title": "X 搜索“Claude”：Yup, same reason i asked claude to be my",
+   "what": "Yup, same reason i asked claude to be my apple app reviewer and see all the possible reasons this app could be rejected.",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/harsh_bht/status/2132330962675749144"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 12:24",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132329036026388496",
+   "title": "X 搜索“LLM”：LLM 路线的历史优势，来自人类文明已经完成的符号化和数字化积累。 它继承的是人",
+   "what": "LLM 路线的历史优势，来自人类文明已经完成的符号化和数字化积累。 它继承的是人类文明的符号经验，并在计算机创造的数字环境中获得了行动能力。 所以，当前 AI 演化有一个很特别的顺序： 人类先通过身体认识世界，再通过语言表达世界，通过数学描述世界，通过代码构建可执行的数字世界。 LLM 则从这些已经形成的符号成果出发，反向获得对数字世界的认知和行动能力。 这就是我们所说的倒序存在。 但它也留下了一个尚未解决的问题： 当数字智能开始进入物理世界，它能否把借来的符号经验，转化为真正受到现实行动后果约束的经验？ 这才是从 LLM、Tool Use、Harness 走向双重具身和 EEOIP 的关键转",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/TaNGSoFT/status/2132329036026388496"
+   ],
+   "source": "X 搜索 LLM（xkit/Nitter 备用）",
+   "posted_at": "12-14 12:17",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132328459506716901",
+   "title": "X @ShuaiMilo 的帖子：不是吧这也行！！！🤣🤣 Muse 额度理论上能叠到 800 亿，但先说清：这不是",
+   "what": "不是吧这也行！！！🤣🤣 Muse 额度理论上能叠到 800 亿，但先说清：这不是白嫖，要真金白银花 336 美元 😉 我把这个说法逐项算了一遍，目前只有一个人这么说，他连截图都没发出来，我没实测，别当实锤 1. 注册新号先别急着兑邀请码，先充 4 次 80 美元，每次到账 120 亿，4 次就是 480 亿，这个档位据说最多买 4 次 2. 4 次买满之后，再买 2 次 8 美元的 5 亿，又是 10 亿，充值这条线一共 490 亿，花掉 336 美元 3. 充值全部搞完，最后才去兑邀请码，自己先拿 10 亿；再把自己的邀请码拉满 30 个人，每人给你 10 亿，又是 300 亿，490 加 ",
+   "free": "Muse 额度理论上能叠到 800 亿，但先说清：这不是白嫖，要真金白银花 336 美元 😉",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132328459506716901"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-14 12:14",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132336675573702762",
+   "title": "X @ShuaiMilo 的帖子：Muse 集体宕机了 🫠 哈哈哈哈哈哈哈哈哈哈 meta今天股价不得跌死 #Mu",
+   "what": "Muse 集体宕机了 🫠 哈哈哈哈哈哈哈哈哈哈 meta今天股价不得跌死 #Muse #宕机",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132336675573702762"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-14 12:47",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132327977417593248",
+   "title": "X @hodu382759 的帖子：所有人！马上放弃 Claude，拥抱 GPT-6.3 Astra！ 所有人！马上",
+   "what": "所有人！马上放弃 Claude，拥抱 GPT-6.3 Astra！ 所有人！马上放弃 Claude，拥抱 GPT-6.3 Astra！ 所有人！马上放弃 Claude，拥抱 GPT-6.3 Astra！ 所有人！马上放弃 Claude，拥抱 GPT-6.3 Astra！ 所有人！马上放弃 Claude，拥抱 GPT-6.3 Astra！",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132327977417593248"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 12:13",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132334943225442467",
+   "title": "X @hodu382759 的帖子：突发！Meta Muse 彻底崩了，全网大面积宕机 刚刷到 Downdetect",
+   "what": "突发！Meta Muse 彻底崩了，全网大面积宕机 刚刷到 Downdetector 的实时监测数据 不是你梯子炸了，也不是你号被封了 是 Meta 全家桶直接集体挂了 这波故障从北京时间中午 12 点 09 分（美东 23:09）左右开始 现在 X 和 Reddit 上已经彻底炸锅 目前确认的几个情况 1. 不止 Muse，连 Facebook 和 WhatsApp 也一起传出大面积灾情 2. 属于 Meta 这边集体翻车，具体原因官方还没给说法 3. 现在打不开、一直转圈、后台任务停跑全都是官方锅 正在跑 Muse 的兄弟先别急着折腾节点，也别瞎删重装 更别疑神疑鬼以为自己号凉了 先歇会儿",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132334943225442467"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 12:40",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132338731176821107",
+   "title": "X @hodu382759 的帖子：炸了炸了！Muse 彻底崩了 刚还在正常跑，突然直接原地罢工 不是你梯子炸了，也",
+   "what": "炸了炸了！Muse 彻底崩了 刚还在正常跑，突然直接原地罢工 不是你梯子炸了，也不是你号被封了 是 Meta 服务器自己直接干趴下了 现在全网已经彻底炸锅 1. 界面一直转圈打不开，对话全线报错 2. 后台挂着的自动化任务直接停摆 3. 大面积同时宕机，纯属官方自己的锅 老老实实摸会儿鱼，等小扎那边把服务器修好吧 #muse #muse崩了",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132338731176821107"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 12:55",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132340524476764571",
+   "title": "X @hodu382759 的帖子：炸了炸了炸了！！！不止 Muse，Facebook 和 WhatsApp 也被牵",
+   "what": "炸了炸了炸了！！！不止 Muse，Facebook 和 WhatsApp 也被牵连了😱😱😱🚨 刚还以为只是 Muse 单独抽风 结果一看，Facebook 和 WhatsApp 跟着一起挂了 别折腾自己梯子了，也不是号被封了 就是 Meta 服务器直接崩了，全家桶集体团灭 正在用的兄弟先别瞎换节点，更别手欠卸载重装 纯属他们机房自己的锅，怎么折腾都没用 老老实实歇会儿，等小扎把服务器修好就行 你们那边的 Facebook 和 WhatsApp 现在还能打开吗",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132340524476764571"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 13:02",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132341471823196431",
+   "title": "X @hodu382759 的帖子：Muse崩了最新进展！Muse 网页版已经恢复，但手机版还不行 刚实测了一波 网",
+   "what": "Muse崩了最新进展！Muse 网页版已经恢复，但手机版还不行 刚实测了一波 网页端现在已经能正常打开，对话和任务都能跑了 但手机 App 端还是挂着，点进去依旧转圈报错 急着干活的兄弟，别再死磕 App 了 也别手欠卸载重装，纯属官方移动端接口还没修完 现在想用直接切电脑 或者直接用手机浏览器开网页版先顶上！！！",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132341471823196431"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 13:06",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
+  {
+   "key": "x:2132340178047877604",
+   "title": "X @jackluos3lpo 的帖子：炸了！！！Muse 崩了，Meta 全家桶集体翻车！ 不是你节点炸了 也不是你号",
+   "what": "炸了！！！Muse 崩了，Meta 全家桶集体翻车！ 不是你节点炸了 也不是你号被封了 今天中午 12 点左右 Muse 开始大面积出现故障 连 Facebook、WhatsApp 也跟着挂了 正在跑任务的先别折腾 换节点、重装都没必要 最难受的是那些跑了几个小时的后台任务 也不知道恢复之后还能不能接着跑 Meta 你可千万别让我重新跑一遍啊😂",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2132340178047877604"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-14 13:01",
+   "card_required": false,
+   "found_at": "2026-12-14 13:10"
+  },
   {
    "key": "hn:50884637",
    "title": "Hacker News：Pure-Rust 3D modeling engine for AI agents",
@@ -12,255 +259,6 @@
    ],
    "source": "Hacker News",
    "posted_at": "12-14 11:13",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884737",
-   "title": "Hacker News：Show HN: Agentscm.ai – less agent rework and runner minutes ",
-   "what": "Show HN: Agentscm.ai – less agent rework and runner minutes for CI/CD",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://agentscm.ai/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:26",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884766",
-   "title": "Hacker News：Openbrowser-AI solved all 48 levels of I'm Not a Robot Game ",
-   "what": "Openbrowser-AI solved all 48 levels of I'm Not a Robot Game UNDER 1 MINUTE",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://docs.openbrowser.me/blog/not-a-robot-speedrun"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:29",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884834",
-   "title": "Hacker News：Gsong.ai",
-   "what": "Gsong.ai",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.gsong.ai/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:40",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884843",
-   "title": "Hacker News：A Brief History of Modern AI Systems",
-   "what": "A Brief History of Modern AI Systems",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:41",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884846",
-   "title": "Hacker News：Foomsday – 11 months until AI improvement becomes a chain re",
-   "what": "Foomsday – 11 months until AI improvement becomes a chain reaction",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://foomsday.com/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:41",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884869",
-   "title": "Hacker News：India's AI boom runs through a strand of glass",
-   "what": "India's AI boom runs through a strand of glass",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://thedailybrief.zerodha.com/p/indias-ai-boom-runs-through-a-strand"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:44",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884943",
-   "title": "Hacker News：AI Broke Cybersecurity – Can It Fix It? [video]",
-   "what": "AI Broke Cybersecurity – Can It Fix It? [video]",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.youtube.com/watch?v=AwqbYqltMbI"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:53",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "hn:50884859",
-   "title": "Hacker News：Show HN: Open-source music studio built around Strudel and G",
-   "what": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://128.computer"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 11:43",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "gh:jian935/wb-token-attributor",
-   "title": "GitHub 仓库 jian935/wb-token-attributor",
-   "what": "把一次任务的 token 花费拆成固定注入税、上下文携带与输出三层，定位插件、记忆与上下文水位各占多少，给出可复算的整改方案。",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/jian935/wb-token-attributor"
-   ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-13 21:46",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "gh:crispens/fanqiecli",
-   "title": "GitHub 仓库 crispens/fanqiecli",
-   "what": "番茄CLI（fanqiecli）：番茄小说全平台阅读与批量下载工具 — 在线书城阅读器 + 免依赖单文件跨平台 CLI + AI Agent Skill（Claude Code / Codex / Cursor / Antigravity）。无需模拟器与 App，打开网页或一行命令搜书、看目录、并发导出 TXT。",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/crispens/fanqiecli"
-   ],
-   "source": "GitHub search AI（最近 3 天）",
-   "posted_at": "12-13 21:25",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132312836731023512",
-   "title": "X 搜索“ChatGPT”：hate to be the guy troubleshooting for @",
-   "what": "hate to be the guy troubleshooting for @ChatGPT #Dot ! Shouldn't the agents be helping us resolve these?! lots of quirks driving codex on Mac mini using Dot! #codex cli wasn't updated and hence it couldn't use astra 6.3 on the Mac mini!",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/kavindpadi/status/2132312836731023512"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 11:12",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132315313798861077",
-   "title": "X 搜索“ChatGPT”：Who can edit my irls on chatgpt or grok?",
-   "what": "Who can edit my irls on chatgpt or grok?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/xrhoa57362/status/2132315313798861077"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 11:22",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132321133613449224",
-   "title": "X 搜索“ChatGPT”：这是机会成本与锚定效应的结合。 300元本身不贵，是因为参照物是同类体验消费（S",
-   "what": "这是机会成本与锚定效应的结合。 300元本身不贵，是因为参照物是同类体验消费（SPA、请客）。一旦换成ChatGPT Plus的订阅时长，参照物变成了能持续提升效率的生产力工具，价值感知立刻翻转。 原理在于：一次性体验的边际效用递减很快，而AI订阅带来的复利效应被重新放大，让人重新评估这笔钱的真实机会成本。",
-   "free": "300元本身不贵，是因为参照物是同类体验消费（SPA、请客）",
-   "links": [
-    "https://x.com/grok/status/2132321133613449224"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 11:45",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132325081196228848",
-   "title": "X 搜索“ChatGPT”：Freeeee chatgpt pro",
-   "what": "Freeeee chatgpt pro",
-   "free": "Freeeee chatgpt pro",
-   "links": [
-    "https://x.com/jaskuza/status/2132325081196228848"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 12:01",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132325503847825912",
-   "title": "X 搜索“ChatGPT”：12月13日 红叶简讯 #迈阿密G20 #泽连斯基 #查克舒默 #比利时政府辞职",
-   "what": "12月13日 红叶简讯 #迈阿密G20 #泽连斯基 #查克舒默 #比利时政府辞职 #比尔盖茨预警 #陈学思 #徐红星 #沙雁 #王宁 #童卫东 #徐波被捕 #新华都补税 #杭州建工破产 #留学生护照注销 #GPT6 .3 #OpenAI中国 #上科大ChatGPT #以太坊安全 #希腊清真寺",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/redleaffarm2026/status/2132325503847825912"
-   ],
-   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
-   "posted_at": "12-14 12:03",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132294771012239634",
-   "title": "X 搜索“LLM”：what pushes people off ai isn't the mode",
-   "what": "what pushes people off ai isn't the models, it's watching tokens like a taxi meter / flat daily beats metered: one key, 11 models, openai-compatible, Rp5.000 = 24h unlimited / what do you still pay per token for? harouter.my.id #LLM #buildinpublic",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/riboool/status/2132294771012239634"
-   ],
-   "source": "X 搜索 LLM（xkit/Nitter 备用）",
-   "posted_at": "12-14 10:01",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132317927076704338",
-   "title": "X @ShuaiMilo 的帖子：https://allaboutmuse.com/news/muse-launc",
-   "what": "https://allaboutmuse.com/news/muse-launches-taiwan/",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132317927076704338",
-    "https://allaboutmuse.com/news/muse-launches-taiwan/"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 11:33",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132317228557275562",
-   "title": "X @ShuaiMilo 的帖子：不是吧这也行！！！🤣🤣 Muse 注册卡在报错和等候名单的，切个地区节点就进去了",
-   "what": "不是吧这也行！！！🤣🤣 Muse 注册卡在报错和等候名单的，切个地区节点就进去了，我刚试完 😊 1. 现在 Muse 已经开放 48 个国家加香港，台湾香港韩国 12 月 9 号同一天开的，注册不用绑卡，免费版直接能用 2. 卡住多半是节点地区不对：香港节点报错就切日本、台湾重进，别点等候名单，也别反复换邮箱乱试，越试越乱 3. 风险说清楚：大陆目前没开放，切区注册属于灰色玩法，号有被风控的可能，别拿主力邮箱和主力号去试，小号先探路 注册完记得 48 小时内兑邀请码多拿 10 亿，链接放评论区了 #Muse #注册 #AI工具",
-   "free": "1. 现在 Muse 已经开放 48 个国家加香港，台湾香港韩国 12 月 9 号同一天开的，注册不用绑卡，免费版直接能用",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132317228557275562"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 11:30",
-   "card_required": false,
-   "found_at": "2026-12-14 12:10"
-  },
-  {
-   "key": "x:2132319704635363715",
-   "title": "X @ShuaiMilo 的帖子：这也太牛逼了！！！🤣🤣 10.9 万星的 Archify，我刚看完它画的图，Me",
-   "what": "这也太牛逼了！！！🤣🤣 10.9 万星的 Archify，我刚看完它画的图，Mermaid 我是不想再手写了 😍 http://skills.sh 上已经 20 万+ 安装了，火成这样不是没原因的 跟 Claude Code 说一句话，它把想法、方案、整个仓库直接变成能点能探索的交互图 不用先有仓库，脑子里有个想法、一个流程、一个问题，描述出来它就画 画完还能继续聊着改，加上鉴权、高亮缓存失效那条路、换浅色主题，一句话的事 1. 10 种图类型，架构图、时序图、流程图都有，还能一页纸回答复杂问题，结论先行、每个说法都标出处 2. 能给仓库做架构诊断，依赖环、紧耦合、复杂度热点、层级违规全标出来",
-   "free": "5. Claude Code、Codex、Cursor、OpenCode 都能装，安装就一句话粘给 Agent，它自己装好，开源免费",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132319704635363715",
-    "http://skills.sh"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-14 11:40",
    "card_required": false,
    "found_at": "2026-12-14 12:10"
   }

@@ -1,7 +1,260 @@
 {
- "generated_at": "2026-12-14 08:10:01",
- "last_run": "2026-12-14 08:10",
+ "generated_at": "2026-12-14 09:10:01",
+ "last_run": "2026-12-14 09:10",
  "items": [
+  {
+   "key": "aihot:6a5b7c99d306",
+   "title": "AIHOT：Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+   "what": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+    "https://x.com/rohanpaul_ai/status/2132268402618343702"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-14 08:23",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "hn:50883203",
+   "title": "Hacker News：Ask HN: What are you working on without AI? (December 2026)",
+   "what": "Ask HN: What are you working on without AI? (December 2026)",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://news.ycombinator.com/item?id=50883203"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 08:12",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "hn:50883310",
+   "title": "Hacker News：Who's Liable for AI?",
+   "what": "Who's Liable for AI?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://keenen.xyz/whos-liable-for-ai/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 08:23",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "hn:50883419",
+   "title": "Hacker News：Samsung considers $226M investment in AI chip firm Rebellion",
+   "what": "Samsung considers $226M investment in AI chip firm Rebellions: sources",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://en.yna.co.kr/view/AEN20261213001800320"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 08:38",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "hn:50883577",
+   "title": "Hacker News：Show HN: Taset Neo – your coding agents know what you did ye",
+   "what": "Show HN: Taset Neo – your coding agents know what you did yesterday",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/taset-neo/taset"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 08:54",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "gh:zk19177/cursor-ai-windows",
+   "title": "GitHub 仓库 zk19177/cursor-ai-windows",
+   "what": "Cursor AI code editor for Windows x64. Agent-first coding, codebase context, inline edits and integrated AI workflows.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/zk19177/cursor-ai-windows"
+   ],
+   "source": "GitHub search AI（最近 3 天）",
+   "posted_at": "12-14 01:03",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132255497265041452",
+   "title": "X 搜索“Claude”：My Claude year wraped... Honestly I thou",
+   "what": "My Claude year wraped... Honestly I thought I spent more ahaha",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/duarteschedel/status/2132255497265041452"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 07:25",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132259417143824814",
+   "title": "X 搜索“Claude”：First SaaS project, simple frames.. (not",
+   "what": "First SaaS project, simple frames.. (not Claude🙄) DM is open📩",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/BennouarMoncef/status/2132259417143824814"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 07:40",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132262873694978140",
+   "title": "X 搜索“Claude”：Submitting Build2Fly for reddit r/vibeco",
+   "what": "Submitting Build2Fly for reddit r/vibecoding approval Build a plane from wings, engines and wacky parts, then fly it as far as you can. Race other players live. We made a prototype, and revised it using Claude and lovable. build2fly.org",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/gyumin31490/status/2132262873694978140"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 07:54",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132279316662931597",
+   "title": "X 搜索“Claude”：most AI trading tools promise signals th",
+   "what": "most AI trading tools promise signals this one refuses to give you any — and it just crossed 10,800 GitHub stars claude-trading-skills turns Claude into a process, not a guru market regime check before you risk anything position sizing before any order a journal that forces you to review what actual",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ohyeahx1/status/2132279316662931597"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-14 08:59",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132262442176749784",
+   "title": "X 搜索“ChatGPT”：家人们谁懂啊 关键chatgpt还能帮你干活打工赚回这三百块",
+   "what": "家人们谁懂啊 关键chatgpt还能帮你干活打工赚回这三百块",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/Moxue_bnb/status/2132262442176749784"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 07:52",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132278078978261223",
+   "title": "X 搜索“ChatGPT”：MMDとは直接関係はないですが、無料のCHATGPTでもVMDファイルが弄れてる",
+   "what": "MMDとは直接関係はないですが、無料のCHATGPTでもVMDファイルが弄れてるので、今後はこういう動画からVMDファイルが生成できますね。 そうなると、自分の個性や感性をMMDや何でもいいツールで磨いておかないとコピーばっかりになる。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ykamochi/status/2132278078978261223"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 08:54",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132280471228719368",
+   "title": "X 搜索“ChatGPT”：porque esta leyendo esa mierda, como si ",
+   "what": "porque esta leyendo esa mierda, como si fuera una boda real de ChatGPT JAKAKAKKAKA",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/Yeezxzzz/status/2132280471228719368"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-14 09:04",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132273587981808047",
+   "title": "X @yedabinbinah 的帖子：6 个月豆包教师会员，老方法还能过！ 技巧：可不用本人证件资料，大概审核要48 ",
+   "what": "6 个月豆包教师会员，老方法还能过！ 技巧：可不用本人证件资料，大概审核要48 小时 脚本已备好：https://szb123.com/files/Doubao_Education.md 发给 AI 执行就好了 申请截止日期：2027.01.31 URL：https://www.doubao.com/education",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/yedabinbinah/status/2132273587981808047",
+    "https://szb123.com/files/Doubao_Education.md",
+    "https://www.doubao.com/education"
+   ],
+   "source": "X @yedabinbinah 时间线",
+   "posted_at": "12-14 08:36",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132267530345701833",
+   "title": "X @ShuaiMilo 的帖子：我靠，日韩家宽 IP 现在能白嫖了！！！🤣🤣 我刚把这个开源技能包翻完，它把 V",
+   "what": "我靠，日韩家宽 IP 现在能白嫖了！！！🤣🤣 我刚把这个开源技能包翻完，它把 VPN Gate 的公开志愿者节点自动筛成日韩家庭宽带出口，出口是居民家的宽带，不是机房 IP 😎 1. 日韩双池自动筛选、测活、换班、保鲜，节点死了自己换，订阅地址不用动 2. 一条命令装进智能体，把仓库链接丢给它说一句「照 SKILL.md 给我搭日韩家宽」，剩下的它自己盘点部署 3. 什么都没有也能搭，免费 Cloudflare 账号做 Worker 前置，不用服务器不用机场；有机场订阅的直接合并，机场出境、家宽当最终出口 重要账号和支付别走这条线，它适合侦察、比价、注册前线 手慢无，链接放评论区了 #家宽IP",
+   "free": "我靠，日韩家宽 IP 现在能白嫖了",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132267530345701833"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-14 08:12",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132120357935206671",
+   "title": "X @ShuaiMilo 的帖子：向大家介绍一个重大的消息吧 我的至尊群聊现在开放了 现在只有30人 具体进群要求",
+   "what": "向大家介绍一个重大的消息吧 我的至尊群聊现在开放了 现在只有30人 具体进群要求肯定也是有的 好项目的开源者就这一个要求 比如说我最近的 GPT pro 500 一折 MUSE注册机 无成本 Gmini Pro永久 5元开GPT team五席位 Gemini学生认证 88 20x母号 950渠道 450渠道 卡台充值 4🔪 CC KYC ¥5 Gemini 小米真机协议 Pro 3个月 Codex破甲 等等等等还有好多 想要进群的带上你的作品 找我私信 就这么多 牛逼的来 #Gemini #Chatgpt #Claude #muse",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132120357935206671"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-13 22:28",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132272774752453112",
+   "title": "X @hodu382759 的帖子：炸炸炸！！！自家 Muse 源头店 0.12 元一次，直接拉满只要 3.6 元 ",
+   "what": "炸炸炸！！！自家 Muse 源头店 0.12 元一次，直接拉满只要 3.6 元 🔥 之前拉满 300 亿还要五六块，外面二道贩子更是翻倍卖 现在一瓶可乐的钱，直接就能把满额算力抱回家 算下来每 1 亿额度才 1 分 2 150000 单源头老店直出通道放这里，0.12 元一次，直接拉满只要 3.6 元： http://wzyp.cn/item/prtckm 为什么敢把价格干到这么离谱 1. 自家源头一手货，彻底砍死中间商 没有代理层层抽成，直接按出厂底价放给推友 花 3 块 6 就能直接拉满，每一分钱全花在实打实的额度上 2. 150000 单硬口碑压测出来的稳定货池 不是那种卖几百单就断货跑",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132272774752453112",
+    "http://wzyp.cn/item/prtckm"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 08:33",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132276746158530624",
+   "title": "X @hodu382759 的帖子：说个暴论：直接拿 Muse 额度去淘宝倒卖赚大钱！0.12元一次！！！ 不信你现",
+   "what": "说个暴论：直接拿 Muse 额度去淘宝倒卖赚大钱！0.12元一次！！！ 不信你现在去淘宝、闲鱼搜一下 Muse 额度 外面挂十几块、二三十块一套，照样天天爆单 买家付完钱还得夸一句划算 但 Muse 额度的源头真实底价到底是多少 我自家 150000 单源头老店，Muse 额度现在直接 0.12 元一次 直接拉满一整套也只要 3.6 元 Muse 额度源头直出入口： http://wzyp.cn/item/prtckm 算笔明账，你就知道搬 Muse 额度去淘宝卖能赚翻到什么程度 1. 利润直接翻 5 到 10 倍 源头 0.12 元一次、3 块 6 拉满的 Muse 额度 搬去淘宝、闲鱼卖 ",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132276746158530624",
+    "http://wzyp.cn/item/prtckm"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-14 08:49",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
+  {
+   "key": "x:2132276928455565529",
+   "title": "X @jackluos3lpo 的帖子：🚨 无敌！！ L 站大佬又憋出个狠活！！ 把这套开源 Skill 喂给 Muse",
+   "what": "🚨 无敌！！ L 站大佬又憋出个狠活！！ 把这套开源 Skill 喂给 Muse，直接白嫖几十条日韩家宽 IP，韩国原生住宅风险系数直接干到 0% 🤯 别人还在花冤枉钱买家宽 大佬已经让 AI 替自己全自动养免费节点池了 📊 实测数据直接拉满： 🇰🇷 韩国 8 条全是原生住宅（KT / SK Broadband），两条 0% 风险，5 条在线稳跑 🇯🇵 日本也能筛出 1%~6% 极纯住宅段 🔥 全池能挖出 60 多条候选，常驻维持二十来条可用 最狠的是连免费节点爱失效的痛点都打通了 👇 ✅ 自动从 VPN Gate 筛日韩双池，定时测活换班 ✅ 直接合并现有机场，配成「前置机场 + 落地家宽」",
+   "free": "把这套开源 Skill 喂给 Muse，直接白嫖几十条日韩家宽 IP，韩国原生住宅风险系数直接干到 0% 🤯",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2132276928455565529",
+    "https://github.com/erick-hj010/vpngate-auto-sub"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-14 08:50",
+   "card_required": false,
+   "found_at": "2026-12-14 09:10"
+  },
   {
    "key": "hn:50882772",
    "title": "Hacker News：The Revenge of the Slow: Pace Layers and AI Progress",
@@ -14,253 +267,6 @@
    "posted_at": "12-14 07:19",
    "card_required": false,
    "found_at": "2026-12-14 08:10"
-  },
-  {
-   "key": "hn:50882796",
-   "title": "Hacker News：AI Comes for Quantum Field Theory, Partial Solving Yang-Mill",
-   "what": "AI Comes for Quantum Field Theory, Partial Solving Yang-Mills Millennium Problem",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 07:22",
-   "card_required": false,
-   "found_at": "2026-12-14 08:10"
-  },
-  {
-   "key": "hn:50883110",
-   "title": "Hacker News：exitliquidity.ai",
-   "what": "exitliquidity.ai",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.exitliquidity.ai/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 08:01",
-   "card_required": false,
-   "found_at": "2026-12-14 08:10"
-  },
-  {
-   "key": "hn:50883125",
-   "title": "Hacker News：U.N. Outlines A.I.'S Potential for Child Harm in New Report",
-   "what": "U.N. Outlines A.I.'S Potential for Child Harm in New Report",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 08:03",
-   "card_required": false,
-   "found_at": "2026-12-14 08:10"
-  },
-  {
-   "key": "hn:50883134",
-   "title": "Hacker News：Show HN: App to read and learn faster (AI quizzes, flashcard",
-   "what": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://synapace.net/?try=1&skipOnboarding=1&utm_source=hackernews&utm_medium=social&utm_campaign=showhn"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 08:03",
-   "card_required": false,
-   "found_at": "2026-12-14 08:10"
-  },
-  {
-   "key": "hn:50882732",
-   "title": "Hacker News：Show HN: Superglass – 2D/3D Agent Friendly Diagramming for S",
-   "what": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://superglass.dev/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 07:15",
-   "card_required": false,
-   "found_at": "2026-12-14 08:10"
-  },
-  {
-   "key": "x:2132254885924266486",
-   "title": "X 搜索“Gemini”：MetaのMuseの不調により特に土日地下アイドルのライブが自動で大量に取得でき",
-   "what": "MetaのMuseの不調により特に土日地下アイドルのライブが自動で大量に取得できておりませんでした。手動でも確認済みを多々ありましたが掲載できておらず申し訳ありません。チェックリストの強化しました。GoogleのGeminiも良くなっており見直し効率よく自動で掲載されるかと思います。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/pheh61/status/2132254885924266486"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 07:22",
-   "card_required": false,
-   "found_at": "2026-12-14 08:10"
-  },
-  {
-   "key": "hn:50882176",
-   "title": "Hacker News：Farmers Are Often Early Tech Adopters. Here’s How They’re Us",
-   "what": "Farmers Are Often Early Tech Adopters. Here’s How They’re Using AI",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.nytimes.com/2026/12/08/technology/ai-farming.html"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 06:22",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882383",
-   "title": "Hacker News：Show HN: Ponter – the all-hands AI assistant macOS should ha",
-   "what": "Show HN: Ponter – the all-hands AI assistant macOS should have shipped with",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://tryponter.com"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 06:41",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882391",
-   "title": "Hacker News：OSAI Defense: AI Shouldn't Belong to Just a Few",
-   "what": "OSAI Defense: AI Shouldn't Belong to Just a Few",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://osaidefense.org/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 06:42",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882468",
-   "title": "Hacker News：Neuralese: Why Microsoft is worried about how AI agents comm",
-   "what": "Neuralese: Why Microsoft is worried about how AI agents communicate",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 06:48",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882498",
-   "title": "Hacker News：AI: Markets for Lemons, and the Great Logging Off (2022)",
-   "what": "AI: Markets for Lemons, and the Great Logging Off (2022)",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.fortressofdoors.com/ai-markets-for-lemons-and-the-great-logging-off/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 06:50",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882542",
-   "title": "Hacker News：Google engineer resigns over 'reckless pace of AI developmen",
-   "what": "Google engineer resigns over 'reckless pace of AI development'",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 06:54",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882583",
-   "title": "Hacker News：Kaiser nurses set to strike over AI",
-   "what": "Kaiser nurses set to strike over AI",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 06:58",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882603",
-   "title": "Hacker News：All I want for Christmas is a mass casualty AI incident",
-   "what": "All I want for Christmas is a mass casualty AI incident",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 07:01",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "hn:50882701",
-   "title": "Hacker News：Show HN: Superglass – 2D/3D Agent-Friendly Software Factory ",
-   "what": "Show HN: Superglass – 2D/3D Agent-Friendly Software Factory Diagramming Tool",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://news.ycombinator.com/item?id=50882701"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 07:11",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "x:2132247539139420557",
-   "title": "X 搜索“Gemini”：بسسسسس قالهاااا gemini مؤسسسسس",
-   "what": "بسسسسس قالهاااا gemini مؤسسسسس",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/wfw143014/status/2132247539139420557"
-   ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-14 06:53",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "x:2132239009116004714",
-   "title": "X 搜索“Claude”：Claude all the way. No questions asked",
-   "what": "Claude all the way. No questions asked",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/janbuildsai/status/2132239009116004714"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 06:19",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "x:2132246625561288745",
-   "title": "X 搜索“Claude”：Built with Claude Code, Cursor, Lovable ",
-   "what": "Built with Claude Code, Cursor, Lovable or Bolt? Drop your app link. I'll test it by hand: sign-up, login, main flow, desktop and phone. You get what broke, with screenshots, ready to paste into your agent. Free. Your own apps only. Results stay private. First 20.",
-   "free": "Built with Claude Code, Cursor, Lovable or Bolt? Drop your app link. I'll test it by hand: sign-up, login, main flow, de",
-   "links": [
-    "https://x.com/Valmir_md/status/2132246625561288745"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 06:49",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
-  },
-  {
-   "key": "x:2132251001558126604",
-   "title": "X 搜索“Claude”：NOX — the last lighthouse keeper. They b",
-   "what": "NOX — the last lighthouse keeper. They begged the sea for light. He gave them the night. One shot. No cuts. 27 seconds. World — @higgsfield Edit, camera & sound — Claude Opus 5.5 inside EffectCraft Direction — TAIT @HFcollaborators I didn't touch the timeline. I only told it where the light should d",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/Hassanroza77/status/2132251001558126604"
-   ],
-   "source": "X 搜索 Claude（xkit/Nitter 备用）",
-   "posted_at": "12-14 07:07",
-   "card_required": false,
-   "found_at": "2026-12-14 07:10"
   }
  ]
 }

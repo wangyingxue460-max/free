@@ -1,267 +1,266 @@
 {
- "generated_at": "2026-12-14 21:10:02",
- "last_run": "2026-12-14 21:10",
+ "generated_at": "2026-12-14 22:10:02",
+ "last_run": "2026-12-14 22:10",
  "items": [
   {
-   "key": "aihot:7ce18d2d3de3",
-   "title": "AIHOT：破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
-   "what": "Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。",
+   "key": "rss-freebie:4af5ab1fe896",
+   "title": "Freebie Radar：[Steam] (Game) Brimstone Brawlers 🏷️ F2P To Paid 🎁 View Give",
+   "what": "游戏 · 白嫖福利 · 免费 · 83 分 [Steam] (Game) Brimstone Brawlers 🏷️ F2P To Paid 🎁 View Giveaway *\"With 1.0, Brimstone Brawlers is transitioning from Free-to-Play to a one-time paid purchase. Added the game for free during Early Access? You'll keep the game in your Steam library after launch - grab it before ",
+   "free": "[Steam] (Game) Brimstone Brawlers 🏷️ F2P To Paid 🎁 View Giveaway *\"With 1.0, Brimstone Brawlers is transitioning from Fr",
+   "links": [
+    "https://t.me/s/freegamesnews/13765"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-14 21:10",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50889633",
+   "title": "Hacker News：Show HN: WinPod – let your AI agent drive a spare Windows PC",
+   "what": "Show HN: WinPod – let your AI agent drive a spare Windows PC over MCP",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
+    "https://github.com/shifatmasud/winpod"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:29",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50889669",
+   "title": "Hacker News：Languages, AI and Bhutan",
+   "what": "Languages, AI and Bhutan",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://web.archive.org/web/20261211020704/https://kuenselonline.com/news/languages-ai-and-bhutan"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:31",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50889685",
+   "title": "Hacker News：AI Wealth Is Transforming Philanthropy",
+   "what": "AI Wealth Is Transforming Philanthropy",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:32",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50889726",
+   "title": "Hacker News：Opinion: Aerospace Supply Chain's Next Headache–The AI Build",
+   "what": "Opinion: Aerospace Supply Chain's Next Headache–The AI Build-Out",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aviationweek.com/aerospace/manufacturing-supply-chain/opinion-aerospace-supply-chains-next-headache-ai-build-out"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:34",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50889852",
+   "title": "Hacker News：Auction Finder USA – AI search across 271K+ live auctions in",
+   "what": "Auction Finder USA – AI search across 271K+ live auctions in all 50 states",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://auctionfinderusa.com/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:45",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50889982",
+   "title": "Hacker News：The Myth of a superhuman AI (2017) [pdf]",
+   "what": "The Myth of a superhuman AI (2017) [pdf]",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://kk.org/wp-content/uploads/2017/05/Myth_Superhuman_Backchannel.pdf"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:54",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50889996",
+   "title": "Hacker News：AI Graduated College for Me",
+   "what": "AI Graduated College for Me",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:55",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50890044",
+   "title": "Hacker News：DeepSeek v4.1 Flash 1214 after an hour of use",
+   "what": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:59",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50890049",
+   "title": "Hacker News：Show HN: WriteReplay – get replies written by a human, with ",
+   "what": "Show HN: WriteReplay – get replies written by a human, with AI-likelihood score",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.writereplay.com/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-14 21:59",
+   "card_required": false,
+   "found_at": "2026-12-14 22:10"
+  },
+  {
+   "key": "hn:50890066",
+   "title": "Hacker News：FTC urged to stop bankruptcy sales as Google prepares to buy",
+   "what": "FTC urged to stop bankruptcy sales as Google prepares to buy Spirit data",
+   "free": "见原帖（免费相关）",
+   "links": [
     "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
    ],
-   "source": "AIHOT",
-   "posted_at": "12-14 20:38",
+   "source": "Hacker News",
+   "posted_at": "12-14 22:00",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "rss-freebie:409079a7e2a0",
-   "title": "Freebie Radar：白嫖DeepSeek-V4.1-Flash-1214",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 74 分 在x上看到的网站注册就送5刀，需要谷歌或者github登录才能 可以调用新模型在deepseek管key分组 OpenMo Unified AI API Gateway for Claude, GPT & Gemini · OpenMo Access Claude, GPT, and Gemini via one OpenAI & Anthropic compatible API. Works with Claude Code, Cursor & Codex CLI at discounted pricing with Zero Data Re",
-   "free": "白嫖DeepSeek-V4.1-Flash-1214 AI 额度 · 白嫖福利 · 免费 · 74 分 在x上看到的网站注册就送5刀，需要谷歌或者github登录才能 可以调用新模型在deepseek管key分组 OpenMo Unifie",
-   "links": [
-    "https://linux.do/t/topic/3361048"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 20:22",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "rss-freebie:51bc1f7eab71",
-   "title": "Freebie Radar：muse送五个白号",
-   "what": "AI 额度 · 白嫖福利 · 54 分 直接接码上号填码 邮箱 https://mail.td/zh （进去-登录其他邮箱） 看图识别出来吧，刚发不晓得为啥被和谐了。 让muse自己注册自己的焚决看主页帖子。（现在muse注册加了真人验证吗，之前还没遇到过 ） 💡 送五个muse白号，需接码上号 https://www.nodeloc.com/t/122259",
-   "free": "muse送五个白号 AI 额度 · 白嫖福利 · 54 分 直接接码上号填码 邮箱 https://mail.td/zh （进去-登录其他邮箱） 看图识别出来吧，刚发不晓得为啥被和谐了",
-   "links": [
-    "https://www.nodeloc.com/t/122259"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 20:22",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "rss-freebie:e5bc8fafe548",
-   "title": "Freebie Radar：学生免费1亿token",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 71 分 学生免费1亿token 💡 学生免费领1亿token https://t.me/s/nodeseekc/1077856",
-   "free": "学生免费1亿token AI 额度 · 白嫖福利 · 免费 · 71 分 学生免费1亿token 💡 学生免费领1亿token https://t.me/s/nodeseekc/1077856",
-   "links": [
-    "https://t.me/s/nodeseekc/1077856"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 20:27",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "rss-freebie:b862877b908d",
-   "title": "Freebie Radar：有效muse邀请码",
-   "what": "AI 额度 · 白嫖福利 · 71 分 · 兑换码：CheckoutMuse / inSettingswithin48hoursofjoiningandwe / R6OJYPhttps CheckoutMuse,yourpersonalAIagent.RedeemmycodeinSettingswithin48hoursofjoiningandwe'llbothget1billionMusetokens.Code:R6OJYP https://muse.ai/join 💡 注册48小时内填码双方各得10亿tokens https://www.nodeseek.com/post-1129459-",
-   "free": "有效muse邀请码 AI 额度 · 白嫖福利 · 71 分 · 兑换码：CheckoutMuse / inSettingswithin48hoursofjoiningandwe / R6OJYPhttps CheckoutMuse,your",
-   "links": [
-    "https://www.nodeseek.com/post-1129459-1"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 20:30",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "rss-freebie:b0b4736c4943",
-   "title": "Freebie Radar：送100个10亿muse账号",
-   "what": "AI 额度 · 白嫖福利 · 74 分 有需要的自取即可： https://muse2.acgxunuo.com/muse-drop/ 💡 自取链接送100个muse账号 https://www.nodeloc.com/t/122260",
-   "free": "送100个10亿muse账号 AI 额度 · 白嫖福利 · 74 分 有需要的自取即可： https://muse2.acgxunuo.com/muse-drop/ 💡 自取链接送100个muse账号 https://www.nodeloc",
-   "links": [
-    "https://www.nodeloc.com/t/122260"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 20:32",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "rss-freebie:5c4462c6b1df",
-   "title": "Freebie Radar：【哔哩公益站】deepseek-v4.1-flash-1214震撼上新",
-   "what": "AI 额度 · 白嫖福利 · 73 分 公益发帖模板 （点击了解更多详细信息） 公益站主贴： 【哔哩公益站】(试运行) deepseek-4.1-flash狂欢 福利羊毛 公益发帖模板 半年前刚入站时就是吃的早期大佬的公益token长大，如今有了资源想取之社区回馈社区. 模型对接deepseek官方，永远是最新模型，可以测指纹验真假 目前模型有 deepseek-v4.1-flash (官方峰谷计费，可LDC 1:1兑换额度（现改为按token计费，按等级兑换额度）) 后续视情况决定是否上其他模型 目前我的官key额度充足，所以会每天发放apike… 全站deepseek已上新为1214，顺便",
-   "free": "【哔哩公益站】deepseek-v4.1-flash-1214震撼上新 AI 额度 · 白嫖福利 · 73 分 公益发帖模板 （点击了解更多详细信息） 公益站主贴： 【哔哩公益站】(试运行) deepseek-4.1-flash狂欢 福利羊",
-   "links": [
-    "https://linux.do/t/topic/3361089"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 20:32",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "rss-freebie:47c2aa54c8a8",
-   "title": "Freebie Radar：豆包教师免费套餐可薅",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 73 分 豆包推出教师免费套餐（6个月） 有教师资格证照片的可直接薅（实测审核周期3-5天） 1 个帖子 - 1 位参与者 阅读完整话题 💡 教师资格证可领6个月免费套餐 https://linux.do/t/topic/3361234",
-   "free": "豆包教师免费套餐可薅 AI 额度 · 白嫖福利 · 免费 · 73 分 豆包推出教师免费套餐（6个月） 有教师资格证照片的可直接薅（实测审核周期3-5天） 1 个帖子 - 1 位参与者 阅读完整话题 💡 教师资格证可领6个月免费套餐 htt",
-   "links": [
-    "https://linux.do/t/topic/3361234"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 21:01",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "hn:50888783",
-   "title": "Hacker News：When will AI start improving itself recursively?",
-   "what": "When will AI start improving itself recursively?",
+   "key": "hn:50890082",
+   "title": "Hacker News：Making and releasing an album with Claude, Suno and DistroKi",
+   "what": "Making and releasing an album with Claude, Suno and DistroKid",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively"
+    "https://jordankrueger.com/blog/ai-album-most-fun/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 20:15",
+   "posted_at": "12-14 22:01",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50888817",
-   "title": "Hacker News：AI Doomer arguments are surprisingly unpersuasive",
-   "what": "AI Doomer arguments are surprisingly unpersuasive",
+   "key": "hn:50890125",
+   "title": "Hacker News：Anthropic CEO Dario Amodei says he talks to his horse when m",
+   "what": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/"
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 20:19",
+   "posted_at": "12-14 22:03",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50888819",
-   "title": "Hacker News：AI Is Not Intelligent",
-   "what": "AI Is Not Intelligent",
+   "key": "hn:50889455",
+   "title": "Hacker News：Ask HN: Why is there no open, agent-native phone OS yet?",
+   "what": "Ask HN: Why is there no open, agent-native phone OS yet?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://firstthings.com/ai-is-not-intelligent/"
+    "https://news.ycombinator.com/item?id=50889455"
    ],
    "source": "Hacker News",
-   "posted_at": "12-14 20:19",
+   "posted_at": "12-14 21:16",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50888828",
-   "title": "Hacker News：Radio ga ga replaces screens with analog dials and e-ink dis",
-   "what": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-   "free": "见原帖（免费相关）",
+   "key": "gh:BraDeep-AI/AI-HotStuff",
+   "title": "GitHub 仓库 BraDeep-AI/AI-HotStuff",
+   "what": "Your go-to AI generator for hot photos, realistic videos, and unrestricted creativity. Used by millions who want content that actually feels real. Claim your free credits and try it now - https://tinyurl.com/ai-gen-videos-photos",
+   "free": "开源/免费层（见仓库 README）",
    "links": [
-    "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
+    "https://github.com/BraDeep-AI/AI-HotStuff"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 20:20",
+   "source": "GitHub search AI（最近 3 天）",
+   "posted_at": "12-14 21:45",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50888944",
-   "title": "Hacker News：Since 'AI-First' Promise, Duolingo Stock Plummets 68%. Inves",
-   "what": "Since 'AI-First' Promise, Duolingo Stock Plummets 68%. Investors Sue",
+   "key": "x:2132456762477609405",
+   "title": "X 搜索“Gemini”：Gemini xmas zoom 90k, gem malay 105k",
+   "what": "Gemini xmas zoom 90k, gem malay 105k",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://m.slashdot.org/story/459580"
+    "https://x.com/swanianbell/status/2132456762477609405"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 20:35",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 20:44",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50889031",
-   "title": "Hacker News：Ask HN: Could AI models hide notes for their next generation",
-   "what": "Ask HN: Could AI models hide notes for their next generation in public text?",
+   "key": "x:2132457582824403256",
+   "title": "X 搜索“Gemini”：is there anybody on this planet with the",
+   "what": "is there anybody on this planet with the vod of bruce reacting to gemini on stream?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://news.ycombinator.com/item?id=50889031"
+    "https://x.com/frankfanatic420/status/2132457582824403256"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 20:41",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 20:48",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50889133",
-   "title": "Hacker News：The Leanpocalypse: 2026 data shows Lean 4 compilation detach",
-   "what": "The Leanpocalypse: 2026 data shows Lean 4 compilation detaching from truth [pdf]",
+   "key": "x:2132461478892441637",
+   "title": "X 搜索“Gemini”：The best Agent Skills used to sit in pri",
+   "what": "The best Agent Skills used to sit in private repos and Discord screenshots. I built NeoSpark so a Skill can ship like a product — and so the models people run it with keep getting better. Agent chat now has more models you can choose: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, and DeepSeek V",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://ulogicmind.ai/pdf/report2026_ENG_leanpocalypse_predictions.pdf"
+    "https://x.com/jojogh_007/status/2132461478892441637"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 20:51",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 21:03",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50889216",
-   "title": "Hacker News：Apple Reportedly Planning Major AI Server Upgrade in 2027",
-   "what": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+   "key": "x:2132464911406256342",
+   "title": "X 搜索“Gemini”：Letting Gemini cook at it aswell. Happy ",
+   "what": "Letting Gemini cook at it aswell. Happy play time guys",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/"
+    "https://x.com/Activepython007/status/2132464911406256342"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 20:57",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 21:17",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   },
   {
-   "key": "hn:50889264",
-   "title": "Hacker News：Current State of AI for Mathemathics",
-   "what": "Current State of AI for Mathemathics",
+   "key": "x:2132465673137791416",
+   "title": "X 搜索“Gemini”：ben pc mühendisi değilim gemini baba ile",
+   "what": "ben pc mühendisi değilim gemini baba ile bakınca price hala 99999 yazio mühendisler aydınlatsın",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://j-stoerk.github.io/post-popping-the-convex-hull.html"
+    "https://x.com/oneusim/status/2132465673137791416"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-14 21:01",
+   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
+   "posted_at": "12-14 21:20",
    "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "hn:50889288",
-   "title": "Hacker News：Show HN: ChatFerret – local full-text search for your claude",
-   "what": "Show HN: ChatFerret – local full-text search for your claude.ai history",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 21:02",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "hn:50889352",
-   "title": "Hacker News：DeepSeek-v4.1-Flash-1214",
-   "what": "DeepSeek-v4.1-Flash-1214",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://twitter.com/deepseek_ai/status/2132452693746864478"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 21:07",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
-  },
-  {
-   "key": "hn:50889263",
-   "title": "Hacker News：Ask HN: Getting users from ChatGPT but almost none from Goog",
-   "what": "Ask HN: Getting users from ChatGPT but almost none from Google. Why?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://news.ycombinator.com/item?id=50889263"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-14 21:01",
-   "card_required": false,
-   "found_at": "2026-12-14 21:10"
+   "found_at": "2026-12-14 22:10"
   }
  ]
 }

@@ -1,268 +1,268 @@
 {
- "generated_at": "2026-12-15 04:10:02",
- "last_run": "2026-12-15 04:10",
+ "generated_at": "2026-12-15 05:10:01",
+ "last_run": "2026-12-15 05:10",
  "items": [
   {
-   "key": "aihot:d5500693ff95",
-   "title": "AIHOT：OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
-   "what": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+   "key": "aihot:19891efe42f1",
+   "title": "AIHOT：Modal 发布 Windows Sandboxes 公测",
+   "what": "Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
-    "https://openai.com/index/meet-skydive"
+    "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7",
+    "https://modal.com/blog/windows-sandboxes-available-beta"
    ],
    "source": "AIHOT",
-   "posted_at": "12-15 03:20",
+   "posted_at": "12-15 04:39",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "aihot:79f766f19989",
-   "title": "AIHOT：Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
-   "what": "Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。",
+   "key": "aihot:482c3a07c95e",
+   "title": "AIHOT：Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
+   "what": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和用户登录均内置其中。发布内容以一条演示视频展示该能力。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6",
-    "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+    "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x",
+    "https://x.com/bot/status/2132582066567123369"
    ],
    "source": "AIHOT",
-   "posted_at": "12-15 03:43",
+   "posted_at": "12-15 05:03",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "rss-freebie:02bdb5ba6d86",
-   "title": "Freebie Radar：【公益推广】GPT-image系列公益生图站、支持API、画廊与创意广场挑选喜爱的图",
-   "what": "AI 额度 · 白嫖福利 · 63 分 宣 （点击了解更多详细信息） 旨： • 官网： https://mengmaai.pro 直接签到！ 签到！ 签到！ 目前只开放Linux Do、 52 个帖子 - 38 位参与者 阅读完整话题 💡 官网签到即用公益生图站 https://linux.do/t/topic/3361251",
-   "free": "【公益推广】GPT-image系列公益生图站、支持API、画廊与创意广场挑选喜爱的图 AI 额度 · 白嫖福利 · 63 分 宣 （点击了解更多详细信息） 旨： • 官网： https://mengmaai.pro 直接签到",
-   "links": [
-    "https://linux.do/t/topic/3361251"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-14 21:04",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "rss-freebie:448837d492a8",
-   "title": "Freebie Radar：FREE AGAIN – Get a FREE STEAM KEY for Letter Quest: Grimm’s ",
-   "what": "游戏 · 白嫖福利 · 免费 · 84 分 Get your FREE copy of Letter Quest: Grimm's Journey Remastered off during Fanatical’s Birthday Bash sale. Grab your Steam key while supplies last! The post FREE AGAIN – Get a FREE STEAM KEY for Letter Quest: Grimm’s Journey Remastered appeared first on Indie Game Bundles . 💡 Fa",
-   "free": "FREE AGAIN – Get a FREE STEAM KEY for Letter Quest: Grimm’s Journey Remastered 游戏 · 白嫖福利 · 免费 · 84 分 Get your FREE copy ",
-   "links": [
-    "https://www.indiegamebundles.com/get-a-free-steam-key-for-letter-quest-grimms-journey-remastered"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 01:28",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "rss-freebie:97be689593e9",
-   "title": "Freebie Radar：【限免】Remote 遥控器内购限免，原价 ¥148 把 iPhone 变电脑键鼠",
-   "what": "软件授权 · 白嫖福利 · 免费 · 73 分 又一个限免福利：Remote, Mouse and Keyboard 这款遥控工具，原价 ¥148 的内购现在限时免费，看到的先领了再说。 它能把 iPhone / iPad 变成电脑的无线鼠标、键盘和媒体遥控器，躺在沙发上控制 Mac / Windows 播放、翻页、打字都方便，不用再去摸实体键鼠。 领取方式： 打开下面的 App Store 链接下载应用（需 iOS 17 或更高版本）； 进入应用内的升级 / 内购页面，确认价格显示… 💡 Remote内购限免 https://www.nodeloc.com/t/122299",
-   "free": "【限免】Remote 遥控器内购限免，原价 ¥148 把 iPhone 变电脑键鼠 软件授权 · 白嫖福利 · 免费 · 73 分 又一个限免福利：Remote, Mouse and Keyboard 这款遥控工具，原价 ¥148 的内购现",
-   "links": [
-    "https://www.nodeloc.com/t/122299"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 01:44",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "rss-freebie:59dedcc2535f",
-   "title": "Freebie Radar：【限免】Piclong 长截图拼接 Pro 内购限免，原价 ¥58",
-   "what": "软件授权 · 白嫖福利 · 免费 · 73 分 再来一个限免：Piclong 是款长截图拼接工具，本体免费下载，原价 ¥58 的 Pro 内购现在限时免费。 平时截聊天记录、网页长文、账单明细，系统自带截图只能一截一截存，拼起来还对不齐。Piclong 可以把多张截图自动拼成长图，也能滚动截取长页面，拼完直接保存或分享，发长图不用再手动对齐了。 领取方式： 打开下面的 App Store 链接下载（需 iOS 17 或更高版本，应用约 38 MB）； 进入应用内的 Pro / 升级页… 💡 Piclong Pro内购限免 https://www.nodeloc.com/t/122300",
-   "free": "【限免】Piclong 长截图拼接 Pro 内购限免，原价 ¥58 软件授权 · 白嫖福利 · 免费 · 73 分 再来一个限免：Piclong 是款长截图拼接工具，本体免费下载，原价 ¥58 的 Pro 内购现在限时免费",
-   "links": [
-    "https://www.nodeloc.com/t/122300"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 01:44",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "rss-freebie:58fd2feb4768",
-   "title": "Freebie Radar：Letter Quest: Grimm's Journey Remastered on Fanatical",
-   "what": "游戏 · 白嫖福利 · 75 分 Letter Quest: Grimm's Journey Remastered expires on Tue, 15 Dec 2026 15:00:00 +0100 | go to giveaway 💡 Fanatical限免游戏 https://isthereanydeal.com/giveaways/16911",
-   "free": "Letter Quest: Grimm's Journey Remastered on Fanatical 游戏 · 白嫖福利 · 75 分 Letter Quest: Grimm's Journey Remastered expires ",
-   "links": [
-    "https://isthereanydeal.com/giveaways/16911"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 02:24",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "rss-freebie:2f0efd170fa5",
-   "title": "Freebie Radar：FREE Letter Quest: Grimm's Journey Remastered Steam keys ret",
-   "what": "游戏 · 白嫖福利 · 免费 · 83 分 The offer is available until December 15 or while supplies last. 💡 Fanatical限免Steam key https://gg.deals/freebie/free-letter-quest-grimms-journey-remastered-steam-keys-return-to-fanatical-for-a-limited-time",
-   "free": "FREE Letter Quest: Grimm's Journey Remastered Steam keys return to Fanatical for a limited time 游戏 · 白嫖福利 · 免费 · 83 分 Th",
-   "links": [
-    "https://gg.deals/freebie/free-letter-quest-grimms-journey-remastered-steam-keys-return-to-fanatical-for-a-limited-time"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 02:38",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "rss-freebie:1bfaa0642e23",
-   "title": "Freebie Radar：【Fast1 万能加速公益站】国内三线优化，支持自定义域名了，可以当CDN用了！给各位小站站长发福利了！",
-   "what": "云服务 · 白嫖福利 · 64 分 从 【Fast1 万能加速公益站】支持Codex，Claude，GitHub，各种慢的经常断连的站 继续。 都是超级好的三网优化线路，网站全绿，节点服器全在美国 目前有9个节点，都是优化线路，自动调度，速度直接起飞！ 可以设置自定义域名，使用我的加速站加速了。 如何食用 这个优化线路流量是非常贵的，为了防止滥用，自定义域名默认只给1G流量用于测试。 如果你是小站站长，可以把你的站发到下面，我看完之后会给你上无限流量套餐！ 以下类型： 给少量用户服务的小站，个人博客，CPA类反代项目，公益站，自己的小工具。 绝对不会给的： 视频站，文件站，网盘，图片站 邀请 ",
-   "free": "云服务 · 白嫖福利 · 64 分 从 【Fast1 万能加速公益站】支持Codex，Claude，GitHub，各种慢的经常断连的站 继续",
-   "links": [
-    "https://linux.do/t/topic/3362507"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 03:54",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "hn:50895133",
-   "title": "Hacker News：Nations build new spy agencies for era of gray-zone attacks ",
-   "what": "Nations build new spy agencies for era of gray-zone attacks and AI upheaval",
+   "key": "hn:50896318",
+   "title": "Hacker News：Sans AI – An Attempting to Prevent AI Scraping with a Font",
+   "what": "Sans AI – An Attempting to Prevent AI Scraping with a Font",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.adn.com/nation-world/2026/12/13/nations-build-new-spy-agencies-for-era-of-gray-zone-attacks-and-ai-upheaval/"
+    "https://al9000.com/blog/4029/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 03:09",
+   "posted_at": "12-15 04:11",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "hn:50895583",
-   "title": "Hacker News：MAI Transcribe in Dragon Copilot",
-   "what": "MAI Transcribe in Dragon Copilot",
+   "key": "hn:50896342",
+   "title": "Hacker News：UK competition regulator orders Meta to allow rival AI agent",
+   "what": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/"
+    "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 03:32",
+   "posted_at": "12-15 04:13",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "hn:50895721",
-   "title": "Hacker News：New AI tool makes medieval Hebrew manuscripts searchable",
-   "what": "New AI tool makes medieval Hebrew manuscripts searchable",
+   "key": "hn:50896388",
+   "title": "Hacker News：Specular: Generate formal specifications for your system in ",
+   "what": "Specular: Generate formal specifications for your system in TLA+",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.timesofisrael.com/new-ai-tool-makes-thousands-of-medieval-hebrew-manuscripts-searchable-for-first-time/"
+    "https://specularhq.ai"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 03:39",
+   "posted_at": "12-15 04:16",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "hn:50895908",
-   "title": "Hacker News：AI cyberattacks will be good for software engineers",
-   "what": "AI cyberattacks will be good for software engineers",
+   "key": "hn:50896453",
+   "title": "Hacker News：How to Be a Great Engineer in the AI Era – Mitchell Hashimot",
+   "what": "How to Be a Great Engineer in the AI Era – Mitchell Hashimoto [video]",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/"
+    "https://www.youtube.com/watch?v=qHrXR1KYVjg"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 03:47",
+   "posted_at": "12-15 04:19",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "hn:50895928",
-   "title": "Hacker News：Publishers – Meta planned book-scanning to train AI on title",
-   "what": "Publishers – Meta planned book-scanning to train AI on titles",
+   "key": "hn:50896462",
+   "title": "Hacker News：One AI model can now reconstruct 3D worlds from sparse views",
+   "what": "One AI model can now reconstruct 3D worlds from sparse views",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    "https://arxiv.org/abs/2612.12474"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 03:48",
+   "posted_at": "12-15 04:20",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "hn:50896027",
-   "title": "Hacker News：The Case for Federated Computing Infrastructure",
-   "what": "The Case for Federated Computing Infrastructure",
+   "key": "hn:50896496",
+   "title": "Hacker News：The Art of Asking Questions: From Stephen Hawking to AI",
+   "what": "The Art of Asking Questions: From Stephen Hawking to AI",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://infranet.substack.com/p/the-case-for-federated-ai-infrastructure"
+    "https://physics.aps.org/articles/v19/154"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 03:55",
+   "posted_at": "12-15 04:22",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "hn:50896041",
-   "title": "Hacker News：What happens if AI revenue growth doesn't slow?",
-   "what": "What happens if AI revenue growth doesn't slow?",
+   "key": "hn:50896572",
+   "title": "Hacker News：Haiku OS board member resigns due to no-AI policy",
+   "what": "Haiku OS board member resigns due to no-AI policy",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth"
+    "https://gcdnb.pbrd.co/images/aAp3iZlXZkTf.jpg"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 03:55",
+   "posted_at": "12-15 04:28",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
   },
   {
-   "key": "hn:50895421",
-   "title": "Hacker News：Free Google Trends MCP",
-   "what": "Free Google Trends MCP",
-   "free": "Free Google Trends MCP",
-   "links": [
-    "https://trendsmcp.app/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 03:25",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "gh:AlexOfTheForest/glazecode",
-   "title": "GitHub 仓库 AlexOfTheForest/glazecode",
-   "what": "Free, open-source AI code editor for Windows. Bring your own model: run one on your PC with Ollama, or use your own API key. Agent mode, live preview and GitHub built in. No account, no subscription.",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/AlexOfTheForest/glazecode"
-   ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-14 17:00",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "gh:soflomart/proof-of-humanity",
-   "title": "GitHub 仓库 soflomart/proof-of-humanity",
-   "what": "Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a sealed archive of the pre-2022 human web.",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/soflomart/proof-of-humanity"
-   ],
-   "source": "GitHub search AI（最近 3 天）",
-   "posted_at": "12-15 01:40",
-   "card_required": false,
-   "found_at": "2026-12-15 04:10"
-  },
-  {
-   "key": "x:2132560020097397124",
-   "title": "X 搜索“Gemini”：#thb photostrip what if gemini",
-   "what": "#thb photostrip what if gemini",
+   "key": "hn:50896604",
+   "title": "Hacker News：Chinese AI Models Refuse, Distort Falun Gong Information, Sp",
+   "what": "Chinese AI Models Refuse, Distort Falun Gong Information, Spread CCP Censorship",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/Caramelie02/status/2132560020097397124"
+    "https://www.ntd.com/chinese-ai-models-refuse-distort-falun-gong-information-spread-censorship-beyond-chinas-borders_1191024.html"
    ],
-   "source": "X 搜索 Gemini（xkit/Nitter 备用）",
-   "posted_at": "12-15 03:35",
+   "source": "Hacker News",
+   "posted_at": "12-15 04:30",
    "card_required": false,
-   "found_at": "2026-12-15 04:10"
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896680",
+   "title": "Hacker News：The Alternative to AI-Generated Software Is Often No Softwar",
+   "what": "The Alternative to AI-Generated Software Is Often No Software at All",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.call-with.cc/post/the-software-that-wouldnt-exist"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:34",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896688",
+   "title": "Hacker News：Trying to Outrun AI",
+   "what": "Trying to Outrun AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:35",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896806",
+   "title": "Hacker News：What if history's geniuses asked AI for help [video]",
+   "what": "What if history's geniuses asked AI for help [video]",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.youtube.com/watch?v=mItmw9n2TFg"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:43",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896811",
+   "title": "Hacker News：Thoughts on Techno-Pessimism",
+   "what": "Thoughts on Techno-Pessimism",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.city-journal.org/article/ai-techno-pessimism-amodei-altman"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:44",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896884",
+   "title": "Hacker News：Show Me Your Papers: The Trace Act, Microsoft's KYC Plan, an",
+   "what": "Show Me Your Papers: The Trace Act, Microsoft's KYC Plan, and the War on Open AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://techstrong.ai/generative-ai/show-me-your-papers-the-trace-act-microsofts-kyc-plan-and-the-war-on-open-ai-models/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:49",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896934",
+   "title": "Hacker News：I Built Claude Code. Here's Where I Think AI Is Headed",
+   "what": "I Built Claude Code. Here's Where I Think AI Is Headed",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:53",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50897035",
+   "title": "Hacker News：Finland's Stubb predicts 'AI catastrophe' within the next 6 ",
+   "what": "Finland's Stubb predicts 'AI catastrophe' within the next 6 months",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 05:00",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50897043",
+   "title": "Hacker News：The new software engineer engineers the system that writes t",
+   "what": "The new software engineer engineers the system that writes the software",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://amplifylabsai.com/blog/engineering-the-ai-engineering-system.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 05:01",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896698",
+   "title": "Hacker News：Local AI Index",
+   "what": "Local AI Index",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://greencube.app/local-ai-index"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:35",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
+  },
+  {
+   "key": "hn:50896804",
+   "title": "Hacker News：MacBook can feel what you type: read keystrokes from the bui",
+   "what": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/ds-kimi/keytremor"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 04:43",
+   "card_required": false,
+   "found_at": "2026-12-15 05:10"
   }
  ]
 }

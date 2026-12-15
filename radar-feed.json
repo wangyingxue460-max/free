@@ -1,7 +1,167 @@
 {
- "generated_at": "2026-12-15 12:10:02",
- "last_run": "2026-12-15 12:10",
+ "generated_at": "2026-12-15 13:10:01",
+ "last_run": "2026-12-15 13:10",
  "items": [
+  {
+   "key": "hn:50900930",
+   "title": "Hacker News：Reviewing your home's network security as AI powered attacks",
+   "what": "Reviewing your home's network security as AI powered attacks become cheaper",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://deepgains.substack.com/p/reviewing-your-homes-network-security"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 12:23",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "hn:50900953",
+   "title": "Hacker News：AI slop is infecting the holidays",
+   "what": "AI slop is infecting the holidays",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://disconnect.blog/ai-slop-is-infecting-the-holidays/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 12:26",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "hn:50900862",
+   "title": "Hacker News：Free Open-Source Tools for Managing Your AI Stack and Databa",
+   "what": "Free Open-Source Tools for Managing Your AI Stack and Database",
+   "free": "Free Open-Source Tools for Managing Your AI Stack and Database",
+   "links": [
+    "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 12:14",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132691109088542852",
+   "title": "X @ShuaiMilo 的帖子：我人傻了！！！🤣🤣 我啥都没跑，5 小时额度自己从 60% 掉到 0，就几分钟的",
+   "what": "我人傻了！！！🤣🤣 我啥都没跑，5 小时额度自己从 60% 掉到 0，就几分钟的事 😇 事情是这样的，我让它批改完一篇作文 然后我自己在那一点一点改，它上一轮的回复就摆在屏幕上，我啥都没让它干 猛一抬头，5 小时额度从 60% 变 30% 了 我还以为自己眼花记错了 又过一两分钟，直接归零，提示 5 小时限制 全程没有任何在跑的项目 1. 不是我一个人的幻觉。有人上午用新模型统一格式改 4 个接口，直接耗掉 60% 额度，这种简单需求以往最多耗 15%，耗量明显异常。还有人满额度 7 分钟就没了。下午换回另一个模型又正常了，像是某个模型版本的计量出了问题 2. 先排除号被盗。我第一反应也是号是",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132691109088542852"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 12:15",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132692603493900298",
+   "title": "X @ShuaiMilo 的帖子：https://e-acc.ai/items/xic8m3qpyriojww5h",
+   "what": "https://e-acc.ai/items/xic8m3qpyriojww5hdbjnvp0k",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132692603493900298",
+    "https://e-acc.ai/items/xic8m3qpyriojww5hdbjnvp0k"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 12:21",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132692183191036033",
+   "title": "X @ShuaiMilo 的帖子：炸裂！！！🤣🤣 ChatGPT Pro 额度刚给我重置回 100% 了，蹬到 6",
+   "what": "炸裂！！！🤣🤣 ChatGPT Pro 额度刚给我重置回 100% 了，蹬到 69% 一刷新满血 😍 Chat 和 Work 合并了，ChatGPT 跟 Codex 以后共用一份额度，合并完直接送一次免费重置 1. Pro 先推，合并到你的号就重置，Plus 和 Business 本周跟上，分批来别急 2. 以后思考、语音、生图、Codex 全从一份里扣，只有 Instant 文字聊天还不限量 3. 去设置里的用量页看一眼，变 100% 就是合并到了，趁满血赶紧把重活跑了 链接放评论区了 #ChatGPT #Codex #额度重置 #AI",
+   "free": "Chat 和 Work 合并了，ChatGPT 跟 Codex 以后共用一份额度，合并完直接送一次免费重置",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132692183191036033"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 12:20",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132694546375213126",
+   "title": "X @ShuaiMilo 的帖子：https://www.qiniu.com/ai/free-models/con",
+   "what": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "free": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132694546375213126",
+    "https://www.qiniu.com/ai/free-models/conatus-2026"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 12:29",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132694061249396892",
+   "title": "X @ShuaiMilo 的帖子：我挖到宝了！！！🤣🤣 每天白送 1 亿 Token，连送到年底 😍 七牛云这个 ",
+   "what": "我挖到宝了！！！🤣🤣 每天白送 1 亿 Token，连送到年底 😍 七牛云这个 Conatus 免费模型，实名完就能用，不用绑卡不用充值 1. 额度大得离谱：认证用户每天 1 亿 Token，零点重置，1M 上下文加 128K 输出，工具调用、深度思考、看图都支持 2. 接入简单：模型 ID 就一个 qiniu/conatus-free，Base URL 改成 http://api.qnaigc.com/v1，Codex 和 Claude Code 都能接 3. 想要更多也行：任意充一笔超过 100 块到账，每日额度直接升到 10 亿 坑说清楚：这是匿名融合模型，底层挂的啥不公开，别拿它跑要命",
+   "free": "每天白送 1 亿 Token，连送到年底 😍",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132694061249396892",
+    "http://api.qnaigc.com/v1，Codex"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 12:27",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132695394966757449",
+   "title": "X @hodu382759 的帖子：完了，Muse 这波大清洗彻底动真格了 。。。。。 风控一波接一波往死里收 外面",
+   "what": "完了，Muse 这波大清洗彻底动真格了 。。。。。 风控一波接一波往死里收 外面一堆脚本和野路子直接全军覆没 之前 0.12 元一次的地板价彻底成为历史 全网成本一路往上飙 自家 16 万单源头老店硬扛着风控出货 目前最低也只能压到 0.22 元一次了 拉满 30 次算下来也就 6.6 元 直出入口： http://wzyp.cn/item/9crz1n 放眼全网依然是实打实的源头价 比外面那些趁火打劫的二道贩子便宜一大截 全自动秒发，稳稳到账 不用自己硬刚风控折腾环境 照这波清洗力度，后面只会越来越贵、随时可能彻底关门 还没拉满额度的兄弟别再等了，趁 0.22 还能稳上车赶紧冲 🚀",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132695394966757449",
+    "http://wzyp.cn/item/9crz1n"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-15 12:33",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132694971669164176",
+   "title": "X @zhuyiheng36033 的帖子：普通大学生写论文做毕设： 知网一篇篇翻 + 手动抄参考文献 + 熬夜改格式 + ",
+   "what": "普通大学生写论文做毕设： 知网一篇篇翻 + 手动抄参考文献 + 熬夜改格式 + 花钱买降重查重 + 自己买云服务器 + 写到凌晨三点崩溃 X 上的大学生写论文做毕设： ResearchRabbit秒出引用图谱 + Zotero一键生成参考文献 + Consensus直查同行评审文献 + GitHub学生包白嫖Copilot和100刀云额度 + 免费开源AI拉满 + 提前两周交稿",
+   "free": "ResearchRabbit秒出引用图谱 + Zotero一键生成参考文献 + Consensus直查同行评审文献 + GitHub学生包白嫖Copilot和100刀云额度 + 免费开源AI拉满 + 提前两周交稿",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132694971669164176"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 12:31",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132703908082704732",
+   "title": "X @zhuyiheng36033 的帖子：提示词： 只输出一份完整、可直接运行的 Blender Python 源码。不要",
+   "what": "提示词： 只输出一份完整、可直接运行的 Blender Python 源码。不要 Markdown 代码围栏，不要解释、教程或伪代码。你的回复第一行就是 Python 代码。 脚本从空白场景开始，使用 Blender 自带的 bpy、mathutils 和 Python 标准库，从零生成所有三维网格、材质、灯光、镜头和动画。禁止导入任何模型、图片、贴图、视频、动作、HDRI 或 .blend 文件；禁止联网、调用生成模型、运行外部程序或要求我手动操作 Blender。 制作 10 秒的《金龙探珠》。主角必须是一条无翅膀的中国金龙，具备鹿角、长须、连续蛇形长身、金鳞和四肢。每只脚必须有五根可辨认",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132703908082704732"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 13:06",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
+  {
+   "key": "x:2132703424039059673",
+   "title": "X @zhuyiheng36033 的帖子：我的天.....🤯 同一段提示词 Neon和Astra6.3的差距怎么会这么大 ",
+   "what": "我的天.....🤯 同一段提示词 Neon和Astra6.3的差距怎么会这么大 这两个模型明明就隔了一个月.... 看来这个GPT的pro是一定要开了！！！",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132703424039059673"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 13:04",
+   "card_required": false,
+   "found_at": "2026-12-15 13:10"
+  },
   {
    "key": "rss-freebie:b933135dc9da",
    "title": "Freebie Radar：GLM Coding Plan 七天体验卡，佬友们自取",
@@ -103,170 +263,6 @@
    ],
    "source": "Hacker News",
    "posted_at": "12-15 11:33",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "gh:A7s-AI/a7s-builder",
-   "title": "GitHub 仓库 A7s-AI/a7s-builder",
-   "what": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/A7s-AI/a7s-builder"
-   ],
-   "source": "GitHub search agent（最近 3 天）",
-   "posted_at": "12-14 23:33",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "gh:walidboulanouar/freefall",
-   "title": "GitHub 仓库 walidboulanouar/freefall",
-   "what": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/walidboulanouar/freefall"
-   ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-15 08:03",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132680275561984108",
-   "title": "X @yedabinbinah 的帖子：Google Antigravity 额度提升 3 倍实用方法 简单说就是把 1",
-   "what": "Google Antigravity 额度提升 3 倍实用方法 简单说就是把 1 个 Google AI 订阅，当成 3 个来用，也适用免费订阅 原理： 1. Antigravity 与 Gemini 的 Token额度是分开计算的，Gemini 的额度约为 Antigravity 的 2 倍 2. 把 Gemini 调用到 Antigravity 中继续使用，实现约 3 倍额度 步骤：详见图 1 至图 4 1. Magpie 搜索插件：Gemini MCP Bridge 安装并启动 2. Agent 选择 Antigravity 选择对应的 Gemini 4 模型 3. Antigravit",
-   "free": "简单说就是把 1 个 Google AI 订阅，当成 3 个来用，也适用免费订阅",
-   "links": [
-    "https://x.com/yedabinbinah/status/2132680275561984108"
-   ],
-   "source": "X @yedabinbinah 时间线",
-   "posted_at": "12-15 11:32",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132678362158317731",
-   "title": "X @ShuaiMilo 的帖子：领券入口：https://console.teleai.com.cn/model",
-   "what": "领券入口：https://console.teleai.com.cn/model-service-web/coupon 原帖：https://linux.do/t/topic/3330600",
-   "free": "领券入口：https://console.teleai.com.cn/model-service-web/coupon",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132678362158317731",
-    "https://console.teleai.com.cn/model-service-web/coupon",
-    "https://linux.do/t/topic/3330600"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:25",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132679683414351878",
-   "title": "X @ShuaiMilo 的帖子：https://packet.ai/token-factory-free",
-   "what": "https://packet.ai/token-factory-free",
-   "free": "https://packet.ai/token-factory-free",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132679683414351878",
-    "https://packet.ai/token-factory-free"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:30",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132681054976967064",
-   "title": "X @ShuaiMilo 的帖子：https://help.openai.com/en/articles/2000",
-   "what": "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132681054976967064",
-    "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:36",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132681710290837729",
-   "title": "X @ShuaiMilo 的帖子：我靠！！！🤣🤣 Google AI Pro 永久成品号，我刚上架了一个，199 ",
-   "what": "我靠！！！🤣🤣 Google AI Pro 永久成品号，我刚上架了一个，199 就能拿走 😎 1. 账密直接交付，登录就能用，不用自己绑卡开通 2. Gemini、5TB 存储、Antigravity、Flow 全套权益都在 3. 需要过一下反重力验证，很简单，iOS 加 YouTube 扫码就行 就这一个，先到先得，手慢无！ 链接放评论区了 #GoogleAI #Gemini #Antigravity #AI工具",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132681710290837729"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:38",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132682810330878411",
-   "title": "X @ShuaiMilo 的帖子：https://community.openai.com/t/meet-skyd",
-   "what": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132682810330878411",
-    "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:42",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132682557179523202",
-   "title": "X @ShuaiMilo 的帖子：电脑自己动了！！！🤣🤣 ChatGPT 刚上了个 Skydive，我看完演示人有",
-   "what": "电脑自己动了！！！🤣🤣 ChatGPT 刚上了个 Skydive，我看完演示人有点懵 😀 它能实时盯着你的 Mac 屏幕，你说话或者打字，它直接帮你点、帮你打字、跨软件干活。 1. 速度是原来电脑操控的 17 倍，最快档 26 倍 2. 不是一张张截图，是实时视频流看着屏幕，你话还没说完它已经开始干第一步了 3. 随时能打断，鼠标一动就接管，连按两次 Esc 直接停；发消息、删文件这种动作它会先停下来让你确认 4. 现在只有 Pro 和 Business Premium 能用，Plus 和免费版都没有，Windows 也还没上 额度跟 ChatGPT、Codex 共用一个池子，Pro 100 ",
-   "free": "4. 现在只有 Pro 和 Business Premium 能用，Plus 和免费版都没有，Windows 也还没上",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132682557179523202"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:41",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132685029394481276",
-   "title": "X @ShuaiMilo 的帖子：全拆了！！！🤣🤣 GitHub 上星数最高的 AI 技能项目，居然是个逆向工具：",
-   "what": "全拆了！！！🤣🤣 GitHub 上星数最高的 AI 技能项目，居然是个逆向工具：REA，50 万星、12 万 fork，我刚看完它的案例，人有点麻😊 以前看到别人 App 里有个好功能，只能靠猜它怎么实现的。现在把 REA 接到你的编程 agent 上，直接让它打开那个 App 往里看，看到二进制那一层，再把同款功能给你写出来 1. 它能拆的东西很全：原生二进制、JavaScript 和 Electron 应用、.NET 程序、安卓 App、固件、网站，连运行时和网络记录都能分析。本地跑，不用把东西上传到谁的服务器 2. 案例一个比一个离谱：让 agent 追 Notion 桌面版复制文本的完",
-   "free": "MIT 开源免费，4 月才建的仓，半年干到 50 万星、559 个贡献者，这增速在 GitHub 上没几个对手",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132685029394481276"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:51",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132685889273008222",
-   "title": "X @ShuaiMilo 的帖子：下单链接https://shop.malong.site/products/ch",
-   "what": "下单链接https://shop.malong.site/products/chatgpt-team-trial-5seats",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132685889273008222",
-    "https://shop.malong.site/products/chatgpt-team-trial-5seats"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:55",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "x:2132687766668640739",
-   "title": "X @ShuaiMilo 的帖子：https://developer.amd.com.cn/radeon/toke",
-   "what": "https://developer.amd.com.cn/radeon/tokenfactory https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132687766668640739",
-    "https://developer.amd.com.cn/radeon/tokenfactory",
-    "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 12:02",
    "card_required": false,
    "found_at": "2026-12-15 12:10"
   }

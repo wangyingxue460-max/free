@@ -1,7 +1,220 @@
 {
- "generated_at": "2026-12-15 19:10:02",
- "last_run": "2026-12-15 19:10",
+ "generated_at": "2026-12-15 20:10:01",
+ "last_run": "2026-12-15 20:10",
  "items": [
+  {
+   "key": "aihot:387e6286f217",
+   "title": "AIHOT：开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+   "what": "软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+    "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-15 20:06",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903441",
+   "title": "Hacker News：Human-Voice – Zero-dependency ESLint and unit tests for AI w",
+   "what": "Human-Voice – Zero-dependency ESLint and unit tests for AI writing and PPTs",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/xzciqee081023/human-voice-skill"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:14",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903448",
+   "title": "Hacker News：Ask HN: If DeepSeek released a model that's better than Clau",
+   "what": "Ask HN: If DeepSeek released a model that's better than Claude would you swap?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://news.ycombinator.com/item?id=50903448"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:15",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903498",
+   "title": "Hacker News：The centaur phase is over. The AI labs have set Talos in mot",
+   "what": "The centaur phase is over. The AI labs have set Talos in motion",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:23",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903714",
+   "title": "Hacker News：Meaning in the Age of AI",
+   "what": "Meaning in the Age of AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://tkgally.github.io/ai-semantics/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:57",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903757",
+   "title": "Hacker News：clef-2",
+   "what": "clef-2",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://developers.cloudflare.com/workers-ai/models/clef-2/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 20:03",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903768",
+   "title": "Hacker News：Show HN: I scanned 3k Show HN launches (2024-2026) as AI – 6",
+   "what": "Show HN: I scanned 3k Show HN launches (2024-2026) as AI – 63.6% sites are blank",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://silentgaps.online/research/show-hn-ai-visibility"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 20:04",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903628",
+   "title": "Hacker News：Show HN: CADground – open-source 3D agent harness for real w",
+   "what": "Show HN: CADground – open-source 3D agent harness for real world scans",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/flatlogic/cadground"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:42",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903665",
+   "title": "Hacker News：Show HN: Swfactory – papers, releases and threads on AI codi",
+   "what": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://swfactory.org/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:49",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "hn:50903700",
+   "title": "Hacker News：Show HN: Agent Watch by Verity [video]",
+   "what": "Show HN: Agent Watch by Verity [video]",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.youtube.com/watch?v=C06bkOuUMm8"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:55",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "gh:38Muhammed/free-tools-server",
+   "title": "GitHub 仓库 38Muhammed/free-tools-server",
+   "what": "Free Tools Landing Page. A landing page for free image tools. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/38Muhammed/free-tools-server"
+   ],
+   "source": "GitHub search free AI（最近 3 天）",
+   "posted_at": "12-15 07:43",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "x:2132797350141911314",
+   "title": "X @ShuaiMilo 的帖子：下单链接🔗https://shop.malong.site/products/c",
+   "what": "下单链接🔗https://shop.malong.site/products/chatgpt-48team-ready",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132797350141911314",
+    "https://shop.malong.site/products/chatgpt-48team-ready"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 19:18",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "x:2132797250866995210",
+   "title": "X @ShuaiMilo 的帖子：价格差两百！！！🤣🤣 ChatGPT 48Team 成品号，外边都卖 699、7",
+   "what": "价格差两百！！！🤣🤣 ChatGPT 48Team 成品号，外边都卖 699、799，我这边 499 😎 48 个月的 Team 成品号，整号交付，登录就能用，不用自己折腾开通 1. 外边同款 699 起，贵的卖到 799，我这 499 直接拿 2. 48 个月时长，一个号用四年 3. 就上架 5 个，手动发货，卖完下架 链接放评论区了，手慢无",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132797250866995210"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 19:17",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "x:2132808514632319245",
+   "title": "X @hodu382759 的帖子：Muse 额度地板价杀回来了！0.16 元一次，5.8 元直接拉满 🔥🤯 通道彻",
+   "what": "Muse 额度地板价杀回来了！0.16 元一次，5.8 元直接拉满 🔥🤯 通道彻底跑顺，成本直接打穿 不用再去外面给二道贩子交智商税 更不用自己折腾脚本和邮箱池硬扛风控 自家 16 万单源头老店直接放货 三个入口按需随便挑： 1. 5.8 元一步拉满（最省心） http://wzyp.cn/item/m4ali8 2. 0.16 元一次（单次地板价） http://wzyp.cn/item/9crz1n 3. 0.18 元一次（单次备用通道） http://wzyp.cn/item/prtckm 全自动秒发，拍完稳稳到账 算下来连半杯奶茶钱都不到 售后全程找我本人兜底 风控和行情天天都在变，趁",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132808514632319245",
+    "http://wzyp.cn/item/m4ali8",
+    "http://wzyp.cn/item/9crz1n",
+    "http://wzyp.cn/item/prtckm"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-15 20:02",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "x:2132807300444520936",
+   "title": "X @zhuyiheng36033 的帖子：Skydive是真牛逼！ 我从未如此真切的觉得AGI时代是真的来了！！ Open",
+   "what": "Skydive是真牛逼！ 我从未如此真切的觉得AGI时代是真的来了！！ OpenAI去年专门收购了做Mac工具Sky的公司Software Applications 专门让前苹果员工带队重写底层，直接造出了这个怪物 注意！！这不是以前那种截一张图卡半天的玩具 直接讲一句话 它就可以替你切软件、改表格、剪视频，连工程师都说它比键盘鼠标更快！！ 以前总觉得AGI还活在发布会PPT里 现在就这样伴随Skydive悄悄来到我们身边了！！",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132807300444520936"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 19:57",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
+  {
+   "key": "x:2132801733290336635",
+   "title": "X @zhuyiheng36033 的帖子：普通大学生写代码做课设和找实习： 对着报错百度查一晚上 + 省生活费买每月20刀",
+   "what": "普通大学生写代码做课设和找实习： 对着报错百度查一晚上 + 省生活费买每月20刀AI编程会员 + 去小厂打杂一天拿100块 + GitHub主页空空如也 + 简历全是烂大街增删改查项目 + 秋招面试处处碰壁 X 上的大学生写代码做项目： VS Code免费装开源Agent插件Cline自主改代码修Bug + 接入Ollama或免费API零订阅费 + 暑假申谷歌GSoC在宿舍远程拿900到3600美元 + 顺手攒满顶级开源项目背书 + 全程0元工具把效率拉满 + 大学没毕业就赚美元拿大厂直通卡",
+   "free": "VS Code免费装开源Agent插件Cline自主改代码修Bug + 接入Ollama或免费API零订阅费 + 暑假申谷歌GSoC在宿舍远程拿900到3600美元 + 顺手攒满顶级开源项目背书 + 全程0元工具把效率拉满 + 大学没毕业就",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132801733290336635"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 19:35",
+   "card_required": false,
+   "found_at": "2026-12-15 20:10"
+  },
   {
    "key": "rss-freebie:1c3e8026db4e",
    "title": "Freebie Radar：我不允许没人拥有Muse，免费注册",
@@ -53,217 +266,6 @@
    "posted_at": "12-15 18:40",
    "card_required": false,
    "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "hn:50903335",
-   "title": "Hacker News：Show HN: Cubicle – See all your AI chats and coding agents a",
-   "what": "Show HN: Cubicle – See all your AI chats and coding agents as one office",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://github.com/ShakedBraimok/cubicle"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 18:55",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "hn:50903370",
-   "title": "Hacker News：Show HN: Postmote – Email inboxes that AI agents create and ",
-   "what": "Show HN: Postmote – Email inboxes that AI agents create and read on their own",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://postmote.com/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 19:03",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "hn:50903162",
-   "title": "Hacker News：OpenAI's Skydive reverse-engineers itself to create a free, ",
-   "what": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival",
-   "free": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival",
-   "links": [
-    "https://www.neowin.net/news/openais-skydive-reverse-engineers-itself-to-create-a-free-open-source-alternative/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 18:26",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "gh:unreadcode/refbin",
-   "title": "GitHub 仓库 unreadcode/refbin",
-   "what": "Free, open-source native macOS reference library for designers — an Eagle alternative in pure Swift. Browse folders in place, OCR & color search, background removal, built-in MCP server for AI assistants.",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/unreadcode/refbin"
-   ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-14 23:06",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "gh:MM-Speech/AudioGram",
-   "title": "GitHub 仓库 MM-Speech/AudioGram",
-   "what": "Official evaluation code and task interfaces for AudioGram: Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/MM-Speech/AudioGram"
-   ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-14 19:55",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "x:2132790510624608338",
-   "title": "X @ShuaiMilo 的帖子：真香！！！🤣🤣 反重力额度老是莫名蒸发，我刚装了个状态栏插件，现在烧到哪一步一眼",
-   "what": "真香！！！🤣🤣 反重力额度老是莫名蒸发，我刚装了个状态栏插件，现在烧到哪一步一眼看清 😍 1. agy-powerline 把 Gemini 三个池子和 Claude 的 5 小时、7 天额度全摆在状态栏，还带节奏标记，提前告诉你按这个速度几点烧完 2. 它自带 6 个 Skill，插件装完跑一句 setup 就自动配好，零依赖、24 套主题随便换 3. 上下文占用、token、成本、Git 分支也都在一行里，不用再反复敲 usage 猜额度 额度焦虑的直接抄作业，装完再蹬反重力心里有底多了！ 链接放评论区了 #Antigravity #反重力 #AI工具 #开源",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132790510624608338"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 18:50",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "x:2132780537177882917",
-   "title": "X @hodu382759 的帖子：我在做梦吗😱😱😱卧槽，拳打astra6.3脚踢fable5.2的DeepSeek",
-   "what": "我在做梦吗😱😱😱卧槽，拳打astra6.3脚踢fable5.2的DeepSeek V4.1（1214）大人吗？居然是免费的😱😱😱😱😱😱",
-   "free": "我在做梦吗😱😱😱卧槽，拳打astra6.3脚踢fable5.2的DeepSeek V4.1（1214）大人吗？居然是免费的😱😱😱😱😱😱",
-   "links": [
-    "https://x.com/hodu382759/status/2132780537177882917"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 18:11",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "x:2132783392513040597",
-   "title": "X @hodu382759 的帖子：炸了！！！muse用内置浏览器上传图片，终于他妈的不用手动点允许了！🔥 尤其是用",
-   "what": "炸了！！！muse用内置浏览器上传图片，终于他妈的不用手动点允许了！🔥 尤其是用内置浏览器传个图、访问个新域名 走两步就弹个外联审批，你不点它就干等 睡前给它安排好任务，第二天一早醒来一看 头条文章配图还在等我确定生成😡 现在终于有佬看不下去了，直接开源了 Muse Guardian 直接给 Muse 配齐了一整套运维全家桶 全自动审批 沙盒访问新域名、内置浏览器传图弹的审批卡片直接自动放行，彻底解放双手 全套支持按需安装，用不上的模块直接跳过😋 以后终于能放心睡前派活、第二天起来直接验收了 项目地址： http://github.com/bytehola/muse-guardian",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/hodu382759/status/2132783392513040597",
-    "http://github.com/bytehola/muse-guardian"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 18:22",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "aihot:b04a054ece32",
-   "title": "AIHOT：Anthropic 经济指数 2026 年 12 月数据发布：Claude 使用向更广任务扩散",
-   "what": "Anthropic 发布 Anthropic Economic Index 2026 年 12 月数据，覆盖至 2026 年 10 月，并宣布此后每月发布约 45 天前的月度数据，数据集可在 Hugging Face 下载。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://aihot.news/items/ltgqsp0wdbym7xv16crdk44ml",
-    "https://www.anthropic.com/research/economic-index-data-release-december-2026"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-15 18:07",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "aihot:f1732bc80931",
-   "title": "AIHOT：Anthropic Economic Index 报告：AI 高暴露行业生产率增长加速但失业与薪资未见变化",
-   "what": "Anthropic 发布新一期 Economic Index 报告，追踪 AI 对美国劳动力市场的经济影响。自 2025 年以来，AI 暴露程度最高的四分之一行业年度劳动生产率增速比其他行业高出 6 个百分点，ChatGPT 发布以来高暴露行业每小时产出增长超 20%，低暴露行业仅 3%，报告同时提示 AI 可能并非唯一原因。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://aihot.news/items/vsidesorf9n9q35humm5ocpns",
-    "https://www.anthropic.com/research/economic-index-december-2026-report"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-15 18:07",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "hn:50902624",
-   "title": "Hacker News：AI systems tasked with cyber-attacks can be distracted with ",
-   "what": "AI systems tasked with cyber-attacks can be distracted with video games",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 17:10",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "hn:50902731",
-   "title": "Hacker News：Will We All Go Together When We Go?",
-   "what": "Will We All Go Together When We Go?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 17:23",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "hn:50902738",
-   "title": "Hacker News：Show HN: CLI pomodoro timer for agents to set your focus",
-   "what": "Show HN: CLI pomodoro timer for agents to set your focus",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://github.com/kingo55/kettyl"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 17:24",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "hn:50902741",
-   "title": "Hacker News：Anthropic Has 43,000 Agents for 5,300 Employees",
-   "what": "Anthropic Has 43,000 Agents for 5,300 Employees",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://cellcog.ai/blog/anthropic-agent-teams-scaling/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 17:25",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "hn:50902851",
-   "title": "Hacker News：AI never wants us to stop",
-   "what": "AI never wants us to stop",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://thefuturehunter.substack.com/p/horror-never-stops-ai"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 17:42",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "hn:50903002",
-   "title": "Hacker News：Service Level Tests: How to steer an agent to better outcome",
-   "what": "Service Level Tests: How to steer an agent to better outcomes",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://blog.sivak.eu/en/20261215-slt-ai-harness"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 18:02",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
   }
  ]
 }

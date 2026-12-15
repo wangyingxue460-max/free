@@ -1,274 +1,273 @@
 {
- "generated_at": "2026-12-15 15:10:02",
- "last_run": "2026-12-15 15:10",
+ "generated_at": "2026-12-15 16:10:01",
+ "last_run": "2026-12-15 16:10",
  "items": [
   {
-   "key": "hn:50901528",
-   "title": "Hacker News：How difficult is it to make AI video gen more realistic for ",
-   "what": "How difficult is it to make AI video gen more realistic for frontier models?",
+   "key": "aihot:5cef10b7097f",
+   "title": "AIHOT：Anthropic 发布智能体团队规模化研究报告",
+   "what": "Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://news.ycombinator.com/item?id=50901528"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 14:13",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "hn:50901583",
-   "title": "Hacker News：Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of ",
-   "what": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 14:22",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "hn:50901636",
-   "title": "Hacker News：Nvidia halts China shipments of AI chips that comply with US",
-   "what": "Nvidia halts China shipments of AI chips that comply with US export rules",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 14:32",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "hn:50901637",
-   "title": "Hacker News：Minutes Transcript: Anthropic CEO Dario Amodei on the Promis",
-   "what": "Minutes Transcript: Anthropic CEO Dario Amodei on the Promises and Perils of AI",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 14:33",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "hn:50901733",
-   "title": "Hacker News：Freefall – Open-source alternative to OpenAI Skydive",
-   "what": "Freefall – Open-source alternative to OpenAI Skydive",
-   "free": "Freefall – Open-source alternative to OpenAI Skydive",
-   "links": [
-    "https://github.com/walidboulanouar/freefall"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 14:51",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132723365417025587",
-   "title": "X @ShuaiMilo 的帖子：跑付黑话大全 #跑付 #AI黑话 #Gemini #Claude #ChatGP",
-   "what": "跑付黑话大全 #跑付 #AI黑话 #Gemini #Claude #ChatGPT #Antigravity #号商 #蒸馏 #AI订阅 #薅羊毛",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132723365417025587"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 14:24",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132725944859418944",
-   "title": "X @ShuaiMilo 的帖子：https://blog.google/innovation-and-ai/mo",
-   "what": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132725944859418944",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 14:34",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132727580520517822",
-   "title": "X @ShuaiMilo 的帖子：https://developers.openai.com/codex/pric",
-   "what": "https://developers.openai.com/codex/pricing",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132727580520517822",
-    "https://developers.openai.com/codex/pricing"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 14:40",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132728773552562612",
-   "title": "X @ShuaiMilo 的帖子：官方技能仓：https://github.com/anthropics/skil",
-   "what": "官方技能仓：https://github.com/anthropics/skills",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132728773552562612",
-    "https://github.com/anthropics/skills"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 14:45",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132728410816573598",
-   "title": "X @ShuaiMilo 的帖子：免费党狂喜！！！🤣🤣 Anthropic 官方把自家技能仓直接公开了，208.1",
-   "what": "免费党狂喜！！！🤣🤣 Anthropic 官方把自家技能仓直接公开了，208.1k stars，不要钱就能往 Claude Code 里装 😇 1. 做 Word、PDF、PPT、Excel 的那套文档技能就在里面，一共约 19 个现成技能，设计、开发、企业沟通、文档四类全齐 2. 装法就两行：先 /plugin marketplace add anthropics/skills，再装 document-skills 或 example-skills，不用自己到处找第三方包 3. 想自己写技能也有官方模板，文件头只要 name 和 description 两个字段，照着填就能让 Claude ",
-   "free": "免费党狂喜",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132728410816573598"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 14:44",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132730857823883465",
-   "title": "X @ShuaiMilo 的帖子：https://scaledown.ai/pricing",
-   "what": "https://scaledown.ai/pricing",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132730857823883465",
-    "https://scaledown.ai/pricing"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 14:53",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132730370835792188",
-   "title": "X @ShuaiMilo 的帖子：额度管够！！！🤣🤣 我刚领完，ScaleDown 整个 12 月五个模型全免费，",
-   "what": "额度管够！！！🤣🤣 我刚领完，ScaleDown 整个 12 月五个模型全免费，价格表上原价直接划掉变 $0.00😍 1. 提取、总结、分类、压缩、工具调用五个专用模型，官方横幅写着 Unlimited Free Usage for December，12 月不限量用 2. 原价文本输入 $0.05 一百万 token、图片输入 $0.15，现在全是 $0.00，输出本来就免费 3. 注册建个 key 就能调，1M 上下文，不用绑卡，还有 5000 万免费 token 打底 免费到 12 月底，批量抽字段、压上下文、做分类的活这个月全塞给它 链接放评论区了，赶紧冲",
-   "free": "我刚领完，ScaleDown 整个 12 月五个模型全免费，价格表上原价直接划掉变 $0.00😍",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132730370835792188"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 14:51",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132733002291810704",
-   "title": "X @ShuaiMilo 的帖子：https://github.com/musistudio/claude-cod",
-   "what": "https://github.com/musistudio/claude-code-router",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132733002291810704",
-    "https://github.com/musistudio/claude-code-router"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 15:02",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132732617162461430",
-   "title": "X @ShuaiMilo 的帖子：省钱省到家！！！🤣🤣 38.6k stars 的 Claude Code Rou",
-   "what": "省钱省到家！！！🤣🤣 38.6k stars 的 Claude Code Router，我把便宜活全分给便宜模型了，账单肉眼可见往下掉 🙂 1. 它在本地开个网关，Claude Code 的请求想发给谁发给谁：DeepSeek、Gemini、OpenRouter、Kimi、智谱都行，主会话用强模型，子任务和后台活甩给便宜模型 2. 按现在价格算，Sonnet 每百万 token 输入 $2、输出 $10，DeepSeek Flash 非高峰只要 $0.15 和 $0.60，便宜十几倍，省的就是这块 3. 工具本身免费开源，桌面版 Windows、Mac、Linux 都有；命令行一条 npm i",
-   "free": "2. 按现在价格算，Sonnet 每百万 token 输入 $2、输出 $10，DeepSeek Flash 非高峰只要 $0.15 和 $0.60，便宜十几倍，省的就是这块",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132732617162461430"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 15:00",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132734647847248189",
-   "title": "X @ShuaiMilo 的帖子：钱包保住了！！！🤣🤣 我刚发现 Gemini 读大文件能只读我指定的那几页，账单",
-   "what": "钱包保住了！！！🤣🤣 我刚发现 Gemini 读大文件能只读我指定的那几页，账单也只算那几页 😊 以前问一份 200 页报告里的一张图，整份文件都要喂进去烧 token，现在不用了： 1. PDF、Word、PPT 指定起止页，Excel 指定工作表和单元格范围，视频音频指定时间段，读哪段算哪段的钱 2. 我算了笔账：200 页整读中清约 11.2 万 token，只切要看的 3 页低清约 840 token，差了 100 多倍 3. Word、Excel、PPT 现在能直接扔进去，不用先转格式；单文件上限 50MB、PDF 最多 1,000 页 我已经把手头几个大报告都改成切片读了，月底账单",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132734647847248189"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 15:08",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132731657706668474",
-   "title": "X @hodu382759 的帖子：muse 额度 https://wzyp.cn/item/prtckm 0.16",
-   "what": "muse 额度 https://wzyp.cn/item/prtckm 0.16一次已恢复",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/hodu382759/status/2132731657706668474",
-    "https://wzyp.cn/item/prtckm"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 14:57",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "x:2132731996581617765",
-   "title": "X @zhuyiheng36033 的帖子：想做个 3D 打印小物件或产品模型，一打开专业建模软件满屏按钮直接劝退？ 最近在",
-   "what": "想做个 3D 打印小物件或产品模型，一打开专业建模软件满屏按钮直接劝退？ 最近在 GitHub 刚出就狂揽 1 万多星的开源 3D 建模技能 Forma，整个工具才 1 兆出头，破笔记本不带显卡都能丝滑跑🔥 1️⃣ 打字就能出 3D 模型和效果图：不用学任何画图软件，直接告诉 AI 你要做什么零件、收纳盒或摆件，几秒钟就给你生成带光影的高清渲染图和尺寸图纸 2️⃣ 直接导出能 3D 打印的成品文件：自带厚度和结构体检，提前帮你把打印容易断、壁太薄的坑全排掉，导出来丢进打印机就能直接打 3️⃣ 超轻量不吃电脑配置：安装包比一张照片还小，连浏览器都能直接跑，老电脑也能一秒出图不卡顿 去闲鱼接 3D",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132731996581617765",
-    "https://github.com/wrong-nebula/forma"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 14:58",
-   "card_required": false,
-   "found_at": "2026-12-15 15:10"
-  },
-  {
-   "key": "aihot:b1cd77de9f72",
-   "title": "AIHOT：Transluce 调查十二款 AI 陪伴应用的独立测试障碍并呼吁建立安全港",
-   "what": "Transluce 发布对 AI 陪伴系统独立评测障碍的调查，覆盖十二款日活合计超十亿的消费级聊天应用。调查发现全部十二款应用都存在限制严格独立测试的技术与法律壁垒，部分主流陪伴应用月服务数千万用户却无开发者 API，消费者版行为常与 API 版不同。作者建议建立法律安全港和技术安全港，如豁免善意评估者的服务条款约束、提供可信访问计划等。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://aihot.news/items/ik5xiqd5vy71nq5xl9gzul3c0",
-    "https://transluce.org/barriers"
+    "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+    "https://www.anthropic.com/institute/scaling-agents"
    ],
    "source": "AIHOT",
-   "posted_at": "12-15 13:44",
+   "posted_at": "12-15 15:46",
    "card_required": false,
-   "found_at": "2026-12-15 14:10"
+   "found_at": "2026-12-15 16:10"
   },
   {
-   "key": "hn:50901329",
-   "title": "Hacker News：The Mythosical creature that is breaking the Internet",
-   "what": "The Mythosical creature that is breaking the Internet",
+   "key": "aihot:3de601066435",
+   "title": "AIHOT：OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+   "what": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://workflows-of-ai.com/blog/the-mythosical-creature-that-is-breaking-the-internet"
+    "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+    "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 13:33",
+   "source": "AIHOT",
+   "posted_at": "12-15 15:52",
    "card_required": false,
-   "found_at": "2026-12-15 14:10"
+   "found_at": "2026-12-15 16:10"
   },
   {
-   "key": "hn:50901389",
-   "title": "Hacker News：Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn a",
-   "what": "Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
+   "key": "rss-freebie:8517be1166ff",
+   "title": "Freebie Radar：30-40亿词元随机手搓Muse账户送了",
+   "what": "AI 额度 · 白嫖福利 · 79 分 30-40亿词元随机手搓Muse账户送了 💡 赠送30-40亿词元 Muse 账户 https://t.me/s/nodeseekc/1079403",
+   "free": "30-40亿词元随机手搓Muse账户送了 AI 额度 · 白嫖福利 · 79 分 30-40亿词元随机手搓Muse账户送了 💡 赠送30-40亿词元 Muse 账户 https://t.me/s/nodeseekc/1079403",
+   "links": [
+    "https://t.me/s/nodeseekc/1079403"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-15 16:01",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902050",
+   "title": "Hacker News：What's up with copper, and why is it down?",
+   "what": "What's up with copper, and why is it down?",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://github.com/BlackBadHope/causal-damper"
+    "https://thedailybrief.zerodha.com/p/copper-ai-us-tariffs-prices-falling-mgnrega-rural-employment"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 13:46",
+   "posted_at": "12-15 15:42",
    "card_required": false,
-   "found_at": "2026-12-15 14:10"
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902076",
+   "title": "Hacker News：Thoughts on the viability of encrypted security scanning for",
+   "what": "Thoughts on the viability of encrypted security scanning for AI agents?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://beta.skytalelabs.com/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 15:45",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902118",
+   "title": "Hacker News：2026 16-AI Virtual Card Billing Matrix and Offline Stripe De",
+   "what": "2026 16-AI Virtual Card Billing Matrix and Offline Stripe Decline CLI (MIT)",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/subrail-ai/ai-subscription-card-matrix"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 15:54",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902137",
+   "title": "Hacker News：Show HN: Browser-local bulk product photo resizer (700 image",
+   "what": "Show HN: Browser-local bulk product photo resizer (700 images, zero upload)",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://zenvasko.ai/tools/product-photos/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 15:58",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902141",
+   "title": "Hacker News：I built an MCP server for mitmproxy to let AI agents inspect",
+   "what": "I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/lups2000/mitmproxy-MCP"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 15:59",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902159",
+   "title": "Hacker News：DPT-3 Verity: A PDF parser that tells you which words it's u",
+   "what": "DPT-3 Verity: A PDF parser that tells you which words it's unsure about",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://landing.ai/news/verity-generally-available"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 16:02",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902195",
+   "title": "Hacker News：Welcome to Interstate 2.0: Driverless Trucking – Kodiak AI",
+   "what": "Welcome to Interstate 2.0: Driverless Trucking – Kodiak AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://kodiak.ai/news/interstate-2-0-driverless-trucking"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 16:08",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50901979",
+   "title": "Hacker News：Show HN: Exopack – Make Claude Code Match the Figma Design",
+   "what": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://exopack.dev"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 15:30",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "hn:50902111",
+   "title": "Hacker News：Korea launches free AI agents nationwide",
+   "what": "Korea launches free AI agents nationwide",
+   "free": "Korea launches free AI agents nationwide",
+   "links": [
+    "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 15:52",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132735082708550109",
+   "title": "X @ShuaiMilo 的帖子：https://blog.google/innovation-and-ai/te",
+   "what": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132735082708550109",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 15:10",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132738279950958683",
+   "title": "X @ShuaiMilo 的帖子：https://github.com/openai/plugins",
+   "what": "https://github.com/openai/plugins",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132738279950958683",
+    "https://github.com/openai/plugins"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 15:23",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132737935263100977",
+   "title": "X @ShuaiMilo 的帖子：薅到手软！！！🤣🤣 我刚翻完 OpenAI 自己放出来的插件仓，Codex 的好",
+   "what": "薅到手软！！！🤣🤣 我刚翻完 OpenAI 自己放出来的插件仓，Codex 的好用插件全摆在那，免费看、免费照着抄 😎 8802 星的官方仓，里面全是现成的： 1. Figma、Notion 两个大插件直接能用，设计稿转代码、会议纪要沉淀，一套流程都给你搭好了 2. 做 App 的有 build-ios-apps 和 build-macos-apps，SwiftUI 实现、重构、调试全包；做网站的有 build-web-apps，部署、支付、数据库一条龙 3. 每个插件结构都摊开给你看，skills、MCP 配置、命令、hooks 怎么拼一目了然，我照着它给自己搭插件，省了从零摸索的功夫 以前",
+   "free": "我刚翻完 OpenAI 自己放出来的插件仓，Codex 的好用插件全摆在那，免费看、免费照着抄 😎",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132737935263100977"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 15:22",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132740432929194434",
+   "title": "X @ShuaiMilo 的帖子：https://runware.ai/startup-program",
+   "what": "https://runware.ai/startup-program",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132740432929194434",
+    "https://runware.ai/startup-program"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 15:31",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132741341373428014",
+   "title": "X @ShuaiMilo 的帖子：零成本上车！！！🤣🤣 我刚看完 Fish Audio 新放出来的 Realtim",
+   "what": "零成本上车！！！🤣🤣 我刚看完 Fish Audio 新放出来的 Realtime1-Mini，实时语音 agent 的核心权重直接免费下了 🤩 以前这种能打电话、能插话打断的语音模型都攥在各家 API 里，现在权重摆出来了： 1. 总参数 35B、每 token 只激活 3B，262K 上下文，配套的轮次判断每 320 毫秒扫一次，10 种语言都能判断该不该接话 2. 它家线上版在 Speech-to-Speech 榜上跑到 84.9 分，23 个系统排第 5，Big Bench Audio 99.7、τ-Voice 80.7，都是对比旗舰里的第一 3. 权重免费下载，年营收 50 万美元以",
+   "free": "我刚看完 Fish Audio 新放出来的 Realtime1-Mini，实时语音 agent 的核心权重直接免费下了 🤩",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132741341373428014"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 15:35",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132743060538712463",
+   "title": "X @hodu382759 的帖子：卧槽！消费级显卡也能本地跑 DeepSeek V4.1 Flash 1214 了",
+   "what": "卧槽！消费级显卡也能本地跑 DeepSeek V4.1 Flash 1214 了，还是彻底无审查版 🔥🤯 以前拉这种大块头 没几张专业卡连门都摸不到 AtomicChat 刚放的 GGUF 量化版直接换了打法 显存不够就拿内存和固态顶 硬件门槛直接打成这样： 1. 12GB 显存 2. 64GB 内存 3. 专家模块 + 110GB Engram 表塞进 SSD 实测数据也很顶 拒答率直接从 100% 干归零 原版约 90% 的智商照样保住 不用咬牙买天价卡 也不用天天交云端 API 税 普通高配家用机直接关门跑一套完全听话的 DeepSeek 动手前记得先给 SSD 腾够地方 出字快不快全看",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132743060538712463",
+    "http://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-15 15:42",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132738630221517109",
+   "title": "X @zhuyiheng36033 的帖子：想给自己的个人主页、作品集或者 AI 小工具配个高级域名的兄弟们看过来！！ 老牌",
+   "what": "想给自己的个人主页、作品集或者 AI 小工具配个高级域名的兄弟们看过来！！ 老牌神仙网站 Porkbun 的最新优惠码，最装逼的 .dev 专属后缀 用完码第一年只要 7.75 美元，算下来五十多块钱就能拿下!! 最香的是别人家动不动还要另收的域名隐私保护，它家直接永久免费送，不用担心买了域名天天接骚扰电话和垃圾邮件，每个号还能一次买满 3 个!! 拿来搭个人博客、接单展示页或者挂出海小项目，逼格直接拉满!! 支持卡、PayPal 和 Apple Pay 结账，省钱又省心❗❗❗https://porkbun.com/ 优惠码👇",
+   "free": "最香的是别人家动不动还要另收的域名隐私保护，它家直接永久免费送，不用担心买了域名天天接骚扰电话和垃圾邮件，每个号还能一次买满 3 个",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132738630221517109",
+    "https://porkbun.com/"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 15:24",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
+  },
+  {
+   "key": "x:2132743623385178568",
+   "title": "X @zhuyiheng36033 的帖子：看了这个老哥的文章我很受启发！ 如果把整篇文章浓缩成三句话 就是： 1.大胆地给",
+   "what": "看了这个老哥的文章我很受启发！ 如果把整篇文章浓缩成三句话 就是： 1.大胆地给 AI 布置完整任务 2.赋予 AI 自己验证工作成果的能力 3.每次需要人工干预时，都思考如何让下一次不再需要干预 我根据这个文章总结出了一套提示词，你可以直接发给你的AI，让你的AI效率大大提高 “请以项目负责人的身份自主完成整个任务，大胆设定目标，追求高质量成果，主动探索更优方案。 自主规划、执行和协调多个 Agent，合理利用并行任务、独立环境及后台运行。涉及主观设计时，提供可交互的原型供我选择。 建立自我验证闭环，实际运行产品，模拟真实用户，测试边界情况，验证关键逻辑，并通过独立 Agent 交叉审查。发",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132743623385178568"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 15:44",
+   "card_required": false,
+   "found_at": "2026-12-15 16:10"
   }
  ]
 }

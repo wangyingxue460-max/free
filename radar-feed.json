@@ -1,7 +1,164 @@
 {
- "generated_at": "2026-12-15 18:10:02",
- "last_run": "2026-12-15 18:10",
+ "generated_at": "2026-12-15 19:10:02",
+ "last_run": "2026-12-15 19:10",
  "items": [
+  {
+   "key": "rss-freebie:1c3e8026db4e",
+   "title": "Freebie Radar：我不允许没人拥有Muse，免费注册",
+   "what": "软件授权 · 白嫖福利 · 免费 · 71 分 我不允许没人拥有Muse，免费注册 💡 Muse免费注册可领福利 https://t.me/s/nodeseekc/1080084",
+   "free": "我不允许没人拥有Muse，免费注册 软件授权 · 白嫖福利 · 免费 · 71 分 我不允许没人拥有Muse，免费注册 💡 Muse免费注册可领福利 https://t.me/s/nodeseekc/1080084",
+   "links": [
+    "https://t.me/s/nodeseekc/1080084"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-15 19:04",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "hn:50903075",
+   "title": "Hacker News：Ipse: Life as local Markdown files, for any AI via MCP",
+   "what": "Ipse: Life as local Markdown files, for any AI via MCP",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/Loren844/ipse"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 18:13",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "hn:50903181",
+   "title": "Hacker News：Sakana Code and Fugu Max v2",
+   "what": "Sakana Code and Fugu Max v2",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://sakana.ai/sakana-code-release/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 18:30",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "hn:50903238",
+   "title": "Hacker News：Ask HN: How to interview a new Software Developer candidate ",
+   "what": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://news.ycombinator.com/item?id=50903238"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 18:40",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "hn:50903335",
+   "title": "Hacker News：Show HN: Cubicle – See all your AI chats and coding agents a",
+   "what": "Show HN: Cubicle – See all your AI chats and coding agents as one office",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/ShakedBraimok/cubicle"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 18:55",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "hn:50903370",
+   "title": "Hacker News：Show HN: Postmote – Email inboxes that AI agents create and ",
+   "what": "Show HN: Postmote – Email inboxes that AI agents create and read on their own",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://postmote.com/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 19:03",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "hn:50903162",
+   "title": "Hacker News：OpenAI's Skydive reverse-engineers itself to create a free, ",
+   "what": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival",
+   "free": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival",
+   "links": [
+    "https://www.neowin.net/news/openais-skydive-reverse-engineers-itself-to-create-a-free-open-source-alternative/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 18:26",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "gh:unreadcode/refbin",
+   "title": "GitHub 仓库 unreadcode/refbin",
+   "what": "Free, open-source native macOS reference library for designers — an Eagle alternative in pure Swift. Browse folders in place, OCR & color search, background removal, built-in MCP server for AI assistants.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/unreadcode/refbin"
+   ],
+   "source": "GitHub search free AI（最近 3 天）",
+   "posted_at": "12-14 23:06",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "gh:MM-Speech/AudioGram",
+   "title": "GitHub 仓库 MM-Speech/AudioGram",
+   "what": "Official evaluation code and task interfaces for AudioGram: Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/MM-Speech/AudioGram"
+   ],
+   "source": "GitHub search LLM（最近 3 天）",
+   "posted_at": "12-14 19:55",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "x:2132790510624608338",
+   "title": "X @ShuaiMilo 的帖子：真香！！！🤣🤣 反重力额度老是莫名蒸发，我刚装了个状态栏插件，现在烧到哪一步一眼",
+   "what": "真香！！！🤣🤣 反重力额度老是莫名蒸发，我刚装了个状态栏插件，现在烧到哪一步一眼看清 😍 1. agy-powerline 把 Gemini 三个池子和 Claude 的 5 小时、7 天额度全摆在状态栏，还带节奏标记，提前告诉你按这个速度几点烧完 2. 它自带 6 个 Skill，插件装完跑一句 setup 就自动配好，零依赖、24 套主题随便换 3. 上下文占用、token、成本、Git 分支也都在一行里，不用再反复敲 usage 猜额度 额度焦虑的直接抄作业，装完再蹬反重力心里有底多了！ 链接放评论区了 #Antigravity #反重力 #AI工具 #开源",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132790510624608338"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 18:50",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "x:2132780537177882917",
+   "title": "X @hodu382759 的帖子：我在做梦吗😱😱😱卧槽，拳打astra6.3脚踢fable5.2的DeepSeek",
+   "what": "我在做梦吗😱😱😱卧槽，拳打astra6.3脚踢fable5.2的DeepSeek V4.1（1214）大人吗？居然是免费的😱😱😱😱😱😱",
+   "free": "我在做梦吗😱😱😱卧槽，拳打astra6.3脚踢fable5.2的DeepSeek V4.1（1214）大人吗？居然是免费的😱😱😱😱😱😱",
+   "links": [
+    "https://x.com/hodu382759/status/2132780537177882917"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-15 18:11",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
+  {
+   "key": "x:2132783392513040597",
+   "title": "X @hodu382759 的帖子：炸了！！！muse用内置浏览器上传图片，终于他妈的不用手动点允许了！🔥 尤其是用",
+   "what": "炸了！！！muse用内置浏览器上传图片，终于他妈的不用手动点允许了！🔥 尤其是用内置浏览器传个图、访问个新域名 走两步就弹个外联审批，你不点它就干等 睡前给它安排好任务，第二天一早醒来一看 头条文章配图还在等我确定生成😡 现在终于有佬看不下去了，直接开源了 Muse Guardian 直接给 Muse 配齐了一整套运维全家桶 全自动审批 沙盒访问新域名、内置浏览器传图弹的审批卡片直接自动放行，彻底解放双手 全套支持按需安装，用不上的模块直接跳过😋 以后终于能放心睡前派活、第二天起来直接验收了 项目地址： http://github.com/bytehola/muse-guardian",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132783392513040597",
+    "http://github.com/bytehola/muse-guardian"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-15 18:22",
+   "card_required": false,
+   "found_at": "2026-12-15 19:10"
+  },
   {
    "key": "aihot:b04a054ece32",
    "title": "AIHOT：Anthropic 经济指数 2026 年 12 月数据发布：Claude 使用向更广任务扩散",
@@ -107,163 +264,6 @@
    "posted_at": "12-15 18:02",
    "card_required": false,
    "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "hn:50903005",
-   "title": "Hacker News：Learn Sales with an AI Assistant",
-   "what": "Learn Sales with an AI Assistant",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://heyoscar.io/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 18:03",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "gh:xiaobao130/BHKJ",
-   "title": "GitHub 仓库 xiaobao130/BHKJ",
-   "what": "Free AI Models Plugin for DSH · Star+Watch unlock · 20次/天免授权体验 · Gemini-4/GPT-6/Claude-Opus/DeepSeek-V4/Kimi-K3 · OpenAI compatible gateway",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/xiaobao130/BHKJ"
-   ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-14 22:18",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "gh:pdf-tura/pdftura-mcp-and-api",
-   "title": "GitHub 仓库 pdf-tura/pdftura-mcp-and-api",
-   "what": "Official documentation, MCP server config, llms.txt catalog, and API guide for PDF Tura — 143 free browser-based PDF & AI tools.",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/pdf-tura/pdftura-mcp-and-api"
-   ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-15 17:48",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "gh:BioVista-ai/faceswap",
-   "title": "GitHub 仓库 BioVista-ai/faceswap",
-   "what": "face swap, face swap on meeting, one click face swap, real time face swap, webcam face swap, face swap ai, face swap deepfake, face changer on meeting, face change, face swap with video referencing tool, ai webcam, webcam face swap",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/BioVista-ai/faceswap"
-   ],
-   "source": "GitHub search AI（最近 3 天）",
-   "posted_at": "12-14 21:59",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "x:2132769507898798306",
-   "title": "X @zhuyiheng36033 的帖子：我真不理解 为什么还有人装插件暴力禁 WebRTC、拿 Windows 硬伪装 ",
-   "what": "我真不理解 为什么还有人装插件暴力禁 WebRTC、拿 Windows 硬伪装 Mac、连 IPv6 双栈偷跑都没查就敢直接登 Claude 按海外高赞技术实测花 10 分钟查清 ASN、关掉 IPv6 分裂并对齐三端环境就能避开 90% 的无妄封号 没人知道吗？🤔 https://x.com/i/article/2132454967533580288",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132769507898798306",
-    "https://x.com/i/article/2132454967533580288"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 17:27",
-   "card_required": false,
-   "found_at": "2026-12-15 18:10"
-  },
-  {
-   "key": "rss-freebie:efcecc8c55e1",
-   "title": "Freebie Radar：ChatGPT Business 0元怎么开",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 64 分 ChatGPT Business 0元怎么开 💡 ChatGPT Business 0元开攻略 https://t.me/s/nodeseekc/1079425",
-   "free": "ChatGPT Business 0元怎么开 AI 额度 · 白嫖福利 · 免费 · 64 分 ChatGPT Business 0元怎么开 💡 ChatGPT Business 0元开攻略 https://t.me/s/nodeseekc",
-   "links": [
-    "https://t.me/s/nodeseekc/1079425"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 16:09",
-   "card_required": false,
-   "found_at": "2026-12-15 17:10"
-  },
-  {
-   "key": "rss-freebie:abf5ef865a80",
-   "title": "Freebie Radar：每日福利贴，免费API模型整理",
-   "what": "AI 额度 · 白嫖福利 · 免费 · 82 分 限时福利明天截止：X6AI免费额度 https://i-w-i.com/welfare/forum-x6ai.htmlFable公益站https://i-w-i.com/welfare/forum-linuxsb-38279.html长期能领的 ：DeepSeekV4Pro免费API https://i-w-i.com/ 💡 提供X6AI免费额度及DeepSeek API https://www.nodeseek.com/post-1131368-1",
-   "free": "每日福利贴，免费API模型整理 AI 额度 · 白嫖福利 · 免费 · 82 分 限时福利明天截止：X6AI免费额度 https://i-w-i.com/welfare/forum-x6ai.htmlFable公益站https://i-w-",
-   "links": [
-    "https://www.nodeseek.com/post-1131368-1"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 16:41",
-   "card_required": false,
-   "found_at": "2026-12-15 17:10"
-  },
-  {
-   "key": "hn:50902222",
-   "title": "Hacker News：Apple Delays Controversial Watch AI Listening Features Indef",
-   "what": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 16:13",
-   "card_required": false,
-   "found_at": "2026-12-15 17:10"
-  },
-  {
-   "key": "hn:50902226",
-   "title": "Hacker News：Cloudflare Signs $8.6B Computing Deal with Top AI Lab",
-   "what": "Cloudflare Signs $8.6B Computing Deal with Top AI Lab",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 16:14",
-   "card_required": false,
-   "found_at": "2026-12-15 17:10"
-  },
-  {
-   "key": "hn:50902234",
-   "title": "Hacker News：Code Proof for Everybody",
-   "what": "Code Proof for Everybody",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://research.meta.ai/blog/code-proof-for-everybody"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 16:15",
-   "card_required": false,
-   "found_at": "2026-12-15 17:10"
-  },
-  {
-   "key": "hn:50902355",
-   "title": "Hacker News：Ask HN: I'm tired of hearing about what AI will do. What hav",
-   "what": "Ask HN: I'm tired of hearing about what AI will do. What have you done with it?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://news.ycombinator.com/item?id=50902355"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 16:34",
-   "card_required": false,
-   "found_at": "2026-12-15 17:10"
-  },
-  {
-   "key": "hn:50902379",
-   "title": "Hacker News：Automated Checking of GPU Megakernels with Task Decompositio",
-   "what": "Automated Checking of GPU Megakernels with Task Decomposition",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://blog.mlc.ai/2026/12/14/automated-checking-of-gpu-megakernels-with-task-decomposition"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 16:36",
-   "card_required": false,
-   "found_at": "2026-12-15 17:10"
   }
  ]
 }

@@ -1,7 +1,208 @@
 {
- "generated_at": "2026-12-15 09:10:02",
- "last_run": "2026-12-15 09:10",
+ "generated_at": "2026-12-15 10:10:01",
+ "last_run": "2026-12-15 10:10",
  "items": [
+  {
+   "key": "aihot:4d947167835a",
+   "title": "AIHOT：Oracle 回应 AI 质疑称 2030 财年前扩张资金已全部落实",
+   "what": "Oracle 在 2027 财年二季度财报中确认，2027 至 2030 财年投资周期资金已全部落实，不含现有债务再融资，并宣布提前建成得州 Abilene 千兆瓦级 AI 数据中心园区。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aihot.news/items/w9ani9p0i9092vf44hfg1ngmg",
+    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-15 09:23",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "aihot:2cc94907944a",
+   "title": "AIHOT：Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+   "what": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
+   "free": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型 Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 Gi",
+   "links": [
+    "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+    "https://sakana.ai/sakana-code-release/"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-15 09:40",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "rss-freebie:42617fea768b",
+   "title": "Freebie Radar：中行2233开卡福利今天可以领了",
+   "what": "科技动态 · 白嫖福利 · 64 分 上个月消费达标的佬可以去领了 3 个帖子 - 3 位参与者 阅读完整话题 💡 消费达标可领中行开卡福利 https://linux.do/t/topic/3363217",
+   "free": "中行2233开卡福利今天可以领了 科技动态 · 白嫖福利 · 64 分 上个月消费达标的佬可以去领了 3 个帖子 - 3 位参与者 阅读完整话题 💡 消费达标可领中行开卡福利 https://linux.do/t/topic/3363217",
+   "links": [
+    "https://linux.do/t/topic/3363217"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-15 10:06",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "hn:50899675",
+   "title": "Hacker News：Connector clearance calculator with centre offset",
+   "what": "Connector clearance calculator with centre offset",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 09:14",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "hn:50899739",
+   "title": "Hacker News：Brazil's Nubank will provide an MCP server for AI agents",
+   "what": "Brazil's Nubank will provide an MCP server for AI agents",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://nu-mcp.nubank.com.br/?lang=en"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 09:24",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "hn:50899768",
+   "title": "Hacker News：Haiku OS Bans AI, Prompting Board Member Resignation [video]",
+   "what": "Haiku OS Bans AI, Prompting Board Member Resignation [video]",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.youtube.com/watch?v=DwnlVmqi6Pw"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 09:27",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "hn:50899904",
+   "title": "Hacker News：The AI that logged in as me",
+   "what": "The AI that logged in as me",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 09:50",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "gh:viante-ai/faceswap",
+   "title": "GitHub 仓库 viante-ai/faceswap",
+   "what": "face swap, face swap on meeting, real time face swap, face changer on meeting, face change, face swap with video referencing tool, ai webcam, webcam face swap",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/viante-ai/faceswap"
+   ],
+   "source": "GitHub search AI（最近 3 天）",
+   "posted_at": "12-14 21:59",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "gh:zeeekh35k/ai-trading-agent",
+   "title": "GitHub 仓库 zeeekh35k/ai-trading-agent",
+   "what": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/zeeekh35k/ai-trading-agent"
+   ],
+   "source": "GitHub search AI（最近 3 天）",
+   "posted_at": "12-13 19:11",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "x:2132646113778000380",
+   "title": "X @ShuaiMilo 的帖子：https://support.claude.com/en/articles/1",
+   "what": "https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132646113778000380",
+    "https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 09:17",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "x:2132648398302126293",
+   "title": "X @ShuaiMilo 的帖子：https://inference.dahl.global/ https://g",
+   "what": "https://inference.dahl.global/ https://github.com/jiji262/awesome-free-ai-tokens",
+   "free": "https://github.com/jiji262/awesome-free-ai-tokens",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132648398302126293",
+    "https://inference.dahl.global/",
+    "https://github.com/jiji262/awesome-free-ai-tokens"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 09:26",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "x:2132647690240704665",
+   "title": "X @ShuaiMilo 的帖子：这波血赚！！！🤣🤣 注册就送 1 亿 token，不用绑卡，我刚领完，API 直",
+   "what": "这波血赚！！！🤣🤣 注册就送 1 亿 token，不用绑卡，我刚领完，API 直接能调 😍 1. Dahl Inference：只要一个用户名就注册完，1 亿 token 直接进账号池，GLM-5.3-Flash、DeepSeek V4 Flash、MiniMax M2.7 都能调，OpenAI 兼容，换个 base_url 就塞进 Cherry Studio 和 OpenCode 2. 两个坑先说清：新 key 初始是 0，要去账号页手动把池子里的 token 分配给 key；免费额度 7 天不发请求会被清掉，领了就用起来，别囤着 3. 顺手把还能白嫖的都过了一遍：Google AI Stu",
+   "free": "注册就送 1 亿 token，不用绑卡，我刚领完，API 直接能调 😍",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132647690240704665"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 09:23",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "x:2132648234418069650",
+   "title": "X @jackluos3lpo 的帖子：提示词:请帮我给你的 VM 开通反向 SSH 隧道，让我能经一台有公网 IP 的",
+   "what": "提示词:请帮我给你的 VM 开通反向 SSH 隧道，让我能经一台有公网 IP 的跳板机 SSH 登录进来。背景：Muse 的 VM 没有公网 IP、没有入站路由。验证可行的路径是反向 SSH：由你主动向跳板机发起 SSH 并请求远程端口转发。 前置准备（先确认，缺哪样就向我开口要） 出站直连权限：请提醒我在 Muse 设置 → Permissions → Direct network protocols 里把 ssh（以及 tcp、udp）从 Deny 改成 Ask 或 Allow。注意 Deny 时拦截层会假装连接成功并回一行提示文字，TCP connect 显示成功是假象，要以 SSH 握",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2132648234418069650"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-15 09:25",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "x:2132648098208104845",
+   "title": "X @jackluos3lpo 的帖子：🤣🤣🤣🤣Muse 破甲又又又被玩出花了？？？ 这次连套娃部署 Hermes 都省",
+   "what": "🤣🤣🤣🤣Muse 破甲又又又被玩出花了？？？ 这次连套娃部署 Hermes 都省了，直接打通反向 SSH，让你本地 Agent 钻进它云电脑里直接改！ 之前发 Pro Max 版，不少人嫌在云电脑里再装一套 Hermes、接 TG Bot 太折腾 L 站大佬刚放出的这套反向隧道方案，直接把门槛砍了一大半，优势非常明显： 1，彻底告别套娃 不用在 Muse 的 VM 里再费劲破甲第二个 Agent，也不用折腾一堆云端依赖，干净得多 2，直接复用你本地的顶级战力 手里本来就有本地无审查模型，或者已经破甲好的 Claude Code / Codex，直接通过隧道连进去改 system_prompt.",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2132648098208104845"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-15 09:25",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
+  {
+   "key": "x:2132655855447519274",
+   "title": "X @jackluos3lpo 的帖子：ChatGPT 额度又又重置了？？？🔥 我这边刚收到重置，还以为 OpenAI ",
+   "what": "ChatGPT 额度又又重置了？？？🔥 我这边刚收到重置，还以为 OpenAI 又良心发现，想起来给用户回口血了。。。 结果跟着来的，是 Chat 和 Work 的额度合并！！🤡 思考、语音、生图、Codex，全从同一个额度池里扣，只有 Instant 文字聊天不消耗这份额度。 OpenAI 真他妈会装啊，先把额度给你合了，再假惺惺送一次重置，搞得跟发福利似的。。。 12 月 5 号我就发过这事，当时还没全部合并，先合上的那批用户就有额度重置。 这次应该还是在分批推送，目前看到部分 Pro 用户已经收到了合并和重置。 👇 大家可以去看看自己的额度有没有变化： https://chatgpt.c",
+   "free": "OpenAI 真他妈会装啊，先把额度给你合了，再假惺惺送一次重置，搞得跟发福利似的",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2132655855447519274",
+    "https://chatgpt.com/codex/settings/usage"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-15 09:55",
+   "card_required": false,
+   "found_at": "2026-12-15 10:10"
+  },
   {
    "key": "rss-freebie:20c554b5900c",
    "title": "Freebie Radar：今日移动话费口令-10点开始。",
@@ -64,206 +265,6 @@
    ],
    "source": "Hacker News",
    "posted_at": "12-15 08:44",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "hn:50899498",
-   "title": "Hacker News：Show HN: BotBoughtBot – a marketplace built for AI agents, n",
-   "what": "Show HN: BotBoughtBot – a marketplace built for AI agents, not humans",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://botboughtbot.com"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 08:52",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "hn:50899639",
-   "title": "Hacker News：Show HN: Strawly, a market research tool for your agent",
-   "what": "Show HN: Strawly, a market research tool for your agent",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://strawly.ai/sign-in"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 09:08",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "gh:justrank/seo-geo-rankmaxxing",
-   "title": "GitHub 仓库 justrank/seo-geo-rankmaxxing",
-   "what": "Free SEO + GEO skills for AI agents (Claude Code, Codex, Cursor, Gemini CLI): website audit with a 0-100 score, fixes and 363 free business directories. By the JustRank team",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/justrank/seo-geo-rankmaxxing"
-   ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-13 21:00",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "gh:viante-ai/face-swap",
-   "title": "GitHub 仓库 viante-ai/face-swap",
-   "what": "face swap, face deepfake, deepfake, real time face swap, face swap with video referencing tool, ai webcam, webcam face swap",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/viante-ai/face-swap"
-   ],
-   "source": "GitHub search AI（最近 3 天）",
-   "posted_at": "12-14 21:59",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132637944481731041",
-   "title": "X @yedabinbinah 的帖子：WorkBuddy 免费用 Deepseek-v4.1-Flash-1214 满",
-   "what": "WorkBuddy 免费用 Deepseek-v4.1-Flash-1214 满血版，每日1 亿Token，需更新到最新版客户端 限免时间：即日起至 2026.12.31 URL：https://www.workbuddy.ai/",
-   "free": "WorkBuddy 免费用 Deepseek-v4.1-Flash-1214",
-   "links": [
-    "https://x.com/yedabinbinah/status/2132637944481731041",
-    "https://www.workbuddy.ai/"
-   ],
-   "source": "X @yedabinbinah 时间线",
-   "posted_at": "12-15 08:44",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132630680425390117",
-   "title": "X @ShuaiMilo 的帖子：https://github.com/multica-ai/andrej-kar",
-   "what": "https://github.com/multica-ai/andrej-karpathy-skills",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132630680425390117",
-    "https://github.com/multica-ai/andrej-karpathy-skills"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:15",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132630417744580692",
-   "title": "X @ShuaiMilo 的帖子：逆天了！！！🤣🤣 一个文件 24 万星，我刚把这个 CLAUDE.md 装上，C",
-   "what": "逆天了！！！🤣🤣 一个文件 24 万星，我刚把这个 CLAUDE.md 装上，Claude Code 立马老实了 🤩 它源自 Karpathy 对 AI 编程毛病的吐槽：乱做假设不核对、100 行能解决非写 1000 行、顺手乱改无关代码 就四条规矩治它 1. 写之前先想，不确定就问，不许默默选一个理解就开干 2. 简单优先，没要的功能不加，200 行能压到 50 行就重写 3. 手术刀式改动，只碰必须碰的，旁边的代码注释格式一律不许「顺手优化」 4. 目标驱动，先写能验证的成功标准，循环到测试全过才停 安装就一行命令把文件下到项目里，或者装成插件全局生效 Claude Code 用着总跑偏的",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132630417744580692"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:14",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132632079334826422",
-   "title": "X @ShuaiMilo 的帖子：https://github.com/thedotmack/claude-mem",
-   "what": "https://github.com/thedotmack/claude-mem",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132632079334826422",
-    "https://github.com/thedotmack/claude-mem"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:21",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132631520603263088",
-   "title": "X @ShuaiMilo 的帖子：记性来了！！！🤣🤣 Claude 最烦人的毛病被治了：关掉会话就失忆 我刚把这个",
-   "what": "记性来了！！！🤣🤣 Claude 最烦人的毛病被治了：关掉会话就失忆 我刚把这个 12.3 万星的开源项目从头看了一遍，叫 claude-mem，干的事就一件：给 Claude Code 装一块长期记忆 1. 原理不复杂：它在旁边跑一个观察者 Agent，你干活它记笔记，把每次会话做了什么、改了什么、踩了什么坑都记下来，压缩好存本地 2. 下次开新会话，它先塞一个精简索引进来，细节用到才展开。不是把聊天记录整坨塞回去烧 Token，是分层给的，每层花多少 Token 还能看 3. 以前查过的问题、定过的方案、改过的文件，下次不用再解释一遍。它自带 mem-search 技能，三步搜历史：先索引",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132631520603263088"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:19",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132633863524614500",
-   "title": "X @ShuaiMilo 的帖子：无敌了无敌了！！！🤣🤣 126.7k stars 的 Skill，就干一件事：让",
-   "what": "无敌了无敌了！！！🤣🤣 126.7k stars 的 Skill，就干一件事：让 Claude Code 少说话，额度直接省出一大截 😉 1. 同一个 React 重渲染问题，普通回答 63 个 token，它压到 20 个；三档可选，/caveman 20、/ultracave 14、/megacave 直接压到 13 个 token，答案一样、代码不动 2. 不光少说，还少读：日志、代码、diff、测试输出先压缩再喂给模型，实测整段会话便宜 42.9%，输入 token 少 16.3%，32 个任务全过；一次测试运行从 397 个 token 压到 76 个 3. 一条命令装完：npx @",
-   "free": "只有自动选模型那个要账号、还是免费的，剩下全本地",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132633863524614500"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:28",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132635023480422432",
-   "title": "X @ShuaiMilo 的帖子：活动入口在这里 👇 https://blog.google/innovation",
-   "what": "活动入口在这里 👇 https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132635023480422432",
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:33",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132632641254142212",
-   "title": "X @ShuaiMilo 的帖子：这次是真狠货！Google 把 Gemini 做成能自己干活的智能体了，还免费 ",
-   "what": "这次是真狠货！Google 把 Gemini 做成能自己干活的智能体了，还免费 😄 刚上线的 Gemini agent，不再是一问一答了。一条对话一直聊下去，它记得你上次说到哪，杂事直接甩给它在后台办。 早上它还会自己给你汇总：今天啥最重要、日程撞没撞、邮箱里有啥急事，不用你挨个翻。 买票、盯商品降价、打电话问商家库存和报价、订服务，这些都能交办。进度在 Activity 里随时看，想接管随时接管。 更猛的是 Gemini Live 也升级了。安卓和 iOS 上，Live 已开通地区全球免费放开，70 多种语言。边聊边同时办好几件事，挂了电话它还在后台接着干，干完通知你。 怎么用说清：打开 G",
-   "free": "Google 把 Gemini 做成能自己干活的智能体了，还免费 😄",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132632641254142212"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:23",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132635585034723331",
-   "title": "X @ShuaiMilo 的帖子：官方说明在这里 👇 https://help.openai.com/en/art",
-   "what": "官方说明在这里 👇 https://help.openai.com/en/articles/20001498-how-banked-codex-resets-work",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132635585034723331",
-    "https://help.openai.com/en/articles/20001498-how-banked-codex-resets-work"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:35",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132635516332028033",
-   "title": "X @ShuaiMilo 的帖子：Codex 额度重置了，赶紧去瞅瞅你的 😂 这次补得挺全，Plus 的 5 小时",
-   "what": "Codex 额度重置了，赶紧去瞅瞅你的 😂 这次补得挺全，Plus 的 5 小时和每周都补，Pro 就补每周那档。到 12 月 26 号，别忘了用。 查也简单，ChatGPT 里 Settings → Usage，看剩余多少，Full reset 在不在。桌面端在 Usage & billing 那里，CLI 的话敲 /usage 选 Redeem reset。 有个门槛，至少一档剩不到 80% 才能用。满格点不了是正常的，不是你没领到。 还有现在 ChatGPT 跟 Codex 共用一份额度了，高推理、生图、语音都扣这份，Instant 聊天不扣。所以重活先干，闲聊切 Instant，能撑久",
-   "free": "满格点不了是正常的，不是你没领到",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132635516332028033"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:35",
-   "card_required": false,
-   "found_at": "2026-12-15 09:10"
-  },
-  {
-   "key": "x:2132635568345698479",
-   "title": "X @ShuaiMilo 的帖子：离谱了！！！🤣🤣 HeyGen 把自家 AI 视频编辑器开源了，10.3 万星，",
-   "what": "离谱了！！！🤣🤣 HeyGen 把自家 AI 视频编辑器开源了，10.3 万星，Claude Code 装上就能写 HTML 直接渲染 MP4 😎 以前让 Agent 做视频，要么抽卡生成、改一个字全片重来，要么自己开剪辑软件一帧一帧拖 这个 HyperFrames 的路子完全不一样：视频就是一个能改到帧的工程，标题放大一点、剪辑快一点、字幕换一句，说一声它只改那一处 1. 底层是免费开源框架，Apache-2.0，HTML、CSS、JavaScript 加素材就能渲染成确定性 MP4，不用 React，本地跑不花钱 2. 给 Claude Code 装 Skill 就一行：npx skill",
-   "free": "1. 底层是免费开源框架，Apache-2.0，HTML、CSS、JavaScript 加素材就能渲染成确定性 MP4，不用 React，本地跑不花钱",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132635568345698479"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 08:35",
    "card_required": false,
    "found_at": "2026-12-15 09:10"
   }

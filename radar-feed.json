@@ -1,7 +1,231 @@
 {
- "generated_at": "2026-12-15 20:10:01",
- "last_run": "2026-12-15 20:10",
+ "generated_at": "2026-12-15 21:10:01",
+ "last_run": "2026-12-15 21:10",
  "items": [
+  {
+   "key": "aihot:de7457e97b2b",
+   "title": "AIHOT：Nvidia 暂停向中国出货四款合规 AI 芯片，涉及订单超 350 亿美元",
+   "what": "Nvidia 暂停了四款符合美国出口规则的 AI 芯片对中国的出货，涉及 L20、RTX Pro 5000 和 RTX Pro 6000D 等产品，并取消了 RTX Pro 5500 的 12 月出货和 256 卡机架系统计划。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aihot.news/items/ee662grkhfsy6yiehwcrzj1gu",
+    "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-15 21:07",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "rss-freebie:eef9bde15f62",
+   "title": "Freebie Radar：SnapTube Pro v7.70.1.77071801 for Android 直装 VIP 高级版 —— 一键下载",
+   "what": "软件授权 · 白嫖福利 · 72 分 很多机友都一直在找油管下载神器，今天就给带来一款这样的应用 —— SnapTube Pro「YouTuBe下载 […] 💡 提供VIP直装版本 https://www.yxssp.com/58925.html",
+   "free": "SnapTube Pro v7.70.1.77071801 for Android 直装 VIP 高级版 —— 一键下载 YouTuBe 视频 / 音乐的神器应用 软件授权 · 白嫖福利 · 72 分 很多机友都一直在找油管下载神器，今天就",
+   "links": [
+    "https://www.yxssp.com/58925.html"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-15 17:55",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "rss-freebie:0a80798b3391",
+   "title": "Freebie Radar：免费送住宅IP兑换码 不定时更新",
+   "what": "安全/网络 · 白嫖福利 · 免费 · 78 分 · 兑换码：QBQ7-KVLG-ENKT / WG6H-JFU9-VUYJ / BUL6-AUGJ-AUJU / 2ZJ2-Y6KG-3ZEY / 6GPE-HN5C-HVX2 / KQLV-AC7A-23VE 真实合规IP，千万级纯净池，190+国家覆盖，城市级精准定位 🔥 兑换码： QBQ7-KVLG-ENKT WG6H-JFU9-VUYJ BUL6-AUGJ-AUJU 2ZJ2-Y6KG-3ZEY 6GPE-HN5C-HVX2 KQLV-AC7A-23VE TGJY-28FK-SBMZ RG37-455J-5HXT 📝 领取步骤： 1️⃣",
+   "free": "免费送住宅IP兑换码 不定时更新 安全/网络 · 白嫖福利 · 免费 · 78 分 · 兑换码：QBQ7-KVLG-ENKT / WG6H-JFU9-VUYJ / BUL6-AUGJ-AUJU / 2ZJ2-Y6KG-3ZEY / 6GPE",
+   "links": [
+    "https://www.nodeloc.com/t/122406"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-15 20:25",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50903832",
+   "title": "Hacker News：Is AI being built faster than it can pay for itself?",
+   "what": "Is AI being built faster than it can pay for itself?",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://artificialliabilities.com/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 20:12",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50903837",
+   "title": "Hacker News：Gen Z AI fobo career anxiety",
+   "what": "Gen Z AI fobo career anxiety",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 20:12",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50904049",
+   "title": "Hacker News：A.I. Discovers Possible Errors or Fraud in Science Papers",
+   "what": "A.I. Discovers Possible Errors or Fraud in Science Papers",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 20:40",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50904330",
+   "title": "Hacker News：Enterprise AI is still waiting for its Git moment",
+   "what": "Enterprise AI is still waiting for its Git moment",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://sisuadigital.com/blog/ai-in-office-work/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 21:04",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50904354",
+   "title": "Hacker News：Dangerous AI incident could be weeks away, warns UK PM",
+   "what": "Dangerous AI incident could be weeks away, warns UK PM",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.bbc.com/news/articles/cm0ev0nq0e40o"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 21:07",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50904355",
+   "title": "Hacker News：A Power User AI Setup for Under $2 a Day",
+   "what": "A Power User AI Setup for Under $2 a Day",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://amcaplan.ninja/writing/power-user-ai-under-2-a-day/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 21:07",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50903875",
+   "title": "Hacker News：Show HN: Dark Agents – Logic deduction puzzles",
+   "what": "Show HN: Dark Agents – Logic deduction puzzles",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://playdarkagents.com/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 20:17",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "hn:50903995",
+   "title": "Hacker News：Black Myth: Wukong's Creator Just Wrote an AI Manifesto",
+   "what": "Black Myth: Wukong's Creator Just Wrote an AI Manifesto",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 20:33",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "x:2132812423161880746",
+   "title": "X @ShuaiMilo 的帖子：绝了！！！🤣🤣 刚那篇 Google Fi 0.1 刀开 Ultra，付款成功的",
+   "what": "绝了！！！🤣🤣 刚那篇 Google Fi 0.1 刀开 Ultra，付款成功的截图我扒出来了，真扣了、真到账 😎 1. 交易记录就一笔，消费 -0.1 USD，今天刚扣的 2. Fi 套餐页 6 个席位拉满，订阅列表里 Google One 直接显示 AI Ultra，还挂着 YouTube Premium 3. 进 Google One 切换页，Pro 5TB、Pro 10TB、Ultra 20TB 全是 Downgrade 降级选项，说明当前档位比 20TB 还高，就是 30TB 那档 4. Gemini 那边账号徽标也变成 Ultra 了 0.1 刀验卡，Ultra 30TB 到手，这",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132812423161880746"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 20:18",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "x:2132817341251793293",
+   "title": "X @ShuaiMilo 的帖子：三千八百个！！！🤣🤣 反重力能装的 skill 库，我数了一下，3,810 多个",
+   "what": "三千八百个！！！🤣🤣 反重力能装的 skill 库，我数了一下，3,810 多个，51.5k 星、7.5k fork，这仓库原名就叫 Antigravity Awesome Skills 😉 我刚把 sickn33/agentic-awesome-skills 翻完。它今年 1 月才建仓，11 个月干到 5 万多星、279 个版本，现在改名 Agentic Awesome Skills，但反重力还是它的一等公民：Antigravity 2.0 和 Antigravity CLI 都在官方支持名单里，装法现成 1. 量大管饱：3,810 多个可安装的 SKILL.md，从写前端、做产品设计、安全",
+   "free": "MIT 开源免费，社区项目不是谷歌官方的，装之前 preview 看一眼内容再下手",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132817341251793293"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 20:37",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "x:2132821896186237230",
+   "title": "X @ShuaiMilo 的帖子：https://resetgemini.com/antigravity-quot",
+   "what": "https://resetgemini.com/antigravity-quota/",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132821896186237230",
+    "https://resetgemini.com/antigravity-quota/"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 20:55",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "x:2132821665872859303",
+   "title": "X @ShuaiMilo 的帖子：回血了！！！🤣🤣 反重力自定义 agent 烧 4 倍额度那事，官方已经撤销了，",
+   "what": "回血了！！！🤣🤣 反重力自定义 agent 烧 4 倍额度那事，官方已经撤销了，现在恢复正常价 😎 我刚把时间线捋完，事情是这样的： 1. CLI 1.5.17 悄悄上线了 4 倍扣费，自定义 agent 每 token 烧的额度是默认 agent 的整整 4 倍，更新日志一个字没提，有人实测精确到 4.001 倍 2. 去提 issue，维护者先回「这是有意设计」，结果社区炸锅三天，官方改口：本来是防滥用，没想到影响这么大，已经服务端撤销，不用更新客户端 3. 现在自定义 agent 和默认 agent 同价了，之前为了躲 4 倍把指令搬进 AGENTS.md 的，可以搬回来了。唯一没补的是",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132821665872859303"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 20:54",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "x:2132820040026358120",
+   "title": "X @hodu382759 的帖子：一个人用 AI 直接干出整部动画短片，这开源流太狠了 🤯🔥 以前玩 AI 视频 ",
+   "what": "一个人用 AI 直接干出整部动画短片，这开源流太狠了 🤯🔥 以前玩 AI 视频 不是抽几张盲盒图，就是拼个几秒钟碎片 镜头一切主角直接换张脸，根本串不成一部正经片子 社区刚放出的 Muse Animated Short Film 直接把角色设计、写剧本、画分镜到成片 整套动画生产流水线全塞进 Muse 里跑了 全流程一条龙包圆： 1. 自动生成故事大纲，顺手定好人物和角色设定 2. 专门锁角色一致性，不让主角切个镜头就变脸 3. 直接输出分镜表和对应的镜头提示词 4. 连配音脚本和最终视频合成一并串通 以前想搓一条连续剧情的 AI 动画 得在七八个工具里来回倒腾，累得半死 现在直接给你整成一套",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/hodu382759/status/2132820040026358120",
+    "http://github.com/sonlovinbot-team/Muse-animated-short-film"
+   ],
+   "source": "X @hodu382759 时间线",
+   "posted_at": "12-15 20:48",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
+  {
+   "key": "x:2132822060594606397",
+   "title": "X @jackluos3lpo 的帖子：RT @nmyx888: 🚨 Google 史诗级Bug！！！0.1 刀强开 G",
+   "what": "RT @nmyx888: 🚨 Google 史诗级Bug！！！0.1 刀强开 Google AI Ultra 20x 亲测成功下车！！！🥵🥵🥵 七毛钱办张电话卡，顺手把 Google AI Ultra、30TB 云盘和 YouTube 会员全打包带走了？？？ 刚刚传开的 0…",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/jackluos3lpo/status/2132822060594606397"
+   ],
+   "source": "X @jackluos3lpo 时间线",
+   "posted_at": "12-15 20:56",
+   "card_required": false,
+   "found_at": "2026-12-15 21:10"
+  },
   {
    "key": "aihot:387e6286f217",
    "title": "AIHOT：开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
@@ -41,231 +265,6 @@
    "posted_at": "12-15 19:15",
    "card_required": false,
    "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "hn:50903498",
-   "title": "Hacker News：The centaur phase is over. The AI labs have set Talos in mot",
-   "what": "The centaur phase is over. The AI labs have set Talos in motion",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 19:23",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "hn:50903714",
-   "title": "Hacker News：Meaning in the Age of AI",
-   "what": "Meaning in the Age of AI",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://tkgally.github.io/ai-semantics/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 19:57",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "hn:50903757",
-   "title": "Hacker News：clef-2",
-   "what": "clef-2",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://developers.cloudflare.com/workers-ai/models/clef-2/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 20:03",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "hn:50903768",
-   "title": "Hacker News：Show HN: I scanned 3k Show HN launches (2024-2026) as AI – 6",
-   "what": "Show HN: I scanned 3k Show HN launches (2024-2026) as AI – 63.6% sites are blank",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://silentgaps.online/research/show-hn-ai-visibility"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 20:04",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "hn:50903628",
-   "title": "Hacker News：Show HN: CADground – open-source 3D agent harness for real w",
-   "what": "Show HN: CADground – open-source 3D agent harness for real world scans",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://github.com/flatlogic/cadground"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 19:42",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "hn:50903665",
-   "title": "Hacker News：Show HN: Swfactory – papers, releases and threads on AI codi",
-   "what": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://swfactory.org/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 19:49",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "hn:50903700",
-   "title": "Hacker News：Show HN: Agent Watch by Verity [video]",
-   "what": "Show HN: Agent Watch by Verity [video]",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.youtube.com/watch?v=C06bkOuUMm8"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 19:55",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "gh:38Muhammed/free-tools-server",
-   "title": "GitHub 仓库 38Muhammed/free-tools-server",
-   "what": "Free Tools Landing Page. A landing page for free image tools. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity verification.",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/38Muhammed/free-tools-server"
-   ],
-   "source": "GitHub search free AI（最近 3 天）",
-   "posted_at": "12-15 07:43",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "x:2132797350141911314",
-   "title": "X @ShuaiMilo 的帖子：下单链接🔗https://shop.malong.site/products/c",
-   "what": "下单链接🔗https://shop.malong.site/products/chatgpt-48team-ready",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132797350141911314",
-    "https://shop.malong.site/products/chatgpt-48team-ready"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 19:18",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "x:2132797250866995210",
-   "title": "X @ShuaiMilo 的帖子：价格差两百！！！🤣🤣 ChatGPT 48Team 成品号，外边都卖 699、7",
-   "what": "价格差两百！！！🤣🤣 ChatGPT 48Team 成品号，外边都卖 699、799，我这边 499 😎 48 个月的 Team 成品号，整号交付，登录就能用，不用自己折腾开通 1. 外边同款 699 起，贵的卖到 799，我这 499 直接拿 2. 48 个月时长，一个号用四年 3. 就上架 5 个，手动发货，卖完下架 链接放评论区了，手慢无",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132797250866995210"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 19:17",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "x:2132808514632319245",
-   "title": "X @hodu382759 的帖子：Muse 额度地板价杀回来了！0.16 元一次，5.8 元直接拉满 🔥🤯 通道彻",
-   "what": "Muse 额度地板价杀回来了！0.16 元一次，5.8 元直接拉满 🔥🤯 通道彻底跑顺，成本直接打穿 不用再去外面给二道贩子交智商税 更不用自己折腾脚本和邮箱池硬扛风控 自家 16 万单源头老店直接放货 三个入口按需随便挑： 1. 5.8 元一步拉满（最省心） http://wzyp.cn/item/m4ali8 2. 0.16 元一次（单次地板价） http://wzyp.cn/item/9crz1n 3. 0.18 元一次（单次备用通道） http://wzyp.cn/item/prtckm 全自动秒发，拍完稳稳到账 算下来连半杯奶茶钱都不到 售后全程找我本人兜底 风控和行情天天都在变，趁",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/hodu382759/status/2132808514632319245",
-    "http://wzyp.cn/item/m4ali8",
-    "http://wzyp.cn/item/9crz1n",
-    "http://wzyp.cn/item/prtckm"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 20:02",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "x:2132807300444520936",
-   "title": "X @zhuyiheng36033 的帖子：Skydive是真牛逼！ 我从未如此真切的觉得AGI时代是真的来了！！ Open",
-   "what": "Skydive是真牛逼！ 我从未如此真切的觉得AGI时代是真的来了！！ OpenAI去年专门收购了做Mac工具Sky的公司Software Applications 专门让前苹果员工带队重写底层，直接造出了这个怪物 注意！！这不是以前那种截一张图卡半天的玩具 直接讲一句话 它就可以替你切软件、改表格、剪视频，连工程师都说它比键盘鼠标更快！！ 以前总觉得AGI还活在发布会PPT里 现在就这样伴随Skydive悄悄来到我们身边了！！",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132807300444520936"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 19:57",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "x:2132801733290336635",
-   "title": "X @zhuyiheng36033 的帖子：普通大学生写代码做课设和找实习： 对着报错百度查一晚上 + 省生活费买每月20刀",
-   "what": "普通大学生写代码做课设和找实习： 对着报错百度查一晚上 + 省生活费买每月20刀AI编程会员 + 去小厂打杂一天拿100块 + GitHub主页空空如也 + 简历全是烂大街增删改查项目 + 秋招面试处处碰壁 X 上的大学生写代码做项目： VS Code免费装开源Agent插件Cline自主改代码修Bug + 接入Ollama或免费API零订阅费 + 暑假申谷歌GSoC在宿舍远程拿900到3600美元 + 顺手攒满顶级开源项目背书 + 全程0元工具把效率拉满 + 大学没毕业就赚美元拿大厂直通卡",
-   "free": "VS Code免费装开源Agent插件Cline自主改代码修Bug + 接入Ollama或免费API零订阅费 + 暑假申谷歌GSoC在宿舍远程拿900到3600美元 + 顺手攒满顶级开源项目背书 + 全程0元工具把效率拉满 + 大学没毕业就",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132801733290336635"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 19:35",
-   "card_required": false,
-   "found_at": "2026-12-15 20:10"
-  },
-  {
-   "key": "rss-freebie:1c3e8026db4e",
-   "title": "Freebie Radar：我不允许没人拥有Muse，免费注册",
-   "what": "软件授权 · 白嫖福利 · 免费 · 71 分 我不允许没人拥有Muse，免费注册 💡 Muse免费注册可领福利 https://t.me/s/nodeseekc/1080084",
-   "free": "我不允许没人拥有Muse，免费注册 软件授权 · 白嫖福利 · 免费 · 71 分 我不允许没人拥有Muse，免费注册 💡 Muse免费注册可领福利 https://t.me/s/nodeseekc/1080084",
-   "links": [
-    "https://t.me/s/nodeseekc/1080084"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 19:04",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "hn:50903075",
-   "title": "Hacker News：Ipse: Life as local Markdown files, for any AI via MCP",
-   "what": "Ipse: Life as local Markdown files, for any AI via MCP",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://github.com/Loren844/ipse"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 18:13",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "hn:50903181",
-   "title": "Hacker News：Sakana Code and Fugu Max v2",
-   "what": "Sakana Code and Fugu Max v2",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://sakana.ai/sakana-code-release/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 18:30",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
-  },
-  {
-   "key": "hn:50903238",
-   "title": "Hacker News：Ask HN: How to interview a new Software Developer candidate ",
-   "what": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://news.ycombinator.com/item?id=50903238"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 18:40",
-   "card_required": false,
-   "found_at": "2026-12-15 19:10"
   }
  ]
 }

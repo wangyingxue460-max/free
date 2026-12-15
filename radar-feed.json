@@ -1,275 +1,274 @@
 {
- "generated_at": "2026-12-15 11:10:01",
- "last_run": "2026-12-15 11:10",
+ "generated_at": "2026-12-15 12:10:02",
+ "last_run": "2026-12-15 12:10",
  "items": [
   {
-   "key": "hn:50900095",
-   "title": "Hacker News：AI agents are the greatest leverage in human history",
-   "what": "AI agents are the greatest leverage in human history",
-   "free": "见原帖（免费相关）",
+   "key": "rss-freebie:b933135dc9da",
+   "title": "Freebie Radar：GLM Coding Plan 七天体验卡，佬友们自取",
+   "what": "AI 额度 · 白嫖福利 · 64 分 我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： 智谱丨BigModel 平台 7 个帖子 - 7 位参与者 阅读完整话题 💡 赠7天GLM Coding体验卡 https://linux.do/t/topic/3363778",
+   "free": "GLM Coding Plan 七天体验卡，佬友们自取 AI 额度 · 白嫖福利 · 64 分 我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： 智谱丨BigM",
    "links": [
-    "https://www.voska.org/blog/ai-agents-leverage/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 10:20",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "hn:50900210",
-   "title": "Hacker News：ReScript: JavaScript Made Simple for Humans and AI",
-   "what": "ReScript: JavaScript Made Simple for Humans and AI",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://rescript-lang.org/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 10:36",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "hn:50900252",
-   "title": "Hacker News：Chinese AI developers shrink KV cache to skirt AI's memory w",
-   "what": "Chinese AI developers shrink KV cache to skirt AI's memory wall",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.sdxcentral.com/news/chinese-ai-developers-shrink-kv-cache-to-skirt-ais-memory-wall/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 10:42",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "hn:50900274",
-   "title": "Hacker News：The One-Millisecond Test Designed to Keep Nvidia AI Chips Ou",
-   "what": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 10:45",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "hn:50900306",
-   "title": "Hacker News：Ccode (Open Source):A Lightweight AI Coding Workspace with O",
-   "what": "Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://github.com/zhuzhuc/ccode"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 10:49",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "hn:50900339",
-   "title": "Hacker News：London protesters call for public control of AI privacy",
-   "what": "London protesters call for public control of AI privacy",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 10:55",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132665297157152990",
-   "title": "X @ShuaiMilo 的帖子：https://github.com/andrewngcanton-gif/MC",
-   "what": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132665297157152990",
-    "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 10:33",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132663734942445569",
-   "title": "X @ShuaiMilo 的帖子：网页版开挂！！！🤣🤣 Gemini 网页版和 AI Studio 能直接改本地项",
-   "what": "网页版开挂！！！🤣🤣 Gemini 网页版和 AI Studio 能直接改本地项目了，订阅额度不用再单独买 API，完整教程在文章里，链接放评论区了 #Gemini #AIStudio #MCP #AI编程 #开源 https://x.com/i/article/2132661058401865728",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132663734942445569",
-    "https://x.com/i/article/2132661058401865728"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 10:27",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132666711942000890",
-   "title": "X @ShuaiMilo 的帖子：我靠！！！🤣🤣 免费白嫖 96GB 显存的 Blackwell，我刚开了一个 n",
-   "what": "我靠！！！🤣🤣 免费白嫖 96GB 显存的 Blackwell，我刚开了一个 notebook 把卡挂上了 😎 Colab 还在跟人抢 T4 的时候，molab 直接给 RTX Pro 6000，96GB 显存、125 TFLOPS 1. 完全免费，默认 4 核 CPU 加 32GB 内存，GPU 点一下 specs 按钮就能挂 2. 96GB 显存什么概念，大模型微调、生图工作流本地跑不动的，这上面直接跑 3. 单次最长能跑 12 小时，闲置 90 分钟自动关，记得存好 checkpoint 4. 官方说合理使用就一直免费，别拿去挖矿搞穿透，羊毛薅得长久点 打开网页就能写代码用卡，不用装环境",
-   "free": "免费白嫖 96GB 显存的 Blackwell，我刚开了一个 notebook 把卡挂上了 😎",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132666711942000890"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 10:39",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132671790069776574",
-   "title": "X @ShuaiMilo 的帖子：警报！！！🤣🤣 GPT Pro 号现在有个新死法：不封号，直接给你降智 😎 钱照",
-   "what": "警报！！！🤣🤣 GPT Pro 号现在有个新死法：不封号，直接给你降智 😎 钱照收，模型偷偷给你换成小号的，持续模式直接用不了 症状我对了一圈，中招的都长一个样 1. 云端任务、Work 任务、云环境全建不了，本地 Astra 6.3 的持续模式也开不了，等于 Pro 的核心功能全废 2. 任意模型测指纹，结果都被路由到 Luna 5.6，硬用每轮固定卡 5 分钟，还一直爆 At Capacity，Dot 回一条消息要等十几分钟到一个多小时 3. 只有 Chat 模式还能正常用，客服回复像人机，解除风控纯玄学，跟帖的结论就两个字：退款、弃号 触发条件也挺吓人：有人固定 IP、美区家宽，Astr",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132671790069776574"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 10:59",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132673658887995471",
-   "title": "X @ShuaiMilo 的帖子：我人傻了！！！🤣🤣 一道 9 张牌的排列题，把一众 AI 测得原形毕露 题目就这",
-   "what": "我人傻了！！！🤣🤣 一道 9 张牌的排列题，把一众 AI 测得原形毕露 题目就这：1 到 9 九个数字各用一次排成一行 1. 任意两个相邻数字之和不能被 3 整除 2. 恰好两个峰值，就是比左右邻居都大的数，首尾不算 3. 第一个数字小于最后一个 4. 第五个数字必须是偶数 问一共多少种排列，还不许编程枚举、不许用工具，纯推理，最后只输出一个整数 😀 我拿去测了一圈，结果什么答案都有，同一家模型多问几次还不稳定，纯抽卡 最离谱的是 DeepSeek，推两轮把回答 Token 烧截断了，最后干脆偷偷写代码枚举作弊，被当场抓包 GPT-6.3 的网页版倒是两分钟算对了，换到 Codex 和命令行里",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132673658887995471"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 11:06",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132660560936477069",
-   "title": "X @hodu382759 的帖子：谷歌彻底掀桌子了！个人智能体直接免费下放，压力瞬间给到 Muse 和 Grok ",
-   "what": "谷歌彻底掀桌子了！个人智能体直接免费下放，压力瞬间给到 Muse 和 Grok Bot Gemini Agent 刚刚开启灰度 美、加、澳、韩四区首发 最狠的是不卡会员门槛，免费账号也能白嫖，不用非得买 Pro 或 Ultra 手里有谷歌号的兄弟赶紧去刷一眼 看看左侧 Library 上方有没有多出一个 Agent 入口 还没刷出来的，先挨个排查这 4 项： 1. 确认是个人 Google 账号，且年龄满 18 岁 2. 检查账号底层归属国家，别看成 Google Play 地区 http://policies.google.com/country-association-form 3. 强制",
-   "free": "个人智能体直接免费下放，压力瞬间给到 Muse 和 Grok Bot",
-   "links": [
-    "https://x.com/hodu382759/status/2132660560936477069",
-    "http://policies.google.com/country-association-form",
-    "http://gemini.google.com/?hl=en"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 10:14",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132662108584337650",
-   "title": "X @hodu382759 的帖子：突发！OpenAI 将推出50刀套餐 最新风声，ChatGPT Pro 50 最",
-   "what": "突发！OpenAI 将推出50刀套餐 最新风声，ChatGPT Pro 50 最快本周上线 20 刀 Plus 不够用，100 刀又肉疼 50 刀刚好精准卡死中间这波人",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/hodu382759/status/2132662108584337650"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 10:20",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132667429495111839",
-   "title": "X @hodu382759 的帖子：ChatGPT 额度又双叒重置了？别急着谢恩，先看一眼后台 🤡🔥 刚收到重置通知",
-   "what": "ChatGPT 额度又双叒重置了？别急着谢恩，先看一眼后台 🤡🔥 刚收到重置通知 我还以为奥特曼良心发现，准备给老用户回口血 结果往下再一翻，好家伙 Chat 和 Work 的额度直接给你合并成一锅了 思考、语音、生图、Codex 以后全从同一个额度池里往外扣 就剩个 Instant 纯文字聊天不占额度 OpenAI 这吃相也是没谁了 明面上假惺惺送你一次重置，搞得跟发福利似的 背地里顺手就把两份池子并成一份了 其实 12 月 5 号那波就已经开始试水 当时先被合并的那批号，一样给了次重置当甜头 现在明显还在分批推，目前已经看到不少 Pro 用户中招 兄弟们赶紧去后台自查一眼 打开 ChatG",
-   "free": "明面上假惺惺送你一次重置，搞得跟发福利似的",
-   "links": [
-    "https://x.com/hodu382759/status/2132667429495111839",
-    "http://chatgpt.com/codex/settings/usage"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 10:41",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132669795866906812",
-   "title": "X @hodu382759 的帖子：最后一舞！！！Muse 这波大清洗 + 大风控直接拉满了！还没上车的兄弟赶紧冲！",
-   "what": "最后一舞！！！Muse 这波大清洗 + 大风控直接拉满了！还没上车的兄弟赶紧冲！！！ 外面一堆野路子和脚本都在批量翻车 风控线一提再提，邀请口子肉眼可见越收越紧 再拖下去，要么彻底关门，要么外面坐地起价 自家 16 万单源头老店目前还能稳稳出货 5.8 元直接把全套额度一步拉满，连半杯奶茶钱都不到 直出拉满入口： http://wzyp.cn/item/m4ali8 全自动秒发，稳稳到账 不用自己折腾环境硬扛风控 更别等断货再去外面给二道贩子交智商税 趁现在还能稳上车，没把额度喂饱的兄弟赶紧抓紧 🚀 自家店铺入口： http://wzyp.cn/shop/qianli",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/hodu382759/status/2132669795866906812",
-    "http://wzyp.cn/item/m4ali8",
-    "http://wzyp.cn/shop/qianli"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 10:51",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "x:2132667528988295444",
-   "title": "X @zhuyiheng36033 的帖子：AGI时代恐怕真的要来了❗️ 就在前天这个浙大博士宣布解决JEPA 用大白话解释",
-   "what": "AGI时代恐怕真的要来了❗️ 就在前天这个浙大博士宣布解决JEPA 用大白话解释JEPA： 让AI直接预测接下来会发生什么，而不是把下一秒发生的画面画出来 你知道这有多恐怖吗？！ 如果JEPA真的落地实现，当下的AI机器人产业将会迎来质变！！ AI机器人的成本将会疯狂降低！！ 同样的视频模型的生成成本也会直接腰斩！！ 恐怕AGI时代真的不远了…",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132667528988295444"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 10:42",
-   "card_required": false,
-   "found_at": "2026-12-15 11:10"
-  },
-  {
-   "key": "aihot:4d947167835a",
-   "title": "AIHOT：Oracle 回应 AI 质疑称 2030 财年前扩张资金已全部落实",
-   "what": "Oracle 在 2027 财年二季度财报中确认，2027 至 2030 财年投资周期资金已全部落实，不含现有债务再融资，并宣布提前建成得州 Abilene 千兆瓦级 AI 数据中心园区。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://aihot.news/items/w9ani9p0i9092vf44hfg1ngmg",
-    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-15 09:23",
-   "card_required": false,
-   "found_at": "2026-12-15 10:10"
-  },
-  {
-   "key": "aihot:2cc94907944a",
-   "title": "AIHOT：Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
-   "what": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
-   "free": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型 Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 Gi",
-   "links": [
-    "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
-    "https://sakana.ai/sakana-code-release/"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-15 09:40",
-   "card_required": false,
-   "found_at": "2026-12-15 10:10"
-  },
-  {
-   "key": "rss-freebie:42617fea768b",
-   "title": "Freebie Radar：中行2233开卡福利今天可以领了",
-   "what": "科技动态 · 白嫖福利 · 64 分 上个月消费达标的佬可以去领了 3 个帖子 - 3 位参与者 阅读完整话题 💡 消费达标可领中行开卡福利 https://linux.do/t/topic/3363217",
-   "free": "中行2233开卡福利今天可以领了 科技动态 · 白嫖福利 · 64 分 上个月消费达标的佬可以去领了 3 个帖子 - 3 位参与者 阅读完整话题 💡 消费达标可领中行开卡福利 https://linux.do/t/topic/3363217",
-   "links": [
-    "https://linux.do/t/topic/3363217"
+    "https://linux.do/t/topic/3363778"
    ],
    "source": "Freebie Radar RSS",
-   "posted_at": "12-15 10:06",
+   "posted_at": "12-15 11:13",
    "card_required": false,
-   "found_at": "2026-12-15 10:10"
+   "found_at": "2026-12-15 12:10"
   },
   {
-   "key": "hn:50899675",
-   "title": "Hacker News：Connector clearance calculator with centre offset",
-   "what": "Connector clearance calculator with centre offset",
+   "key": "rss-freebie:570c94ec7a4e",
+   "title": "Freebie Radar：【送】DataWave 香港 Standard 1H 0.5G",
+   "what": "VPS/主机 · 白嫖福利 · 80 分 【送】DataWave 香港 Standard 1H 0.5G 💡 赠送DataWave香港主机 https://t.me/s/nodeseekc/1078777",
+   "free": "【送】DataWave 香港 Standard 1H 0.5G VPS/主机 · 白嫖福利 · 80 分 【送】DataWave 香港 Standard 1H 0.5G 💡 赠送DataWave香港主机 https://t.me/s/nod",
+   "links": [
+    "https://t.me/s/nodeseekc/1078777"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-15 11:16",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "hn:50900515",
+   "title": "Hacker News：Information mutation across AI-agent communication architect",
+   "what": "Information mutation across AI-agent communication architectures",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html"
+    "https://www.nature.com/articles/s41598-026-77364-1"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 09:14",
+   "posted_at": "12-15 11:20",
    "card_required": false,
-   "found_at": "2026-12-15 10:10"
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "hn:50900592",
+   "title": "Hacker News：UK orders Meta to open WhatsApp to third-party AI agents",
+   "what": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 11:30",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "hn:50900693",
+   "title": "Hacker News：The AI-driven Russian cyberattack on Kyiv Independent and ot",
+   "what": "The AI-driven Russian cyberattack on Kyiv Independent and other targets",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 11:47",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "hn:50900775",
+   "title": "Hacker News：Issue Detection 2.0: a better way to build agents",
+   "what": "Issue Detection 2.0: a better way to build agents",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.raindrop.ai/issue-detection/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 12:00",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "hn:50900816",
+   "title": "Hacker News：OpenAI's Skydive shifts how we interact with AI",
+   "what": "OpenAI's Skydive shifts how we interact with AI",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 12:06",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "hn:50900611",
+   "title": "Hacker News：Deploying NixOS to Oracle Cloud Free Tier ARM Instances (202",
+   "what": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
+   "free": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
+   "links": [
+    "https://erikparawell.com/oracle-cloud-nixos.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 11:33",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "gh:A7s-AI/a7s-builder",
+   "title": "GitHub 仓库 A7s-AI/a7s-builder",
+   "what": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/A7s-AI/a7s-builder"
+   ],
+   "source": "GitHub search agent（最近 3 天）",
+   "posted_at": "12-14 23:33",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "gh:walidboulanouar/freefall",
+   "title": "GitHub 仓库 walidboulanouar/freefall",
+   "what": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "free": "开源/免费层（见仓库 README）",
+   "links": [
+    "https://github.com/walidboulanouar/freefall"
+   ],
+   "source": "GitHub search LLM（最近 3 天）",
+   "posted_at": "12-15 08:03",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132680275561984108",
+   "title": "X @yedabinbinah 的帖子：Google Antigravity 额度提升 3 倍实用方法 简单说就是把 1",
+   "what": "Google Antigravity 额度提升 3 倍实用方法 简单说就是把 1 个 Google AI 订阅，当成 3 个来用，也适用免费订阅 原理： 1. Antigravity 与 Gemini 的 Token额度是分开计算的，Gemini 的额度约为 Antigravity 的 2 倍 2. 把 Gemini 调用到 Antigravity 中继续使用，实现约 3 倍额度 步骤：详见图 1 至图 4 1. Magpie 搜索插件：Gemini MCP Bridge 安装并启动 2. Agent 选择 Antigravity 选择对应的 Gemini 4 模型 3. Antigravit",
+   "free": "简单说就是把 1 个 Google AI 订阅，当成 3 个来用，也适用免费订阅",
+   "links": [
+    "https://x.com/yedabinbinah/status/2132680275561984108"
+   ],
+   "source": "X @yedabinbinah 时间线",
+   "posted_at": "12-15 11:32",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132678362158317731",
+   "title": "X @ShuaiMilo 的帖子：领券入口：https://console.teleai.com.cn/model",
+   "what": "领券入口：https://console.teleai.com.cn/model-service-web/coupon 原帖：https://linux.do/t/topic/3330600",
+   "free": "领券入口：https://console.teleai.com.cn/model-service-web/coupon",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132678362158317731",
+    "https://console.teleai.com.cn/model-service-web/coupon",
+    "https://linux.do/t/topic/3330600"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:25",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132679683414351878",
+   "title": "X @ShuaiMilo 的帖子：https://packet.ai/token-factory-free",
+   "what": "https://packet.ai/token-factory-free",
+   "free": "https://packet.ai/token-factory-free",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132679683414351878",
+    "https://packet.ai/token-factory-free"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:30",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132681054976967064",
+   "title": "X @ShuaiMilo 的帖子：https://help.openai.com/en/articles/2000",
+   "what": "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132681054976967064",
+    "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:36",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132681710290837729",
+   "title": "X @ShuaiMilo 的帖子：我靠！！！🤣🤣 Google AI Pro 永久成品号，我刚上架了一个，199 ",
+   "what": "我靠！！！🤣🤣 Google AI Pro 永久成品号，我刚上架了一个，199 就能拿走 😎 1. 账密直接交付，登录就能用，不用自己绑卡开通 2. Gemini、5TB 存储、Antigravity、Flow 全套权益都在 3. 需要过一下反重力验证，很简单，iOS 加 YouTube 扫码就行 就这一个，先到先得，手慢无！ 链接放评论区了 #GoogleAI #Gemini #Antigravity #AI工具",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132681710290837729"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:38",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132682810330878411",
+   "title": "X @ShuaiMilo 的帖子：https://community.openai.com/t/meet-skyd",
+   "what": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132682810330878411",
+    "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:42",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132682557179523202",
+   "title": "X @ShuaiMilo 的帖子：电脑自己动了！！！🤣🤣 ChatGPT 刚上了个 Skydive，我看完演示人有",
+   "what": "电脑自己动了！！！🤣🤣 ChatGPT 刚上了个 Skydive，我看完演示人有点懵 😀 它能实时盯着你的 Mac 屏幕，你说话或者打字，它直接帮你点、帮你打字、跨软件干活。 1. 速度是原来电脑操控的 17 倍，最快档 26 倍 2. 不是一张张截图，是实时视频流看着屏幕，你话还没说完它已经开始干第一步了 3. 随时能打断，鼠标一动就接管，连按两次 Esc 直接停；发消息、删文件这种动作它会先停下来让你确认 4. 现在只有 Pro 和 Business Premium 能用，Plus 和免费版都没有，Windows 也还没上 额度跟 ChatGPT、Codex 共用一个池子，Pro 100 ",
+   "free": "4. 现在只有 Pro 和 Business Premium 能用，Plus 和免费版都没有，Windows 也还没上",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132682557179523202"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:41",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132685029394481276",
+   "title": "X @ShuaiMilo 的帖子：全拆了！！！🤣🤣 GitHub 上星数最高的 AI 技能项目，居然是个逆向工具：",
+   "what": "全拆了！！！🤣🤣 GitHub 上星数最高的 AI 技能项目，居然是个逆向工具：REA，50 万星、12 万 fork，我刚看完它的案例，人有点麻😊 以前看到别人 App 里有个好功能，只能靠猜它怎么实现的。现在把 REA 接到你的编程 agent 上，直接让它打开那个 App 往里看，看到二进制那一层，再把同款功能给你写出来 1. 它能拆的东西很全：原生二进制、JavaScript 和 Electron 应用、.NET 程序、安卓 App、固件、网站，连运行时和网络记录都能分析。本地跑，不用把东西上传到谁的服务器 2. 案例一个比一个离谱：让 agent 追 Notion 桌面版复制文本的完",
+   "free": "MIT 开源免费，4 月才建的仓，半年干到 50 万星、559 个贡献者，这增速在 GitHub 上没几个对手",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132685029394481276"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:51",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132685889273008222",
+   "title": "X @ShuaiMilo 的帖子：下单链接https://shop.malong.site/products/ch",
+   "what": "下单链接https://shop.malong.site/products/chatgpt-team-trial-5seats",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132685889273008222",
+    "https://shop.malong.site/products/chatgpt-team-trial-5seats"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 11:55",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
+  },
+  {
+   "key": "x:2132687766668640739",
+   "title": "X @ShuaiMilo 的帖子：https://developer.amd.com.cn/radeon/toke",
+   "what": "https://developer.amd.com.cn/radeon/tokenfactory https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132687766668640739",
+    "https://developer.amd.com.cn/radeon/tokenfactory",
+    "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 12:02",
+   "card_required": false,
+   "found_at": "2026-12-15 12:10"
   }
  ]
 }

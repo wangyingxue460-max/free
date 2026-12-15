@@ -1,7 +1,168 @@
 {
- "generated_at": "2026-12-15 07:10:02",
- "last_run": "2026-12-15 07:10",
+ "generated_at": "2026-12-15 08:10:02",
+ "last_run": "2026-12-15 08:10",
  "items": [
+  {
+   "key": "aihot:185bf79e1b4d",
+   "title": "AIHOT：OpenAI 发文阐述超级智能时代如何保留人类理解与控制",
+   "what": "OpenAI 发文提出，应在追求 AI 物质收益的同时把人类理解力设为明确目标，避免因委托模型决策而丧失独立判断与控制能力。公司宣布将扩大投资于弱监督训练、模型可读性、test-time compute 透明扩展、可解释性监测和研究审查工具等方向，并透露内部已出现模型产出冗余 slop 文字、增加评估难度的问题。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aihot.news/items/p8yrbqauhsf7lgdlyhwu1td5n",
+    "https://openai.com/index/preserving-human-understanding"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-15 07:19",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "hn:50898720",
+   "title": "Hacker News：Anthropic Offers Rare Interest-Cost Subsidy for Data Center ",
+   "what": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 07:22",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "hn:50898796",
+   "title": "Hacker News：Ukraine achieves first AI-powered head-on interception of je",
+   "what": "Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 07:30",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "hn:50898912",
+   "title": "Hacker News：Show HN: AI Keyboard for Android",
+   "what": "Show HN: AI Keyboard for Android",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.aikeyboard.in/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 07:45",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "hn:50899045",
+   "title": "Hacker News：macOS 27.3's New Accessibility Permission Will Break Many De",
+   "what": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.recall.ai/blog/ax-app-access"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 08:00",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "hn:50899072",
+   "title": "Hacker News：Update on Student Access to Google Search and Built-In AI Fe",
+   "what": "Update on Student Access to Google Search and Built-In AI Features",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.cps.edu/media/community-updates/2026/december/ai-features/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 08:03",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "hn:50899100",
+   "title": "Hacker News：Rndroid is a Rust reimplementation of Android 14 built with ",
+   "what": "Rndroid is a Rust reimplementation of Android 14 built with AI vibe coding",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://github.com/wffy83/Rndroid"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 08:05",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "x:2132621330365419522",
+   "title": "X @ShuaiMilo 的帖子：https://support.claude.com/en/articles/1",
+   "what": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132621330365419522",
+    "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 07:38",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "x:2132624302050828542",
+   "title": "X @ShuaiMilo 的帖子：https://github.com/Alishahryar1/free-cla",
+   "what": "https://github.com/Alishahryar1/free-claude-code",
+   "free": "https://github.com/Alishahryar1/free-claude-code",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132624302050828542",
+    "https://github.com/Alishahryar1/free-claude-code"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 07:50",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "x:2132626102321566080",
+   "title": "X @ShuaiMilo 的帖子：https://github.com/anthropics/claude-cod",
+   "what": "https://github.com/anthropics/claude-code/issues/116930",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132626102321566080",
+    "https://github.com/anthropics/claude-code/issues/116930"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 07:57",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "x:2132629288214274114",
+   "title": "X @ShuaiMilo 的帖子：逆天了！！！🤣🤣 21 万星的 Ponytail 我装上了，Claude Cod",
+   "what": "逆天了！！！🤣🤣 21 万星的 Ponytail 我装上了，Claude Code 写代码直接少了一半 🤩 这玩意儿就干一件事：让 AI 像公司里最懒的那个老资深一样思考，能不写的代码一行都不写 1. 官方在 Claude Code 里跑了 39 个任务实测：代码量 -53%、耗时 -41%、成本 -26%、token -45%，结果高风险逻辑带测试的比例反而从 68% 涨到 98% 2. 例子最直观：让它加个日期选择器，没装的时候它手写 335 行日历，装了之后发现浏览器自带、仓库里也有现成组件，10 行搞定 3. 懒归懒，校验、安全、错误处理它一律不砍，还带 /ponytail-revie",
+   "free": "3. 懒归懒，校验、安全、错误处理它一律不砍，还带 /ponytail-review 审代码、/ponytail-audit 全仓体检、任务直接变 PR 的命令，Claude Code 两条命令装好，Codex、Cursor、Gemini ",
+   "links": [
+    "https://x.com/ShuaiMilo/status/2132629288214274114"
+   ],
+   "source": "X @ShuaiMilo 时间线",
+   "posted_at": "12-15 08:10",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
+  {
+   "key": "x:2132628764211507583",
+   "title": "X @zhuyiheng36033 的帖子：想一个人干出一支专业视频团队的活、批量做带货和知识视频的兄弟直接看这个 🤯 Gi",
+   "what": "想一个人干出一支专业视频团队的活、批量做带货和知识视频的兄弟直接看这个 🤯 GitHub 冲上榜一、狂揽 8.7 万星的开源视频工厂 OpenMontage，直接把 12 条完整制片流水线和 700 多个技能全免费打包给你 ⚡ 它到底强在哪 3 个地方 🔥 1️⃣ 一整套虚拟制片团队直接开工：不像普通小工具只会出几秒废片，它把写剧本、找素材、画分镜、配旁白、加特效到最后合成一条龙全打通 2️⃣ 12 条现成流水线按场景直接套：解说短片、产品宣传、知识动画、带货展示全有现成流程，喂进一个想法或素材就能自动往前推到出片 3️⃣ 全流程透明随时停下来微调：哪段画面不满意或者配音节奏不对，随时喊 AI",
+   "free": "GitHub 冲上榜一、狂揽 8.7 万星的开源视频工厂 OpenMontage，直接把 12 条完整制片流水线和 700 多个技能全免费打包给你 ⚡",
+   "links": [
+    "https://x.com/zhuyiheng36033/status/2132628764211507583",
+    "https://github.com/OpenMontageInc/OpenMontage"
+   ],
+   "source": "X @zhuyiheng36033 时间线",
+   "posted_at": "12-15 08:08",
+   "card_required": false,
+   "found_at": "2026-12-15 08:10"
+  },
   {
    "key": "aihot:2f12b3513db0",
    "title": "AIHOT：Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
@@ -106,162 +267,6 @@
    "posted_at": "12-15 06:33",
    "card_required": false,
    "found_at": "2026-12-15 07:10"
-  },
-  {
-   "key": "hn:50898431",
-   "title": "Hacker News：\"The Big World Hypothesis and Its Ramifications for AI\" by J",
-   "what": "\"The Big World Hypothesis and Its Ramifications for AI\" by Javed and Sutton (2024)",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://openreview.net/pdf?id=Sv7DazuCn8"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 06:53",
-   "card_required": false,
-   "found_at": "2026-12-15 07:10"
-  },
-  {
-   "key": "hn:50898508",
-   "title": "Hacker News：Put different AI models in a Mayday cockpit",
-   "what": "Put different AI models in a Mayday cockpit",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://mayday-bench.ai/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 07:02",
-   "card_required": false,
-   "found_at": "2026-12-15 07:10"
-  },
-  {
-   "key": "hn:50898523",
-   "title": "Hacker News：Jev-Enomics: Accuracy, Confidence, Cost",
-   "what": "Jev-Enomics: Accuracy, Confidence, Cost",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://witheveryday.ai/field-notes/jev-enomics"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 07:03",
-   "card_required": false,
-   "found_at": "2026-12-15 07:10"
-  },
-  {
-   "key": "hn:50898525",
-   "title": "Hacker News：The 23-Year-Olds Worried About Becoming Obsolete",
-   "what": "The 23-Year-Olds Worried About Becoming Obsolete",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 07:03",
-   "card_required": false,
-   "found_at": "2026-12-15 07:10"
-  },
-  {
-   "key": "hn:50898216",
-   "title": "Hacker News：VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Pro",
-   "what": "VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Processor",
-   "free": "VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Processor",
-   "links": [
-    "https://vgpu.io/blog/open-iov-vgsp/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 06:33",
-   "card_required": false,
-   "found_at": "2026-12-15 07:10"
-  },
-  {
-   "key": "hn:50897320",
-   "title": "Hacker News：The Central Nervous System Minefield and AI Drug Development",
-   "what": "The Central Nervous System Minefield and AI Drug Development",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.science.org/content/blog-post/central-nervous-system-minefield"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:21",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897327",
-   "title": "Hacker News：We scanned 105 indie and AI-built apps: Next.js SSR vs. Lova",
-   "what": "We scanned 105 indie and AI-built apps: Next.js SSR vs. Lovable/Bolt/Vite SPAs",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.vladz.ai/studies/nextjs-ssr-vs-lovable-bolt-vite-spa-launch-benchmarks"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:22",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897446",
-   "title": "Hacker News：Cloudflare Announces $8.6B Agreement with Leading AI Company",
-   "what": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:31",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897447",
-   "title": "Hacker News：Assange on AI",
-   "what": "Assange on AI",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://twitter.com/JulianAssange/status/2132478969010171990"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:31",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897616",
-   "title": "Hacker News：Is Python the best decision model?",
-   "what": "Is Python the best decision model?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.withbeaker.ai/blog/decision-model-optimization"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:44",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897649",
-   "title": "Hacker News：The New Science of Managing Agents: Organizing and Scaling A",
-   "what": "The New Science of Managing Agents: Organizing and Scaling AI Agent Systems",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://agent-sciences.org/blog/ams/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:46",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897672",
-   "title": "Hacker News：Rekallix – a story chat and AI companion that remembers what",
-   "what": "Rekallix – a story chat and AI companion that remembers what you told it",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://app.rekallix.com/try?src=hn"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:48",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
   }
  ]
 }

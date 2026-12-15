@@ -1,7 +1,177 @@
 {
- "generated_at": "2026-12-15 06:10:02",
- "last_run": "2026-12-15 06:10",
+ "generated_at": "2026-12-15 07:10:02",
+ "last_run": "2026-12-15 07:10",
  "items": [
+  {
+   "key": "aihot:2f12b3513db0",
+   "title": "AIHOT：Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
+   "what": "Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能，二者将留在开发者与公测版本中继续打磨。",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0",
+    "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-15 06:26",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "rss-freebie:a1dbf61ab145",
+   "title": "Freebie Radar：[Epic Games] (Game) Bunnyhop 🏷️ AI Dev GA | Regional Issues ",
+   "what": "游戏 · 白嫖福利 · 74 分 [Epic Games] (Game) Bunnyhop 🏷️ AI Dev GA | Regional Issues 🎁 View Giveaway 💬 View Post on Reddit for comments Join | Share @FreeGamesNews 💡 Epic免费领游戏Bunnyhop https://t.me/s/freegamesnews/13770",
+   "free": "[Epic Games] (Game) Bunnyhop 🏷️ AI Dev GA | Regional Issues 🎁 View Giveaway 💬 View Post on Reddit for comments Join | Sh",
+   "links": [
+    "https://t.me/s/freegamesnews/13770"
+   ],
+   "source": "Freebie Radar RSS",
+   "posted_at": "12-15 06:40",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898115",
+   "title": "Hacker News：Hostile AI agents are like teenage boys – easily distracted ",
+   "what": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:23",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898160",
+   "title": "Hacker News：Tokenizer Comparison: Claude vs. GPT vs. Gemini on the Same ",
+   "what": "Tokenizer Comparison: Claude vs. GPT vs. Gemini on the Same Code",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.heybeckon.ai/blog/claude-gpt-gemini-tokenizer-comparison-code/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:27",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898162",
+   "title": "Hacker News：Search Results Are Getting Sloptimized",
+   "what": "Search Results Are Getting Sloptimized",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.theatlantic.com/technology/2026/06/google-search-ai-optimization/687495/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:28",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898170",
+   "title": "Hacker News：Fall, my A.I. agent did something I never did: graduate from",
+   "what": "Fall, my A.I. agent did something I never did: graduate from college",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:29",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898185",
+   "title": "Hacker News：AI Agents Guide Robot to Paint with More Dynamic Brushstroke",
+   "what": "AI Agents Guide Robot to Paint with More Dynamic Brushstrokes",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:30",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898217",
+   "title": "Hacker News：Isolating, observing and controlling AI agents",
+   "what": "Isolating, observing and controlling AI agents",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://netflixtechblog.medium.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:33",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898431",
+   "title": "Hacker News：\"The Big World Hypothesis and Its Ramifications for AI\" by J",
+   "what": "\"The Big World Hypothesis and Its Ramifications for AI\" by Javed and Sutton (2024)",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://openreview.net/pdf?id=Sv7DazuCn8"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:53",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898508",
+   "title": "Hacker News：Put different AI models in a Mayday cockpit",
+   "what": "Put different AI models in a Mayday cockpit",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://mayday-bench.ai/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 07:02",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898523",
+   "title": "Hacker News：Jev-Enomics: Accuracy, Confidence, Cost",
+   "what": "Jev-Enomics: Accuracy, Confidence, Cost",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://witheveryday.ai/field-notes/jev-enomics"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 07:03",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898525",
+   "title": "Hacker News：The 23-Year-Olds Worried About Becoming Obsolete",
+   "what": "The 23-Year-Olds Worried About Becoming Obsolete",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 07:03",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
+  {
+   "key": "hn:50898216",
+   "title": "Hacker News：VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Pro",
+   "what": "VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Processor",
+   "free": "VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Processor",
+   "links": [
+    "https://vgpu.io/blog/open-iov-vgsp/"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 06:33",
+   "card_required": false,
+   "found_at": "2026-12-15 07:10"
+  },
   {
    "key": "hn:50897320",
    "title": "Hacker News：The Central Nervous System Minefield and AI Drug Development",
@@ -92,177 +262,6 @@
    "posted_at": "12-15 05:48",
    "card_required": false,
    "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897745",
-   "title": "Hacker News：Maryland declares state of emergency as cyber-attacks affect",
-   "what": "Maryland declares state of emergency as cyber-attacks affect government websites",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:53",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897772",
-   "title": "Hacker News：Ask HN: What word to use for \"old\" agents now?",
-   "what": "Ask HN: What word to use for \"old\" agents now?",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://news.ycombinator.com/item?id=50897772"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:55",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897784",
-   "title": "Hacker News：Reflection Robotics' new model aims to one-shot electronics ",
-   "what": "Reflection Robotics' new model aims to one-shot electronics manufacturing",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:57",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897796",
-   "title": "Hacker News：Google suspends work with AI data labeling startup Mercor",
-   "what": "Google suspends work with AI data labeling startup Mercor",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:58",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897858",
-   "title": "Hacker News：Show HN: N-fold, an MCP group chat for AI agents",
-   "what": "Show HN: N-fold, an MCP group chat for AI agents",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://nfoldai.com"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 06:02",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897919",
-   "title": "Hacker News：HumanLean: Faithful Lean Formalization for Human Proof Revie",
-   "what": "HumanLean: Faithful Lean Formalization for Human Proof Review",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://humanlean.ai/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 06:07",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897950",
-   "title": "Hacker News：Complete brain-inspired chip with AI agents",
-   "what": "Complete brain-inspired chip with AI agents",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://nglobenews.com/en/article/netherlands-tue-ai-agents-neuromorphic-chip-design-2026-12-10/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 06:09",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "hn:50897411",
-   "title": "Hacker News：Free interview question and rubric generator, no sign-up",
-   "what": "Free interview question and rubric generator, no sign-up",
-   "free": "Free interview question and rubric generator, no sign-up",
-   "links": [
-    "https://www.infyva.ai/tools/interview-question-generator"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 05:29",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "gh:itsthecsguy/loopy",
-   "title": "GitHub 仓库 itsthecsguy/loopy",
-   "what": "Self-hosted LLM inference engine in Rust, CUDA, and Metal",
-   "free": "开源/免费层（见仓库 README）",
-   "links": [
-    "https://github.com/itsthecsguy/loopy"
-   ],
-   "source": "GitHub search LLM（最近 3 天）",
-   "posted_at": "12-14 11:37",
-   "card_required": false,
-   "found_at": "2026-12-15 06:10"
-  },
-  {
-   "key": "aihot:19891efe42f1",
-   "title": "AIHOT：Modal 发布 Windows Sandboxes 公测",
-   "what": "Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7",
-    "https://modal.com/blog/windows-sandboxes-available-beta"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-15 04:39",
-   "card_required": false,
-   "found_at": "2026-12-15 05:10"
-  },
-  {
-   "key": "aihot:482c3a07c95e",
-   "title": "AIHOT：Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
-   "what": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和用户登录均内置其中。发布内容以一条演示视频展示该能力。",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x",
-    "https://x.com/bot/status/2132582066567123369"
-   ],
-   "source": "AIHOT",
-   "posted_at": "12-15 05:03",
-   "card_required": false,
-   "found_at": "2026-12-15 05:10"
-  },
-  {
-   "key": "hn:50896318",
-   "title": "Hacker News：Sans AI – An Attempting to Prevent AI Scraping with a Font",
-   "what": "Sans AI – An Attempting to Prevent AI Scraping with a Font",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://al9000.com/blog/4029/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 04:11",
-   "card_required": false,
-   "found_at": "2026-12-15 05:10"
-  },
-  {
-   "key": "hn:50896342",
-   "title": "Hacker News：UK competition regulator orders Meta to allow rival AI agent",
-   "what": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
-   ],
-   "source": "Hacker News",
-   "posted_at": "12-15 04:13",
-   "card_required": false,
-   "found_at": "2026-12-15 05:10"
   }
  ]
 }

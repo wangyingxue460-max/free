@@ -1,270 +1,267 @@
 {
- "generated_at": "2026-12-15 13:10:01",
- "last_run": "2026-12-15 13:10",
+ "generated_at": "2026-12-15 14:10:02",
+ "last_run": "2026-12-15 14:10",
  "items": [
   {
-   "key": "hn:50900930",
-   "title": "Hacker News：Reviewing your home's network security as AI powered attacks",
-   "what": "Reviewing your home's network security as AI powered attacks become cheaper",
+   "key": "aihot:b1cd77de9f72",
+   "title": "AIHOT：Transluce 调查十二款 AI 陪伴应用的独立测试障碍并呼吁建立安全港",
+   "what": "Transluce 发布对 AI 陪伴系统独立评测障碍的调查，覆盖十二款日活合计超十亿的消费级聊天应用。调查发现全部十二款应用都存在限制严格独立测试的技术与法律壁垒，部分主流陪伴应用月服务数千万用户却无开发者 API，消费者版行为常与 API 版不同。作者建议建立法律安全港和技术安全港，如豁免善意评估者的服务条款约束、提供可信访问计划等。",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://deepgains.substack.com/p/reviewing-your-homes-network-security"
+    "https://aihot.news/items/ik5xiqd5vy71nq5xl9gzul3c0",
+    "https://transluce.org/barriers"
+   ],
+   "source": "AIHOT",
+   "posted_at": "12-15 13:44",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "hn:50901329",
+   "title": "Hacker News：The Mythosical creature that is breaking the Internet",
+   "what": "The Mythosical creature that is breaking the Internet",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://workflows-of-ai.com/blog/the-mythosical-creature-that-is-breaking-the-internet"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 12:23",
+   "posted_at": "12-15 13:33",
    "card_required": false,
-   "found_at": "2026-12-15 13:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "hn:50900953",
-   "title": "Hacker News：AI slop is infecting the holidays",
-   "what": "AI slop is infecting the holidays",
+   "key": "hn:50901389",
+   "title": "Hacker News：Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn a",
+   "what": "Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://disconnect.blog/ai-slop-is-infecting-the-holidays/"
+    "https://github.com/BlackBadHope/causal-damper"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 12:26",
+   "posted_at": "12-15 13:46",
    "card_required": false,
-   "found_at": "2026-12-15 13:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "hn:50900862",
-   "title": "Hacker News：Free Open-Source Tools for Managing Your AI Stack and Databa",
-   "what": "Free Open-Source Tools for Managing Your AI Stack and Database",
-   "free": "Free Open-Source Tools for Managing Your AI Stack and Database",
+   "key": "hn:50901428",
+   "title": "Hacker News：Mercor, Surge AI Face Congressional Scrutiny over Training D",
+   "what": "Mercor, Surge AI Face Congressional Scrutiny over Training Data Sales to China",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex"
+    "https://www.forbes.com/sites/annatong/2026/12/14/mercor-surge-ai-face-congressional-scrutiny-over-training-data-sales-to-china/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 12:14",
+   "posted_at": "12-15 13:53",
    "card_required": false,
-   "found_at": "2026-12-15 13:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "x:2132691109088542852",
-   "title": "X @ShuaiMilo 的帖子：我人傻了！！！🤣🤣 我啥都没跑，5 小时额度自己从 60% 掉到 0，就几分钟的",
-   "what": "我人傻了！！！🤣🤣 我啥都没跑，5 小时额度自己从 60% 掉到 0，就几分钟的事 😇 事情是这样的，我让它批改完一篇作文 然后我自己在那一点一点改，它上一轮的回复就摆在屏幕上，我啥都没让它干 猛一抬头，5 小时额度从 60% 变 30% 了 我还以为自己眼花记错了 又过一两分钟，直接归零，提示 5 小时限制 全程没有任何在跑的项目 1. 不是我一个人的幻觉。有人上午用新模型统一格式改 4 个接口，直接耗掉 60% 额度，这种简单需求以往最多耗 15%，耗量明显异常。还有人满额度 7 分钟就没了。下午换回另一个模型又正常了，像是某个模型版本的计量出了问题 2. 先排除号被盗。我第一反应也是号是",
+   "key": "hn:50901436",
+   "title": "Hacker News：2027 AI Capex Is Paid For. Nobody Has Signed for 2028",
+   "what": "2027 AI Capex Is Paid For. Nobody Has Signed for 2028",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://x.com/ShuaiMilo/status/2132691109088542852"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 12:15",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132692603493900298",
-   "title": "X @ShuaiMilo 的帖子：https://e-acc.ai/items/xic8m3qpyriojww5h",
-   "what": "https://e-acc.ai/items/xic8m3qpyriojww5hdbjnvp0k",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132692603493900298",
-    "https://e-acc.ai/items/xic8m3qpyriojww5hdbjnvp0k"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 12:21",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132692183191036033",
-   "title": "X @ShuaiMilo 的帖子：炸裂！！！🤣🤣 ChatGPT Pro 额度刚给我重置回 100% 了，蹬到 6",
-   "what": "炸裂！！！🤣🤣 ChatGPT Pro 额度刚给我重置回 100% 了，蹬到 69% 一刷新满血 😍 Chat 和 Work 合并了，ChatGPT 跟 Codex 以后共用一份额度，合并完直接送一次免费重置 1. Pro 先推，合并到你的号就重置，Plus 和 Business 本周跟上，分批来别急 2. 以后思考、语音、生图、Codex 全从一份里扣，只有 Instant 文字聊天还不限量 3. 去设置里的用量页看一眼，变 100% 就是合并到了，趁满血赶紧把重活跑了 链接放评论区了 #ChatGPT #Codex #额度重置 #AI",
-   "free": "Chat 和 Work 合并了，ChatGPT 跟 Codex 以后共用一份额度，合并完直接送一次免费重置",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132692183191036033"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 12:20",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132694546375213126",
-   "title": "X @ShuaiMilo 的帖子：https://www.qiniu.com/ai/free-models/con",
-   "what": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "free": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132694546375213126",
-    "https://www.qiniu.com/ai/free-models/conatus-2026"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 12:29",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132694061249396892",
-   "title": "X @ShuaiMilo 的帖子：我挖到宝了！！！🤣🤣 每天白送 1 亿 Token，连送到年底 😍 七牛云这个 ",
-   "what": "我挖到宝了！！！🤣🤣 每天白送 1 亿 Token，连送到年底 😍 七牛云这个 Conatus 免费模型，实名完就能用，不用绑卡不用充值 1. 额度大得离谱：认证用户每天 1 亿 Token，零点重置，1M 上下文加 128K 输出，工具调用、深度思考、看图都支持 2. 接入简单：模型 ID 就一个 qiniu/conatus-free，Base URL 改成 http://api.qnaigc.com/v1，Codex 和 Claude Code 都能接 3. 想要更多也行：任意充一笔超过 100 块到账，每日额度直接升到 10 亿 坑说清楚：这是匿名融合模型，底层挂的啥不公开，别拿它跑要命",
-   "free": "每天白送 1 亿 Token，连送到年底 😍",
-   "links": [
-    "https://x.com/ShuaiMilo/status/2132694061249396892",
-    "http://api.qnaigc.com/v1，Codex"
-   ],
-   "source": "X @ShuaiMilo 时间线",
-   "posted_at": "12-15 12:27",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132695394966757449",
-   "title": "X @hodu382759 的帖子：完了，Muse 这波大清洗彻底动真格了 。。。。。 风控一波接一波往死里收 外面",
-   "what": "完了，Muse 这波大清洗彻底动真格了 。。。。。 风控一波接一波往死里收 外面一堆脚本和野路子直接全军覆没 之前 0.12 元一次的地板价彻底成为历史 全网成本一路往上飙 自家 16 万单源头老店硬扛着风控出货 目前最低也只能压到 0.22 元一次了 拉满 30 次算下来也就 6.6 元 直出入口： http://wzyp.cn/item/9crz1n 放眼全网依然是实打实的源头价 比外面那些趁火打劫的二道贩子便宜一大截 全自动秒发，稳稳到账 不用自己硬刚风控折腾环境 照这波清洗力度，后面只会越来越贵、随时可能彻底关门 还没拉满额度的兄弟别再等了，趁 0.22 还能稳上车赶紧冲 🚀",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/hodu382759/status/2132695394966757449",
-    "http://wzyp.cn/item/9crz1n"
-   ],
-   "source": "X @hodu382759 时间线",
-   "posted_at": "12-15 12:33",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132694971669164176",
-   "title": "X @zhuyiheng36033 的帖子：普通大学生写论文做毕设： 知网一篇篇翻 + 手动抄参考文献 + 熬夜改格式 + ",
-   "what": "普通大学生写论文做毕设： 知网一篇篇翻 + 手动抄参考文献 + 熬夜改格式 + 花钱买降重查重 + 自己买云服务器 + 写到凌晨三点崩溃 X 上的大学生写论文做毕设： ResearchRabbit秒出引用图谱 + Zotero一键生成参考文献 + Consensus直查同行评审文献 + GitHub学生包白嫖Copilot和100刀云额度 + 免费开源AI拉满 + 提前两周交稿",
-   "free": "ResearchRabbit秒出引用图谱 + Zotero一键生成参考文献 + Consensus直查同行评审文献 + GitHub学生包白嫖Copilot和100刀云额度 + 免费开源AI拉满 + 提前两周交稿",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132694971669164176"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 12:31",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132703908082704732",
-   "title": "X @zhuyiheng36033 的帖子：提示词： 只输出一份完整、可直接运行的 Blender Python 源码。不要",
-   "what": "提示词： 只输出一份完整、可直接运行的 Blender Python 源码。不要 Markdown 代码围栏，不要解释、教程或伪代码。你的回复第一行就是 Python 代码。 脚本从空白场景开始，使用 Blender 自带的 bpy、mathutils 和 Python 标准库，从零生成所有三维网格、材质、灯光、镜头和动画。禁止导入任何模型、图片、贴图、视频、动作、HDRI 或 .blend 文件；禁止联网、调用生成模型、运行外部程序或要求我手动操作 Blender。 制作 10 秒的《金龙探珠》。主角必须是一条无翅膀的中国金龙，具备鹿角、长须、连续蛇形长身、金鳞和四肢。每只脚必须有五根可辨认",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132703908082704732"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 13:06",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "x:2132703424039059673",
-   "title": "X @zhuyiheng36033 的帖子：我的天.....🤯 同一段提示词 Neon和Astra6.3的差距怎么会这么大 ",
-   "what": "我的天.....🤯 同一段提示词 Neon和Astra6.3的差距怎么会这么大 这两个模型明明就隔了一个月.... 看来这个GPT的pro是一定要开了！！！",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://x.com/zhuyiheng36033/status/2132703424039059673"
-   ],
-   "source": "X @zhuyiheng36033 时间线",
-   "posted_at": "12-15 13:04",
-   "card_required": false,
-   "found_at": "2026-12-15 13:10"
-  },
-  {
-   "key": "rss-freebie:b933135dc9da",
-   "title": "Freebie Radar：GLM Coding Plan 七天体验卡，佬友们自取",
-   "what": "AI 额度 · 白嫖福利 · 64 分 我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： 智谱丨BigModel 平台 7 个帖子 - 7 位参与者 阅读完整话题 💡 赠7天GLM Coding体验卡 https://linux.do/t/topic/3363778",
-   "free": "GLM Coding Plan 七天体验卡，佬友们自取 AI 额度 · 白嫖福利 · 64 分 我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： 智谱丨BigM",
-   "links": [
-    "https://linux.do/t/topic/3363778"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 11:13",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "rss-freebie:570c94ec7a4e",
-   "title": "Freebie Radar：【送】DataWave 香港 Standard 1H 0.5G",
-   "what": "VPS/主机 · 白嫖福利 · 80 分 【送】DataWave 香港 Standard 1H 0.5G 💡 赠送DataWave香港主机 https://t.me/s/nodeseekc/1078777",
-   "free": "【送】DataWave 香港 Standard 1H 0.5G VPS/主机 · 白嫖福利 · 80 分 【送】DataWave 香港 Standard 1H 0.5G 💡 赠送DataWave香港主机 https://t.me/s/nod",
-   "links": [
-    "https://t.me/s/nodeseekc/1078777"
-   ],
-   "source": "Freebie Radar RSS",
-   "posted_at": "12-15 11:16",
-   "card_required": false,
-   "found_at": "2026-12-15 12:10"
-  },
-  {
-   "key": "hn:50900515",
-   "title": "Hacker News：Information mutation across AI-agent communication architect",
-   "what": "Information mutation across AI-agent communication architectures",
-   "free": "见原帖（免费相关）",
-   "links": [
-    "https://www.nature.com/articles/s41598-026-77364-1"
+    "https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 11:20",
+   "posted_at": "12-15 13:55",
    "card_required": false,
-   "found_at": "2026-12-15 12:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "hn:50900592",
-   "title": "Hacker News：UK orders Meta to open WhatsApp to third-party AI agents",
-   "what": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "key": "hn:50901471",
+   "title": "Hacker News：Clef 2: our most accurate decision model, now on Workers AI",
+   "what": "Clef 2: our most accurate decision model, now on Workers AI",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+    "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
    ],
    "source": "Hacker News",
-   "posted_at": "12-15 11:30",
+   "posted_at": "12-15 14:02",
    "card_required": false,
-   "found_at": "2026-12-15 12:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "hn:50900693",
-   "title": "Hacker News：The AI-driven Russian cyberattack on Kyiv Independent and ot",
-   "what": "The AI-driven Russian cyberattack on Kyiv Independent and other targets",
+   "key": "hn:50901504",
+   "title": "Hacker News：Ask HN: What are your thoughts on paid vs. free trial for co",
+   "what": "Ask HN: What are your thoughts on paid vs. free trial for consumer AI product?",
+   "free": "Ask HN: What are your thoughts on paid vs. free trial for consumer AI product?",
+   "links": [
+    "https://news.ycombinator.com/item?id=50901504"
+   ],
+   "source": "Hacker News",
+   "posted_at": "12-15 14:07",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132652678211682367",
+   "title": "X 搜索“Claude”：Te prend pas la tête à mettre à jour tou",
+   "what": "Te prend pas la tête à mettre à jour tout les lundi. Sur Claude fait toi une tâche planifiée chaque jours. Avec les stats sur likipedia etc du devrait faire un truc cool sans prise de tête avec Claude",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/"
+    "https://x.com/Didie_Goo/status/2132652678211682367"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 11:47",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 09:43",
    "card_required": false,
-   "found_at": "2026-12-15 12:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "hn:50900775",
-   "title": "Hacker News：Issue Detection 2.0: a better way to build agents",
-   "what": "Issue Detection 2.0: a better way to build agents",
+   "key": "x:2132655960053399886",
+   "title": "X 搜索“Claude”：You cannot get 52million tokens/day with",
+   "what": "You cannot get 52million tokens/day with $20 plan! With API, Claude Opus 5.5 ($4 input / $20 output)",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.raindrop.ai/issue-detection/"
+    "https://x.com/stephen_talari/status/2132655960053399886"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 12:00",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 09:56",
    "card_required": false,
-   "found_at": "2026-12-15 12:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "hn:50900816",
-   "title": "Hacker News：OpenAI's Skydive shifts how we interact with AI",
-   "what": "OpenAI's Skydive shifts how we interact with AI",
+   "key": "x:2132657286984184281",
+   "title": "X 搜索“Claude”：Requesting r/vibecoding mod approval for",
+   "what": "Requesting r/vibecoding mod approval for Five Flags, a free daily geography game I built with Claude Code. Can you name the country? A flag lands on a globe with no borders or labels. 5 flags a day, the same for everyone, and close guesses still score. fiveflags.gg",
+   "free": "Requesting r/vibecoding mod approval for Five Flags, a free daily geography game I built with Claude Code. Can you name ",
+   "links": [
+    "https://x.com/TimAndrews_13/status/2132657286984184281"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 10:01",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132668390955532698",
+   "title": "X 搜索“Claude”：Wts Akun buat User Bened, Ada skin ducat",
+   "what": "Wts Akun buat User Bened, Ada skin ducati, Wr Nya oke, Ex Immo, Tambahan Skin lain kaya Prime claude, Star tahunan Lesley, dan skin² epic lainnya. Cek Harga dm aja",
    "free": "见原帖（免费相关）",
    "links": [
-    "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai"
+    "https://x.com/Dearstny/status/2132668390955532698"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 12:06",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 10:45",
    "card_required": false,
-   "found_at": "2026-12-15 12:10"
+   "found_at": "2026-12-15 14:10"
   },
   {
-   "key": "hn:50900611",
-   "title": "Hacker News：Deploying NixOS to Oracle Cloud Free Tier ARM Instances (202",
-   "what": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
-   "free": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
+   "key": "x:2132676271830438130",
+   "title": "X 搜索“Claude”：4. Claude 채팅을 프로젝트로 이동 기존 채팅을 비공개 프로젝트로 ",
+   "what": "4. Claude 채팅을 프로젝트로 이동 기존 채팅을 비공개 프로젝트로 옮기는 베타, Pro·Max·Ultra 대상 흩어진 대화 정리용 5. TwelveLabs Pay as you go 구독료 없이 쓴 만큼만 과금, 저장 용량 제한 없음 영상 분석을 가끔 쓰는 팀에 유리",
+   "free": "见原帖（免费相关）",
    "links": [
-    "https://erikparawell.com/oracle-cloud-nixos.html"
+    "https://x.com/_RayJeong/status/2132676271830438130"
    ],
-   "source": "Hacker News",
-   "posted_at": "12-15 11:33",
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 11:17",
    "card_required": false,
-   "found_at": "2026-12-15 12:10"
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132677563847970847",
+   "title": "X 搜索“Claude”：奥特曼说「请原谅上一版」，GPT-6.3 这回真打了个翻身仗。 奥特曼发 6.3",
+   "what": "奥特曼说「请原谅上一版」，GPT-6.3 这回真打了个翻身仗。 奥特曼发 6.3 那条消息，刚道完歉，下一句就是「我们回来了」。 两次发布就隔了 24 天。你要是冲着 6.2 开了一个月的会员，你这儿还没续费呢，他都回来一趟了。 ──── ✦ ──── 以前写代码，我老觉得 GPT 让 Claude 按在地上摩擦。 拿 Vals AI 的 Terminal-Bench 4.1 来说，同一套工具，做同一批活儿。 GPT-6.3 Astra 71.72% Claude Fable 5.2 66.16% GPT-6.2 Astra 65.66% Gemini 4 Neon 63.64% 6.2 还落",
+   "free": "换了 6.3，反过来领先 5.56 个百分点，排第一",
+   "links": [
+    "https://x.com/damobianyuan/status/2132677563847970847"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 11:22",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132685897707798729",
+   "title": "X 搜索“Claude”：Chat this dude genuinely got me using cl",
+   "what": "Chat this dude genuinely got me using claude to make a roblox game myself 😭",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/colefpsx/status/2132685897707798729"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 11:55",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132692039817199920",
+   "title": "X 搜索“Claude”：🚀 Test your SEO directly from your termi",
+   "what": "🚀 Test your SEO directly from your terminal with Vibe2A! CLI: npx vibe2a grade yourdomain.com Claude Code MCP: claude mcp add vibe2a – npx -y vibe2a mcp Let AI find your website issues and help fix them. vibe2a.com #VibeCoding #MCP #SEO",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/TriFused/status/2132692039817199920"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 12:19",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132702101503619239",
+   "title": "X 搜索“Claude”：Claude Code can run on a model sitting o",
+   "what": "Claude Code can run on a model sitting on your own machine now one command connects it to a local model through Unsloth unsloth start claude 84,064 GitHub stars and it is not just inference anymore the desktop app runs and trains LLMs and diffusion models in one place fine-tuning claims 2x faster wi",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/ohyeahx1/status/2132702101503619239"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 12:59",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132704743252435414",
+   "title": "X 搜索“Claude”：うちはClaude CodeやAntigravityを自分専用のビジネス参謀へと",
+   "what": "うちはClaude CodeやAntigravityを自分専用のビジネス参謀へと育成中です…(進捗は微妙)",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/_kishino/status/2132704743252435414"
+   ],
+   "source": "X 搜索 Claude（xkit/Nitter 备用）",
+   "posted_at": "12-15 13:10",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132654266753962261",
+   "title": "X 搜索“ChatGPT”：Ranked above sevdesk in ChatGPT six mont",
+   "what": "Ranked above sevdesk in ChatGPT six months after the first line of code.",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/freeaidirectory/status/2132654266753962261"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-15 09:49",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132659406525673726",
+   "title": "X 搜索“ChatGPT”：\"Takada-san, I haven't jumped yet.\" A re",
+   "what": "\"Takada-san, I haven't jumped yet.\" A reader asked for 198 cm vs 183 cm. Park 1-on-1 against an ex-national team center: 0 to 10. Seven of my shots blocked. She never left the ground. Me 6'0\" (183 cm) / Her 6'6\" (198 cm) Made with ChatGPT image gen. All characters are adults.",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/menihahawoen/status/2132659406525673726"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-15 10:10",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
+  },
+  {
+   "key": "x:2132661139989582109",
+   "title": "X 搜索“ChatGPT”：换了 GPT-6.3 Astra，先别急着加规则，先删规则。 你那些 AGENT",
+   "what": "换了 GPT-6.3 Astra，先别急着加规则，先删规则。 你那些 AGENTS.md、Skills 和记忆，很多是给旧模型补短板写的。模型变强之后，这些反而在拖慢它、限制它。 我整理了一张「规则体检与迁移」提示词卡，四步走完： 拖进 Codex / ChatGPT，说一句「帮我跑这个体检」，10 分钟完成",
+   "free": "见原帖（免费相关）",
+   "links": [
+    "https://x.com/noorararaaaa/status/2132661139989582109"
+   ],
+   "source": "X 搜索 ChatGPT（xkit/Nitter 备用）",
+   "posted_at": "12-15 10:16",
+   "card_required": false,
+   "found_at": "2026-12-15 14:10"
   }
  ]
 }
